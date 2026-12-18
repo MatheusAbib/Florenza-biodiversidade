@@ -1,0 +1,7728 @@
+{
+ "size": 224,
+ "mean": [
+  0.485,
+  0.456,
+  0.406
+ ],
+ "std": [
+  0.229,
+  0.224,
+  0.225
+ ],
+ "labels": [
+  {
+   "idx": 0,
+   "id": 157765,
+   "name": "Abelmoschus esculentus",
+   "thai": "กระเจี๊ยบมอญ",
+   "english": "Okra",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 1,
+   "id": 157767,
+   "name": "Abelmoschus moschatus",
+   "thai": "ชะมดต้น",
+   "english": "Abelmosk",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 2,
+   "id": 122099,
+   "name": "Abrus precatorius",
+   "thai": "มะกล่ำตาหนู",
+   "english": "rosary pea",
+   "family": "Fabaceae",
+   "safety": true
+  },
+  {
+   "idx": 3,
+   "id": 157844,
+   "name": "Abutilon indicum",
+   "thai": "ครอบฟันสี",
+   "english": "Indian Mallow",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 4,
+   "id": 52445,
+   "name": "Acacia auriculiformis",
+   "thai": "กระถินณรงค์",
+   "english": "Earpod Wattle",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 5,
+   "id": 199319,
+   "name": "Acacia mangium",
+   "thai": "กระถินเทพา",
+   "english": "Big-leaved Acacia",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 6,
+   "id": 208742,
+   "name": "Acalypha hispida",
+   "thai": "หางกระรอกแดง",
+   "english": "Chenille-plant",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 7,
+   "id": 157894,
+   "name": "Acalypha indica",
+   "thai": "ตำแยแมว",
+   "english": "Indian Acalypha",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 8,
+   "id": 281562,
+   "name": "Acalypha wilkesiana",
+   "thai": "หูปลาช่อน",
+   "english": "Copperleaf",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 9,
+   "id": 188925,
+   "name": "Acanthus ilicifolius",
+   "thai": "เหงือกปลาหมอดอกม่วง",
+   "english": "holly mangrove",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 10,
+   "id": 157960,
+   "name": "Achyranthes aspera",
+   "thai": "พันงู",
+   "english": "Devil's Horsewhip",
+   "family": "Amaranthaceae",
+   "safety": false
+  },
+  {
+   "idx": 11,
+   "id": 121285,
+   "name": "Acmella uliginosa",
+   "thai": "ผักคราดหัวแหวน",
+   "english": "marsh para cress",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 12,
+   "id": 136915,
+   "name": "Acrostichum aureum",
+   "thai": "ปรงทอง",
+   "english": "Golden Leather Fern",
+   "family": "Pteridaceae",
+   "safety": false
+  },
+  {
+   "idx": 13,
+   "id": 81500,
+   "name": "Adansonia digitata",
+   "thai": "เบาบับแอฟริกา",
+   "english": "African baobab",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 14,
+   "id": 158007,
+   "name": "Adenanthera pavonina",
+   "thai": "มะกล่ำต้น",
+   "english": "Saga Tree",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 15,
+   "id": 124839,
+   "name": "Adenium obesum",
+   "thai": "ชวนชม",
+   "english": "desert rose",
+   "family": "Apocynaceae",
+   "safety": true
+  },
+  {
+   "idx": 16,
+   "id": 158019,
+   "name": "Adiantum caudatum",
+   "thai": "หางนาคบก",
+   "english": "Trailing maidenhair fern",
+   "family": "Pteridaceae",
+   "safety": false
+  },
+  {
+   "idx": 17,
+   "id": 275610,
+   "name": "Adiantum latifolium",
+   "thai": "",
+   "english": "broadleaf maidenhair",
+   "family": "Pteridaceae",
+   "safety": false
+  },
+  {
+   "idx": 18,
+   "id": 138352,
+   "name": "Adiantum philippense",
+   "thai": "เฟิร์นก้านดำหางชิงช้า",
+   "english": "Walking Maidenhair Fern",
+   "family": "Pteridaceae",
+   "safety": false
+  },
+  {
+   "idx": 19,
+   "id": 208746,
+   "name": "Adonidia merrillii",
+   "thai": "หมากนวล",
+   "english": "Manila Palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 20,
+   "id": 416202,
+   "name": "Aechmea fasciata",
+   "thai": "",
+   "english": "Urn Plant",
+   "family": "Bromeliaceae",
+   "safety": false
+  },
+  {
+   "idx": 21,
+   "id": 410766,
+   "name": "Aechmea gamosepala",
+   "thai": "สับปะรดสีก้านไม้ขีด",
+   "english": "Matchstick Bromeliad",
+   "family": "Bromeliaceae",
+   "safety": false
+  },
+  {
+   "idx": 22,
+   "id": 84830,
+   "name": "Aeginetia indica",
+   "thai": "ดอกดินแดง",
+   "english": "Indian Broomrape",
+   "family": "Orobanchaceae",
+   "safety": false
+  },
+  {
+   "idx": 23,
+   "id": 63705,
+   "name": "Aeschynomene americana",
+   "thai": "โสนขน",
+   "english": "shyleaf",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 24,
+   "id": 50821,
+   "name": "Agave angustifolia",
+   "thai": "ป่านศรนารายณ์",
+   "english": "Caribbean Agave",
+   "family": "Asparagaceae",
+   "safety": false
+  },
+  {
+   "idx": 25,
+   "id": 158090,
+   "name": "Agave desmetiana",
+   "thai": "",
+   "english": "Smooth Agave",
+   "family": "Asparagaceae",
+   "safety": false
+  },
+  {
+   "idx": 26,
+   "id": 64114,
+   "name": "Ageratina adenophora",
+   "thai": "สาบหมา",
+   "english": "Crofton Weed",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 27,
+   "id": 143422,
+   "name": "Ageratum conyzoides",
+   "thai": "สาบแร้งสาบกา",
+   "english": "billygoat weed",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 28,
+   "id": 158118,
+   "name": "Aglaonema commutatum",
+   "thai": "แสงเงินแสงทอง",
+   "english": "Philippine evergreen",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 29,
+   "id": 60832,
+   "name": "Albizia lebbeck",
+   "thai": "พฤกษ์",
+   "english": "lebbeck",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 30,
+   "id": 338131,
+   "name": "Allamanda blanchetii",
+   "thai": "บานบุรีม่วง",
+   "english": "Purple Allamanda",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 31,
+   "id": 62937,
+   "name": "Allamanda cathartica",
+   "thai": "บานบุรี",
+   "english": "Golden Trumpet",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 32,
+   "id": 48592,
+   "name": "Allium cepa",
+   "thai": "หอมใหญ่",
+   "english": "Common Onion",
+   "family": "Amaryllidaceae",
+   "safety": false
+  },
+  {
+   "idx": 33,
+   "id": 122343,
+   "name": "Allium tuberosum",
+   "thai": "กุยช่าย",
+   "english": "Garlic Chives",
+   "family": "Amaryllidaceae",
+   "safety": false
+  },
+  {
+   "idx": 34,
+   "id": 69232,
+   "name": "Alocasia cucullata",
+   "thai": "นางกวัก",
+   "english": "Buddha's Hand Taro",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 35,
+   "id": 126165,
+   "name": "Alocasia macrorrhizos",
+   "thai": "กระดาด",
+   "english": "giant taro",
+   "family": "Araceae",
+   "safety": true
+  },
+  {
+   "idx": 36,
+   "id": 362126,
+   "name": "Alocasia odora",
+   "thai": "",
+   "english": "Asian Taro",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 37,
+   "id": 126882,
+   "name": "Aloe vera",
+   "thai": "ว่านหางจระเข้",
+   "english": "aloe vera",
+   "family": "Asphodelaceae",
+   "safety": true
+  },
+  {
+   "idx": 38,
+   "id": 154466,
+   "name": "Alpinia purpurata",
+   "thai": "ขิงแดง",
+   "english": "Red Ginger",
+   "family": "Zingiberaceae",
+   "safety": false
+  },
+  {
+   "idx": 39,
+   "id": 189179,
+   "name": "Alstonia scholaris",
+   "thai": "พญาสัตบรรณ",
+   "english": "White Cheesewood",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 40,
+   "id": 158226,
+   "name": "Alternanthera brasiliana",
+   "thai": "บานไม่รู้โรยบราซิล",
+   "english": "Ruby Leaf",
+   "family": "Amaranthaceae",
+   "safety": false
+  },
+  {
+   "idx": 41,
+   "id": 279260,
+   "name": "Alternanthera ficoidea",
+   "thai": "",
+   "english": "sanguinaria",
+   "family": "Amaranthaceae",
+   "safety": false
+  },
+  {
+   "idx": 42,
+   "id": 131566,
+   "name": "Alysicarpus vaginalis",
+   "thai": "ถั่วลิสงนา",
+   "english": "White Moneywort",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 43,
+   "id": 62917,
+   "name": "Amaranthus spinosus",
+   "thai": "ผักโขมหนาม",
+   "english": "spiny amaranth",
+   "family": "Amaranthaceae",
+   "safety": false
+  },
+  {
+   "idx": 44,
+   "id": 75401,
+   "name": "Amaranthus viridis",
+   "thai": "ผักโขม",
+   "english": "green amaranth",
+   "family": "Amaranthaceae",
+   "safety": false
+  },
+  {
+   "idx": 45,
+   "id": 141511,
+   "name": "Amorphophallus paeoniifolius",
+   "thai": "บุกคางคก",
+   "english": "elephant-foot yam",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 46,
+   "id": 122988,
+   "name": "Anacardium occidentale",
+   "thai": "มะม่วงหิมพานต์",
+   "english": "cashew",
+   "family": "Anacardiaceae",
+   "safety": false
+  },
+  {
+   "idx": 47,
+   "id": 122965,
+   "name": "Ananas comosus",
+   "thai": "สับปะรด",
+   "english": "pineapple",
+   "family": "Bromeliaceae",
+   "safety": false
+  },
+  {
+   "idx": 48,
+   "id": 143423,
+   "name": "Andrographis paniculata",
+   "thai": "ฟ้าทะลายโจร",
+   "english": "Green Chiretta",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 49,
+   "id": 75445,
+   "name": "Anethum graveolens",
+   "thai": "",
+   "english": "Dill",
+   "family": "Apiaceae",
+   "safety": false
+  },
+  {
+   "idx": 50,
+   "id": 284503,
+   "name": "Annona muricata",
+   "thai": "ทุเรียนเทศ",
+   "english": "Soursop",
+   "family": "Annonaceae",
+   "safety": false
+  },
+  {
+   "idx": 51,
+   "id": 69973,
+   "name": "Annona squamosa",
+   "thai": "น้อยหน่า",
+   "english": "Sweetsop",
+   "family": "Annonaceae",
+   "safety": false
+  },
+  {
+   "idx": 52,
+   "id": 69235,
+   "name": "Anthurium andraeanum",
+   "thai": "",
+   "english": "painter's-palette",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 53,
+   "id": 281579,
+   "name": "Anthurium schlechtendalii",
+   "thai": "",
+   "english": "pheasants tail",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 54,
+   "id": 48380,
+   "name": "Antigonon leptopus",
+   "thai": "พวงชมพู",
+   "english": "Coral Vine",
+   "family": "Polygonaceae",
+   "safety": false
+  },
+  {
+   "idx": 55,
+   "id": 58788,
+   "name": "Apium graveolens",
+   "thai": "",
+   "english": "Celery",
+   "family": "Apiaceae",
+   "safety": false
+  },
+  {
+   "idx": 56,
+   "id": 327712,
+   "name": "Arachis pintoi",
+   "thai": "ถั่วลิสงเถา",
+   "english": "pinto peanut",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 57,
+   "id": 53717,
+   "name": "Araucaria columnaris",
+   "thai": "",
+   "english": "Cook pine",
+   "family": "Araucariaceae",
+   "safety": false
+  },
+  {
+   "idx": 58,
+   "id": 127890,
+   "name": "Araucaria heterophylla",
+   "thai": "",
+   "english": "Norfolk Island Pine",
+   "family": "Araucariaceae",
+   "safety": false
+  },
+  {
+   "idx": 59,
+   "id": 158587,
+   "name": "Ardisia elliptica",
+   "thai": "พิลังกาสา",
+   "english": "shoebutton Ardisia",
+   "family": "Primulaceae",
+   "safety": false
+  },
+  {
+   "idx": 60,
+   "id": 83108,
+   "name": "Areca catechu",
+   "thai": "หมากสง",
+   "english": "Areca Palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 61,
+   "id": 70027,
+   "name": "Artocarpus altilis",
+   "thai": "สาเก",
+   "english": "Breadfruit",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 62,
+   "id": 123003,
+   "name": "Artocarpus heterophyllus",
+   "thai": "ขนุน",
+   "english": "Jackfruit",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 63,
+   "id": 117504,
+   "name": "Arundina graminifolia",
+   "thai": "เอื้องดินใบไผ่",
+   "english": "Bamboo Orchid",
+   "family": "Orchidaceae",
+   "safety": false
+  },
+  {
+   "idx": 64,
+   "id": 75602,
+   "name": "Asclepias curassavica",
+   "thai": "ไฟเดือนห้า",
+   "english": "tropical milkweed",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 65,
+   "id": 127598,
+   "name": "Asparagus densiflorus",
+   "thai": "ปริกน้ำค้าง",
+   "english": "Sprenger's Asparagus",
+   "family": "Asparagaceae",
+   "safety": false
+  },
+  {
+   "idx": 66,
+   "id": 83561,
+   "name": "Asplenium australasicum",
+   "thai": "",
+   "english": "Bird's nest fern",
+   "family": "Aspleniaceae",
+   "safety": false
+  },
+  {
+   "idx": 67,
+   "id": 84356,
+   "name": "Asplenium nidus",
+   "thai": "ข้าหลวงหลังลาย",
+   "english": "Bird's Nest Fern",
+   "family": "Aspleniaceae",
+   "safety": false
+  },
+  {
+   "idx": 68,
+   "id": 135434,
+   "name": "Astrophytum asterias",
+   "thai": "",
+   "english": "Sand-dollar Cactus",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 69,
+   "id": 206444,
+   "name": "Astrophytum myriostigma",
+   "thai": "หมวกสังฆราช",
+   "english": "Bishop's-cap",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 70,
+   "id": 159049,
+   "name": "Asystasia gangetica",
+   "thai": "ย่าหยา",
+   "english": "Chinese violet",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 71,
+   "id": 344320,
+   "name": "Asystasia intrusa",
+   "thai": "หญ้าใบพริก",
+   "english": "African Coromandel",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 72,
+   "id": 319218,
+   "name": "Averrhoa bilimbi",
+   "thai": "ตะลิงปลิง",
+   "english": "Bilimbi",
+   "family": "Oxalidaceae",
+   "safety": false
+  },
+  {
+   "idx": 73,
+   "id": 146977,
+   "name": "Averrhoa carambola",
+   "thai": "มะเฟือง",
+   "english": "Starfruit",
+   "family": "Oxalidaceae",
+   "safety": false
+  },
+  {
+   "idx": 74,
+   "id": 75723,
+   "name": "Avicennia marina",
+   "thai": "แสมทะเล",
+   "english": "Grey Mangrove",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 75,
+   "id": 159110,
+   "name": "Axonopus compressus",
+   "thai": "หญ้ามาเลย์",
+   "english": "broadleaf carpetgrass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 76,
+   "id": 319135,
+   "name": "Azadirachta indica",
+   "thai": "สะเดา",
+   "english": "Neem",
+   "family": "Meliaceae",
+   "safety": false
+  },
+  {
+   "idx": 77,
+   "id": 199418,
+   "name": "Azolla pinnata",
+   "thai": "แหนแดง",
+   "english": "Feathered Mosquito Fern",
+   "family": "Salviniaceae",
+   "safety": false
+  },
+  {
+   "idx": 78,
+   "id": 75732,
+   "name": "Bacopa monnieri",
+   "thai": "พรมมิ",
+   "english": "Herb-of-Grace",
+   "family": "Plantaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 79,
+   "id": 427988,
+   "name": "Baeckea frutescens",
+   "thai": "สนทราย",
+   "english": "Weeping Baeckea",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 80,
+   "id": 337638,
+   "name": "Balanophora fungosa",
+   "thai": "กากหมากตาฤๅษี",
+   "english": "fungus root",
+   "family": "Balanophoraceae",
+   "safety": false
+  },
+  {
+   "idx": 81,
+   "id": 122530,
+   "name": "Bambusa vulgaris",
+   "thai": "ไผ่เหลือง",
+   "english": "common bamboo",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 82,
+   "id": 159175,
+   "name": "Barleria cristata",
+   "thai": "อังกาบ",
+   "english": "Philippine violet",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 83,
+   "id": 82266,
+   "name": "Barleria prionitis",
+   "thai": "อังกาบหนู",
+   "english": "porcupine flower",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 84,
+   "id": 345950,
+   "name": "Barringtonia acutangula",
+   "thai": "จิกน้ำ",
+   "english": "Indian Putat",
+   "family": "Lecythidaceae",
+   "safety": false
+  },
+  {
+   "idx": 85,
+   "id": 189657,
+   "name": "Barringtonia asiatica",
+   "thai": "จิกทะเล",
+   "english": "Fish Poison Tree",
+   "family": "Lecythidaceae",
+   "safety": false
+  },
+  {
+   "idx": 86,
+   "id": 196659,
+   "name": "Barringtonia racemosa",
+   "thai": "จิกสวน",
+   "english": "Brackishwater Mangrove",
+   "family": "Lecythidaceae",
+   "safety": false
+  },
+  {
+   "idx": 87,
+   "id": 159191,
+   "name": "Basella alba",
+   "thai": "ผักปลัง",
+   "english": "Malabar spinach",
+   "family": "Basellaceae",
+   "safety": false
+  },
+  {
+   "idx": 88,
+   "id": 159197,
+   "name": "Bauhinia galpinii",
+   "thai": "กาหลงแดง",
+   "english": "Pride-of-de-Kaap",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 89,
+   "id": 82135,
+   "name": "Bauhinia purpurea",
+   "thai": "ชงโค",
+   "english": "Orchid Tree",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 90,
+   "id": 68225,
+   "name": "Bauhinia variegata",
+   "thai": "เสี้ยวดอกขาว",
+   "english": "Orchid tree",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 91,
+   "id": 181672,
+   "name": "Bauhinia × blakeana",
+   "thai": "ชงโค",
+   "english": "Hong Kong orchid tree",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 92,
+   "id": 206192,
+   "name": "Beaucarnea recurvata",
+   "thai": "แส้หางม้า",
+   "english": "Elephant's-foot",
+   "family": "Asparagaceae",
+   "safety": false
+  },
+  {
+   "idx": 93,
+   "id": 159204,
+   "name": "Begonia cucullata",
+   "thai": "บีโกเนียคูคูลลาต้า",
+   "english": "Wax begonia",
+   "family": "Begoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 94,
+   "id": 509260,
+   "name": "Begonia palmata",
+   "thai": "",
+   "english": "Cut-leaved Begonia",
+   "family": "Begoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 95,
+   "id": 380721,
+   "name": "Begonia × semperflorens-cultorum",
+   "thai": "",
+   "english": "Bedding Begonia",
+   "family": "Begoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 96,
+   "id": 1579705,
+   "name": "Bergera koenigii",
+   "thai": "หอมแขก",
+   "english": "Curry Leaf",
+   "family": "Rutaceae",
+   "safety": false
+  },
+  {
+   "idx": 97,
+   "id": 1095846,
+   "name": "Bidens alba",
+   "thai": "ก้นจ้ำขาวดอกใหญ่",
+   "english": "White beggarticks",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 98,
+   "id": 50203,
+   "name": "Bidens pilosa",
+   "thai": "ปืนนกไส้",
+   "english": "Hairy Beggarticks",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 99,
+   "id": 159269,
+   "name": "Billbergia pyramidalis",
+   "thai": "",
+   "english": "Fool Proof Plant",
+   "family": "Bromeliaceae",
+   "safety": false
+  },
+  {
+   "idx": 100,
+   "id": 430725,
+   "name": "Biophytum sensitivum",
+   "thai": "กระทืบยอด",
+   "english": "little tree plant",
+   "family": "Oxalidaceae",
+   "safety": false
+  },
+  {
+   "idx": 101,
+   "id": 154283,
+   "name": "Bismarckia nobilis",
+   "thai": "ตาลฟ้า",
+   "english": "Bismarck Palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 102,
+   "id": 127676,
+   "name": "Bixa orellana",
+   "thai": "คำแสด",
+   "english": "Lipsticktree",
+   "family": "Bixaceae",
+   "safety": false
+  },
+  {
+   "idx": 103,
+   "id": 345928,
+   "name": "Blechnum orientale",
+   "thai": "กูดดอย",
+   "english": "Oriental Blechnum",
+   "family": "Blechnaceae",
+   "safety": false
+  },
+  {
+   "idx": 104,
+   "id": 75835,
+   "name": "Boerhavia diffusa",
+   "thai": "ผักขมหิน",
+   "english": "Wineflower",
+   "family": "Nyctaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 105,
+   "id": 159290,
+   "name": "Boerhavia erecta",
+   "thai": "ผักขมหินต้นตั้ง",
+   "english": "Erect spiderling",
+   "family": "Nyctaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 106,
+   "id": 68313,
+   "name": "Bombax ceiba",
+   "thai": "งิ้ว",
+   "english": "Red Silk Cotton Tree",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 107,
+   "id": 1005916,
+   "name": "Bonnaya antipoda",
+   "thai": "หมากลิ้นน้ำค้าง",
+   "english": "Sparrow bog-herb",
+   "family": "Linderniaceae",
+   "safety": false
+  },
+  {
+   "idx": 108,
+   "id": 1102044,
+   "name": "Bonnaya ciliata",
+   "thai": "ผักหอมฮ่อป่า",
+   "english": "Fringed lindernia",
+   "family": "Linderniaceae",
+   "safety": false
+  },
+  {
+   "idx": 109,
+   "id": 345556,
+   "name": "Borassus flabellifer",
+   "thai": "ตาล",
+   "english": "Asian Palmyra Palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 110,
+   "id": 159346,
+   "name": "Bougainvillea glabra",
+   "thai": "เฟื่องฟ้าดอกสีม่วง",
+   "english": "lesser bougainvillea",
+   "family": "Nyctaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 111,
+   "id": 62949,
+   "name": "Bougainvillea spectabilis",
+   "thai": "",
+   "english": "beautiful bougainvillea",
+   "family": "Nyctaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 112,
+   "id": 54516,
+   "name": "Brassica oleracea",
+   "thai": "กะหล่ำ",
+   "english": "cabbage, broccoli, and allies",
+   "family": "Brassicaceae",
+   "safety": false
+  },
+  {
+   "idx": 113,
+   "id": 867160,
+   "name": "Breynia androgyna",
+   "thai": "ผักหวานบ้าน",
+   "english": "Star gooseberry",
+   "family": "Phyllanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 114,
+   "id": 428033,
+   "name": "Breynia vitis-idaea",
+   "thai": "ก้างปลาทะเล",
+   "english": "officinal breynia",
+   "family": "Phyllanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 115,
+   "id": 346163,
+   "name": "Bridelia tomentosa",
+   "thai": "สีฟันกระบือ",
+   "english": "Pop-gun Seed",
+   "family": "Phyllanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 116,
+   "id": 128032,
+   "name": "Broussonetia papyrifera",
+   "thai": "ปอสา",
+   "english": "Paper mulberry",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 117,
+   "id": 126914,
+   "name": "Brugmansia arborea",
+   "thai": "แตรนางฟ้าต้น",
+   "english": "Angel's Trumpet",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 118,
+   "id": 1361284,
+   "name": "Bruguiera gymnorhiza",
+   "thai": "พังกาหัวสุมดอกแดง",
+   "english": "orange mangrove",
+   "family": "Rhizophoraceae",
+   "safety": false
+  },
+  {
+   "idx": 119,
+   "id": 68681,
+   "name": "Butea monosperma",
+   "thai": "ทองกวาว",
+   "english": "Flame of The Forest",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 120,
+   "id": 60439,
+   "name": "Caesalpinia pulcherrima",
+   "thai": "หางนกยูงไทย",
+   "english": "peacock flower",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 121,
+   "id": 139452,
+   "name": "Cajanus scarabaeoides",
+   "thai": "",
+   "english": "Showy Pigeonpea",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 122,
+   "id": 283377,
+   "name": "Caladium bicolor",
+   "thai": "บอนสี",
+   "english": "Heart of Jesus",
+   "family": "Araceae",
+   "safety": true
+  },
+  {
+   "idx": 123,
+   "id": 369261,
+   "name": "Calanthe triplicata",
+   "thai": "",
+   "english": "Christmas Orchid",
+   "family": "Orchidaceae",
+   "safety": false
+  },
+  {
+   "idx": 124,
+   "id": 283380,
+   "name": "Calathea lutea",
+   "thai": "",
+   "english": "pampano",
+   "family": "Marantaceae",
+   "safety": false
+  },
+  {
+   "idx": 125,
+   "id": 47441,
+   "name": "Calliandra haematocephala",
+   "thai": "พู่จอมพล",
+   "english": "scarlet powder-puff",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 126,
+   "id": 159678,
+   "name": "Callisia fragrans",
+   "thai": "กวนอิมพันมือ",
+   "english": "False Bromeliad Plant",
+   "family": "Commelinaceae",
+   "safety": false
+  },
+  {
+   "idx": 127,
+   "id": 159681,
+   "name": "Callisia repens",
+   "thai": "",
+   "english": "Creeping Inch Plant",
+   "family": "Commelinaceae",
+   "safety": false
+  },
+  {
+   "idx": 128,
+   "id": 159698,
+   "name": "Calophyllum inophyllum",
+   "thai": "กระทิง",
+   "english": "Alexandrian Laurel",
+   "family": "Calophyllaceae",
+   "safety": false
+  },
+  {
+   "idx": 129,
+   "id": 280673,
+   "name": "Calopogonium mucunoides",
+   "thai": "",
+   "english": "Calopo",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 130,
+   "id": 67574,
+   "name": "Calotropis gigantea",
+   "thai": "รักดอกม่วง",
+   "english": "crown flower",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 131,
+   "id": 123005,
+   "name": "Camellia sinensis",
+   "thai": "ชา",
+   "english": "tea",
+   "family": "Theaceae",
+   "safety": false
+  },
+  {
+   "idx": 132,
+   "id": 154842,
+   "name": "Cananga odorata",
+   "thai": "สะบันงา",
+   "english": "Ylang Ylang",
+   "family": "Annonaceae",
+   "safety": false
+  },
+  {
+   "idx": 133,
+   "id": 131242,
+   "name": "Canavalia rosea",
+   "thai": "ถั่วคล้าทะเล",
+   "english": "Beach Bean",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 134,
+   "id": 159818,
+   "name": "Canna glauca",
+   "thai": "",
+   "english": "water canna",
+   "family": "Cannaceae",
+   "safety": false
+  },
+  {
+   "idx": 135,
+   "id": 146643,
+   "name": "Canna indica",
+   "thai": "พุทธรักษากินหัว(สาคู)",
+   "english": "Indian shot",
+   "family": "Cannaceae",
+   "safety": false
+  },
+  {
+   "idx": 136,
+   "id": 1535043,
+   "name": "Canna × hybrida",
+   "thai": "พุทธรักษา",
+   "english": "Garden Canna",
+   "family": "Cannaceae",
+   "safety": false
+  },
+  {
+   "idx": 137,
+   "id": 75997,
+   "name": "Cannabis sativa",
+   "thai": "กัญชา",
+   "english": "Cannabis",
+   "family": "Cannabaceae",
+   "safety": false
+  },
+  {
+   "idx": 138,
+   "id": 425545,
+   "name": "Capparis micracantha",
+   "thai": "ชิงชี่",
+   "english": "",
+   "family": "Capparaceae",
+   "safety": false
+  },
+  {
+   "idx": 139,
+   "id": 48514,
+   "name": "Capsicum annuum",
+   "thai": "พริกขี้หนู พริกหยวก ฯลฯ",
+   "english": "chili pepper",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 140,
+   "id": 62944,
+   "name": "Cardiospermum halicacabum",
+   "thai": "โคกกระออม",
+   "english": "Lesser Balloon Vine",
+   "family": "Sapindaceae",
+   "safety": false
+  },
+  {
+   "idx": 141,
+   "id": 435950,
+   "name": "Carex baccans",
+   "thai": "หญ้าคมบาง",
+   "english": "",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 142,
+   "id": 346363,
+   "name": "Careya arborea",
+   "thai": "กระโดน",
+   "english": "Wild Guava",
+   "family": "Lecythidaceae",
+   "safety": false
+  },
+  {
+   "idx": 143,
+   "id": 62811,
+   "name": "Carica papaya",
+   "thai": "มะละกอ",
+   "english": "Papaya",
+   "family": "Caricaceae",
+   "safety": false
+  },
+  {
+   "idx": 144,
+   "id": 160169,
+   "name": "Caryota mitis",
+   "thai": "เต่าร้างแดง",
+   "english": "Burmese Fishtail-palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 145,
+   "id": 141359,
+   "name": "Caryota urens",
+   "thai": "เต่าร้าง",
+   "english": "Jaggery palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 146,
+   "id": 277115,
+   "name": "Cascabela thevetia",
+   "thai": "รำเพย",
+   "english": "Be-still tree",
+   "family": "Apocynaceae",
+   "safety": true
+  },
+  {
+   "idx": 147,
+   "id": 68679,
+   "name": "Cassia fistula",
+   "thai": "คูน",
+   "english": "Golden Shower Tree",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 148,
+   "id": 160172,
+   "name": "Cassytha filiformis",
+   "thai": "สังวาลย์พระอินทร์",
+   "english": "laurel dodder",
+   "family": "Lauraceae",
+   "safety": false
+  },
+  {
+   "idx": 149,
+   "id": 62888,
+   "name": "Casuarina equisetifolia",
+   "thai": "สนทะเล",
+   "english": "Beach Sheoak",
+   "family": "Casuarinaceae",
+   "safety": false
+  },
+  {
+   "idx": 150,
+   "id": 62924,
+   "name": "Catharanthus roseus",
+   "thai": "แพงพวยฝรั่ง",
+   "english": "Madagascar Periwinkle",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 151,
+   "id": 867069,
+   "name": "Causonis trifolia",
+   "thai": "เถาคันขาว",
+   "english": "Three-Leaved Wild Vine",
+   "family": "Vitaceae",
+   "safety": false
+  },
+  {
+   "idx": 152,
+   "id": 62809,
+   "name": "Ceiba pentandra",
+   "thai": "นุ่น",
+   "english": "Kapok Tree",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 153,
+   "id": 160259,
+   "name": "Celosia argentea",
+   "thai": "หงอนไก่",
+   "english": "Quail Grass",
+   "family": "Amaranthaceae",
+   "safety": false
+  },
+  {
+   "idx": 154,
+   "id": 76205,
+   "name": "Cenchrus echinatus",
+   "thai": "หญ้าสนกระจับ",
+   "english": "Southern Sandbur",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 155,
+   "id": 430581,
+   "name": "Cenchrus setaceus",
+   "thai": "",
+   "english": "Fountain Grass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 156,
+   "id": 1373967,
+   "name": "Cenchrus setosus",
+   "thai": "หญ้าขจรจบดอกเหลือง",
+   "english": "feathery pennisetum",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 157,
+   "id": 160294,
+   "name": "Centella asiatica",
+   "thai": "บัวบก",
+   "english": "Indian pennywort",
+   "family": "Apiaceae",
+   "safety": false
+  },
+  {
+   "idx": 158,
+   "id": 160297,
+   "name": "Centratherum punctatum",
+   "thai": "กระดุมไพลิน",
+   "english": "Brazilian bachelor's button",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 159,
+   "id": 321915,
+   "name": "Centrosema molle",
+   "thai": "ถั่วลาย",
+   "english": "soft butterfly-pea",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 160,
+   "id": 127682,
+   "name": "Centrosema pubescens",
+   "thai": "ถั่วลาย",
+   "english": "Sentro",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 161,
+   "id": 127681,
+   "name": "Centrosema virginianum",
+   "thai": "",
+   "english": "butterfly pea",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 162,
+   "id": 60997,
+   "name": "Ceratophyllum demersum",
+   "thai": "สาหร่ายพุงชะโด",
+   "english": "coontail",
+   "family": "Ceratophyllaceae",
+   "safety": false
+  },
+  {
+   "idx": 163,
+   "id": 160357,
+   "name": "Ceratopteris thalictroides",
+   "thai": "กูดเขากวางน้ำ",
+   "english": "Water Fern",
+   "family": "Pteridaceae",
+   "safety": false
+  },
+  {
+   "idx": 164,
+   "id": 336787,
+   "name": "Cerbera manghas",
+   "thai": "ตีนเป็ดทราย",
+   "english": "Grey Milkwood",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 165,
+   "id": 343758,
+   "name": "Cerbera odollam",
+   "thai": "ตีนเป็ดน้ำ",
+   "english": "Pong Pong",
+   "family": "Apocynaceae",
+   "safety": true
+  },
+  {
+   "idx": 166,
+   "id": 320319,
+   "name": "Cereus repandus",
+   "thai": "",
+   "english": "Venezuelan apple cactus",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 167,
+   "id": 76225,
+   "name": "Cestrum nocturnum",
+   "thai": "ราตรี",
+   "english": "night jessamine",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 168,
+   "id": 76237,
+   "name": "Chamaecyparis lawsoniana",
+   "thai": "",
+   "english": "Lawson's cypress",
+   "family": "Cupressaceae",
+   "safety": false
+  },
+  {
+   "idx": 169,
+   "id": 361659,
+   "name": "Chassalia curviflora",
+   "thai": "เข็มพระราม",
+   "english": "Curved Flower Woody Chassalia",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 170,
+   "id": 160519,
+   "name": "Chloris barbata",
+   "thai": "หญ้ารังนก",
+   "english": "Finger Grass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 171,
+   "id": 322492,
+   "name": "Chlorophytum comosum",
+   "thai": "",
+   "english": "Spider plant",
+   "family": "Asparagaceae",
+   "safety": true
+  },
+  {
+   "idx": 172,
+   "id": 369851,
+   "name": "Christella dentata",
+   "thai": "",
+   "english": "Soft Fern",
+   "family": "Thelypteridaceae",
+   "safety": false
+  },
+  {
+   "idx": 173,
+   "id": 199400,
+   "name": "Chromolaena odorata",
+   "thai": "สาบเสือ",
+   "english": "Siam weed",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 174,
+   "id": 276548,
+   "name": "Chrysalidocarpus lutescens",
+   "thai": "หมากเหลือง",
+   "english": "Areca Palm",
+   "family": "Arecaceae",
+   "safety": true
+  },
+  {
+   "idx": 175,
+   "id": 48876,
+   "name": "Chrysophyllum cainito",
+   "thai": "สตาร์แอปเปิล",
+   "english": "Star Apple",
+   "family": "Sapotaceae",
+   "safety": false
+  },
+  {
+   "idx": 176,
+   "id": 160547,
+   "name": "Chrysopogon aciculatus",
+   "thai": "หญ้าเจ้าชู้",
+   "english": "Wild Oat Grass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 177,
+   "id": 345591,
+   "name": "Chrysothemis pulchella",
+   "thai": "กาสะลองป่า",
+   "english": "Sunset Bells",
+   "family": "Gesneriaceae",
+   "safety": false
+  },
+  {
+   "idx": 178,
+   "id": 342728,
+   "name": "Cissus quadrangularis",
+   "thai": "เพชรสังฆาต",
+   "english": "Adamant creeper",
+   "family": "Vitaceae",
+   "safety": false
+  },
+  {
+   "idx": 179,
+   "id": 160656,
+   "name": "Citharexylum spinosum",
+   "thai": "บุหงาส่าหรี",
+   "english": "Spiny Fiddlewood",
+   "family": "Verbenaceae",
+   "safety": false
+  },
+  {
+   "idx": 180,
+   "id": 70054,
+   "name": "Citrullus lanatus",
+   "thai": "แตงโม",
+   "english": "Watermelon",
+   "family": "Cucurbitaceae",
+   "safety": false
+  },
+  {
+   "idx": 181,
+   "id": 343817,
+   "name": "Citrus japonica",
+   "thai": "ส้มจี๊ด",
+   "english": "Kumquat",
+   "family": "Rutaceae",
+   "safety": false
+  },
+  {
+   "idx": 182,
+   "id": 54299,
+   "name": "Citrus maxima",
+   "thai": "ส้มโอ",
+   "english": "Pomelo",
+   "family": "Rutaceae",
+   "safety": false
+  },
+  {
+   "idx": 183,
+   "id": 331122,
+   "name": "Citrus × aurantium",
+   "thai": "ส้มซ่า ส้มแมนดาริน ฯลฯ",
+   "english": "Orange",
+   "family": "Rutaceae",
+   "safety": false
+  },
+  {
+   "idx": 184,
+   "id": 331124,
+   "name": "Citrus × limon",
+   "thai": "เลมอน",
+   "english": "Lemon",
+   "family": "Rutaceae",
+   "safety": false
+  },
+  {
+   "idx": 185,
+   "id": 708697,
+   "name": "Citrus × microcarpa",
+   "thai": "",
+   "english": "calamondin",
+   "family": "Rutaceae",
+   "safety": false
+  },
+  {
+   "idx": 186,
+   "id": 128928,
+   "name": "Cleome gynandra",
+   "thai": "ผักเสี้ยน",
+   "english": "Spiderwisp",
+   "family": "Cleomaceae",
+   "safety": false
+  },
+  {
+   "idx": 187,
+   "id": 559683,
+   "name": "Cleome houtteana",
+   "thai": "",
+   "english": "Spider flower",
+   "family": "Cleomaceae",
+   "safety": false
+  },
+  {
+   "idx": 188,
+   "id": 160705,
+   "name": "Cleome rutidosperma",
+   "thai": "ผักเสี้ยนขน",
+   "english": "Purple Cleome",
+   "family": "Cleomaceae",
+   "safety": false
+  },
+  {
+   "idx": 189,
+   "id": 160710,
+   "name": "Cleome viscosa",
+   "thai": "ผักเสี้ยนผี",
+   "english": "Asian Spiderflower",
+   "family": "Cleomaceae",
+   "safety": false
+  },
+  {
+   "idx": 190,
+   "id": 335157,
+   "name": "Clerodendrum chinense",
+   "thai": "นางแย้ม",
+   "english": "Chinese Glorybower",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 191,
+   "id": 160741,
+   "name": "Clerodendrum indicum",
+   "thai": "",
+   "english": "Turk's Turban",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 192,
+   "id": 119290,
+   "name": "Clerodendrum infortunatum",
+   "thai": "นางแย้มป่า",
+   "english": "Hill glorybower",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 193,
+   "id": 160742,
+   "name": "Clerodendrum japonicum",
+   "thai": "ปิ้งแดงดง",
+   "english": "Japanese Glorybower",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 194,
+   "id": 343901,
+   "name": "Clerodendrum paniculatum",
+   "thai": "นมสวรรค์",
+   "english": "Pagoda Flower",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 195,
+   "id": 343820,
+   "name": "Clerodendrum quadriloculare",
+   "thai": "สาวสันทราย",
+   "english": "Starburst Bush",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 196,
+   "id": 278703,
+   "name": "Clerodendrum thomsoniae",
+   "thai": "มังกรคาบแก้ว",
+   "english": "Bleeding glorybower",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 197,
+   "id": 331118,
+   "name": "Clerodendrum × speciosum",
+   "thai": "",
+   "english": "Red Bleeding Heart Vine",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 198,
+   "id": 160759,
+   "name": "Clitoria ternatea",
+   "thai": "อัญชัน",
+   "english": "Blue Pea",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 199,
+   "id": 160760,
+   "name": "Clusia rosea",
+   "thai": "เกล็ดกระโห้",
+   "english": "autograph tree",
+   "family": "Clusiaceae",
+   "safety": false
+  },
+  {
+   "idx": 200,
+   "id": 273715,
+   "name": "Cnidoscolus aconitifolius",
+   "thai": "คะน้าเม็กซิโก",
+   "english": "Tree Spinach",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 201,
+   "id": 160766,
+   "name": "Coccinia grandis",
+   "thai": "ตำลึง",
+   "english": "Ivy gourd",
+   "family": "Cucurbitaceae",
+   "safety": false
+  },
+  {
+   "idx": 202,
+   "id": 127284,
+   "name": "Coccoloba uvifera",
+   "thai": "",
+   "english": "sea grape",
+   "family": "Polygonaceae",
+   "safety": false
+  },
+  {
+   "idx": 203,
+   "id": 132130,
+   "name": "Cochlospermum vitifolium",
+   "thai": "",
+   "english": "Buttercup Tree",
+   "family": "Bixaceae",
+   "safety": false
+  },
+  {
+   "idx": 204,
+   "id": 48865,
+   "name": "Cocos nucifera",
+   "thai": "มะพร้าว",
+   "english": "coconut palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 205,
+   "id": 127387,
+   "name": "Codiaeum variegatum",
+   "thai": "โกสน",
+   "english": "Variegated Croton",
+   "family": "Euphorbiaceae",
+   "safety": true
+  },
+  {
+   "idx": 206,
+   "id": 64342,
+   "name": "Coffea arabica",
+   "thai": "กาแฟอาราบิกา",
+   "english": "Coffee",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 207,
+   "id": 145588,
+   "name": "Coix lacryma-jobi",
+   "thai": "ลูกเดือย",
+   "english": "Job's Tears",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 208,
+   "id": 506981,
+   "name": "Coldenia procumbens",
+   "thai": "หญ้าตีนตุ๊กแก",
+   "english": "Creeping Coldenia",
+   "family": "Boraginaceae",
+   "safety": false
+  },
+  {
+   "idx": 209,
+   "id": 963468,
+   "name": "Coleus amboinicus",
+   "thai": "หูเสือ",
+   "english": "Indian Borage",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 210,
+   "id": 291284,
+   "name": "Coleus scutellarioides",
+   "thai": "ฤๅษีผสม",
+   "english": "Coleus",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 211,
+   "id": 122835,
+   "name": "Colocasia esculenta",
+   "thai": "เผือก",
+   "english": "Taro",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 212,
+   "id": 51593,
+   "name": "Colubrina asiatica",
+   "thai": "",
+   "english": "latherleaf",
+   "family": "Rhamnaceae",
+   "safety": false
+  },
+  {
+   "idx": 213,
+   "id": 284831,
+   "name": "Combretum indicum",
+   "thai": "เล็บมือนาง",
+   "english": "Rangoon Creeper",
+   "family": "Combretaceae",
+   "safety": false
+  },
+  {
+   "idx": 214,
+   "id": 76425,
+   "name": "Commelina benghalensis",
+   "thai": "ผักปลาบใบกว้าง",
+   "english": "Benghal Dayflower",
+   "family": "Commelinaceae",
+   "safety": false
+  },
+  {
+   "idx": 215,
+   "id": 160818,
+   "name": "Commelina diffusa",
+   "thai": "ผักปลาบใบแคบ",
+   "english": "Scrambling Dayflower",
+   "family": "Commelinaceae",
+   "safety": false
+  },
+  {
+   "idx": 216,
+   "id": 62850,
+   "name": "Conocarpus erectus",
+   "thai": "กระดุมไม้ใบเงิน",
+   "english": "Green Buttonwood",
+   "family": "Combretaceae",
+   "safety": false
+  },
+  {
+   "idx": 217,
+   "id": 160865,
+   "name": "Corchorus aestuans",
+   "thai": "กระเจานา",
+   "english": "East Indian Mallow",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 218,
+   "id": 160878,
+   "name": "Cordia sebestena",
+   "thai": "หมันแดง",
+   "english": "Scarlet Cordia",
+   "family": "Boraginaceae",
+   "safety": false
+  },
+  {
+   "idx": 219,
+   "id": 123572,
+   "name": "Cordyline fruticosa",
+   "thai": "หมากผู้หมากเมีย",
+   "english": "Ti",
+   "family": "Asparagaceae",
+   "safety": false
+  },
+  {
+   "idx": 220,
+   "id": 67759,
+   "name": "Coriandrum sativum",
+   "thai": "ผักชี",
+   "english": "coriander",
+   "family": "Apiaceae",
+   "safety": false
+  },
+  {
+   "idx": 221,
+   "id": 68562,
+   "name": "Cosmos bipinnatus",
+   "thai": "ดาวกระจายฝรั่ง",
+   "english": "garden cosmos",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 222,
+   "id": 160941,
+   "name": "Cosmos caudatus",
+   "thai": "",
+   "english": "king's salad",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 223,
+   "id": 48651,
+   "name": "Cosmos sulphureus",
+   "thai": "ดาวกระจายเหลือง",
+   "english": "Yellow Cosmos",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 224,
+   "id": 345571,
+   "name": "Costus woodsonii",
+   "thai": "เอื้องหมายนาดอกแดง",
+   "english": "Red Button Ginger",
+   "family": "Costaceae",
+   "safety": false
+  },
+  {
+   "idx": 225,
+   "id": 48163,
+   "name": "Couroupita guianensis",
+   "thai": "ลูกปืนใหญ่",
+   "english": "Cannonball Tree",
+   "family": "Lecythidaceae",
+   "safety": false
+  },
+  {
+   "idx": 226,
+   "id": 160957,
+   "name": "Crassocephalum crepidioides",
+   "thai": "ผักกาดช้าง",
+   "english": "redflower ragleaf",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 227,
+   "id": 430893,
+   "name": "Crateva adansonii",
+   "thai": "กุ่มบก",
+   "english": "Sacred Garlic Pear",
+   "family": "Capparaceae",
+   "safety": false
+  },
+  {
+   "idx": 228,
+   "id": 147260,
+   "name": "Crescentia alata",
+   "thai": "ตีนเป็ดฝรั่ง",
+   "english": "Winged Calabash",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 229,
+   "id": 161121,
+   "name": "Crescentia cujete",
+   "thai": "น้ำเต้าต้น",
+   "english": "Calabash Tree",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 230,
+   "id": 161124,
+   "name": "Crinum asiaticum",
+   "thai": "พลับพลึง",
+   "english": "Tree Crinum",
+   "family": "Amaryllidaceae",
+   "safety": false
+  },
+  {
+   "idx": 231,
+   "id": 344178,
+   "name": "Crossandra infundibuliformis",
+   "thai": "สังกรณีใบมัน",
+   "english": "Firecracker-flower",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 232,
+   "id": 355020,
+   "name": "Crossostephium chinense",
+   "thai": "เบญจมาศเงิน",
+   "english": "",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 233,
+   "id": 161146,
+   "name": "Crotalaria pallida",
+   "thai": "หิ่งเม่น",
+   "english": "Streaked Rattlepod",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 234,
+   "id": 427405,
+   "name": "Croton bonplandianus",
+   "thai": "เปล้าทุ่ง",
+   "english": "Bonpland's croton",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 235,
+   "id": 282215,
+   "name": "Croton hirtus",
+   "thai": "เปล้าล้มลุก",
+   "english": "Hairy Croton",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 236,
+   "id": 76538,
+   "name": "Cucumis melo",
+   "thai": "",
+   "english": "Muskmelon",
+   "family": "Cucurbitaceae",
+   "safety": false
+  },
+  {
+   "idx": 237,
+   "id": 54919,
+   "name": "Cucumis sativus",
+   "thai": "แตงกวา",
+   "english": "Cucumber",
+   "family": "Cucurbitaceae",
+   "safety": false
+  },
+  {
+   "idx": 238,
+   "id": 122869,
+   "name": "Cucurbita moschata",
+   "thai": "ฟักทอง",
+   "english": "Squash",
+   "family": "Cucurbitaceae",
+   "safety": false
+  },
+  {
+   "idx": 239,
+   "id": 161257,
+   "name": "Cuphea hyssopifolia",
+   "thai": "หลิวไต้หวัน",
+   "english": "False heather",
+   "family": "Lythraceae",
+   "safety": false
+  },
+  {
+   "idx": 240,
+   "id": 436077,
+   "name": "Cyanotis axillaris",
+   "thai": "ผักปลาบนา",
+   "english": "Creeping Cradle Plant",
+   "family": "Commelinaceae",
+   "safety": false
+  },
+  {
+   "idx": 241,
+   "id": 343769,
+   "name": "Cyanotis cristata",
+   "thai": "หญ้าหัวรากน้อย",
+   "english": "Crested Cat Ears",
+   "family": "Commelinaceae",
+   "safety": false
+  },
+  {
+   "idx": 242,
+   "id": 130374,
+   "name": "Cyanthillium cinereum",
+   "thai": "หญ้าละออง",
+   "english": "little ironweed",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 243,
+   "id": 208765,
+   "name": "Cyathula prostrata",
+   "thai": "พันงูแดง",
+   "english": "Prostrate Pastureweed",
+   "family": "Amaranthaceae",
+   "safety": false
+  },
+  {
+   "idx": 244,
+   "id": 129783,
+   "name": "Cycas revoluta",
+   "thai": "",
+   "english": "Sago cycad",
+   "family": "Cycadaceae",
+   "safety": true
+  },
+  {
+   "idx": 245,
+   "id": 369393,
+   "name": "Cyclosorus interruptus",
+   "thai": "ผักกูดช้าง",
+   "english": "Swamp Shield-fern",
+   "family": "Thelypteridaceae",
+   "safety": false
+  },
+  {
+   "idx": 246,
+   "id": 123728,
+   "name": "Cymbopogon citratus",
+   "thai": "ตะไคร้",
+   "english": "Lemon Grass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 247,
+   "id": 58371,
+   "name": "Cynodon dactylon",
+   "thai": "หญ้าแพรก",
+   "english": "Bermuda grass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 248,
+   "id": 208766,
+   "name": "Cyperus alternifolius",
+   "thai": "กกรังกา",
+   "english": "Umbrella Papyrus",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 249,
+   "id": 779116,
+   "name": "Cyperus aromaticus",
+   "thai": "",
+   "english": "Aromatic Kyllinga",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 250,
+   "id": 489795,
+   "name": "Cyperus brevifolius",
+   "thai": "กกตุ้มหู(กกดอกขาว)",
+   "english": "Shortleaf Spikesedge",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 251,
+   "id": 161424,
+   "name": "Cyperus compressus",
+   "thai": "กกดอกแบน",
+   "english": "Poorland Flatsedge",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 252,
+   "id": 59051,
+   "name": "Cyperus difformis",
+   "thai": "กกขนาก",
+   "english": "Variable Flatsedge",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 253,
+   "id": 76589,
+   "name": "Cyperus iria",
+   "thai": "กกทราย",
+   "english": "Rice flat-sedge",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 254,
+   "id": 507628,
+   "name": "Cyperus mindorensis",
+   "thai": "หญ้าตุ้มหู",
+   "english": "whitehead spikesedge",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 255,
+   "id": 63329,
+   "name": "Cyperus odoratus",
+   "thai": "กกขจร",
+   "english": "Fragrant flatsedge",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 256,
+   "id": 161469,
+   "name": "Cyperus papyrus",
+   "thai": "กกอียิปต์",
+   "english": "Papyrus sedge",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 257,
+   "id": 76593,
+   "name": "Cyperus rotundus",
+   "thai": "หญ้าแห้วหมู",
+   "english": "Purple nutsedge",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 258,
+   "id": 344274,
+   "name": "Cyrtostachys renda",
+   "thai": "หมากแดง",
+   "english": "red sealing wax palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 259,
+   "id": 76599,
+   "name": "Dactyloctenium aegyptium",
+   "thai": "หญ้าปากควาย",
+   "english": "Durban Crowfoot",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 260,
+   "id": 161582,
+   "name": "Dahlia pinnata",
+   "thai": "",
+   "english": "Garden Dahlia",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 261,
+   "id": 48602,
+   "name": "Datura metel",
+   "thai": "ลำโพง",
+   "english": "metel devil's trumpet",
+   "family": "Solanaceae",
+   "safety": true
+  },
+  {
+   "idx": 262,
+   "id": 425336,
+   "name": "Davallia solida",
+   "thai": "เฟินนาคราชใบหยาบ",
+   "english": "giant hare's foot fern",
+   "family": "Davalliaceae",
+   "safety": false
+  },
+  {
+   "idx": 263,
+   "id": 62839,
+   "name": "Delonix regia",
+   "thai": "หางนกยูงฝรั่ง",
+   "english": "Flamboyant",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 264,
+   "id": 344994,
+   "name": "Dendrobium crumenatum",
+   "thai": "หวายตะมอย",
+   "english": "Dove flower",
+   "family": "Orchidaceae",
+   "safety": false
+  },
+  {
+   "idx": 265,
+   "id": 354252,
+   "name": "Derris trifoliata",
+   "thai": "ถอบแถบทะเล",
+   "english": "Common Derris",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 266,
+   "id": 346164,
+   "name": "Dianella ensifolia",
+   "thai": "หญ้าหนูต้น",
+   "english": "cerulean flax-lily",
+   "family": "Asphodelaceae",
+   "safety": false
+  },
+  {
+   "idx": 267,
+   "id": 161811,
+   "name": "Dichanthium annulatum",
+   "thai": "หญ้าแหวน",
+   "english": "Kleberg's bluestem",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 268,
+   "id": 52492,
+   "name": "Dicranopteris linearis",
+   "thai": "กูดปิ้ด",
+   "english": "false staghorn fern",
+   "family": "Gleicheniaceae",
+   "safety": false
+  },
+  {
+   "idx": 269,
+   "id": 206266,
+   "name": "Dieffenbachia seguine",
+   "thai": "สาวน้อยประแป้ง",
+   "english": "tuftroot",
+   "family": "Araceae",
+   "safety": true
+  },
+  {
+   "idx": 270,
+   "id": 53983,
+   "name": "Digitalis purpurea",
+   "thai": "",
+   "english": "purple foxglove",
+   "family": "Plantaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 271,
+   "id": 76657,
+   "name": "Digitaria ciliaris",
+   "thai": "หญ้าตีนนก",
+   "english": "Tropical Finger-grass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 272,
+   "id": 327691,
+   "name": "Dillenia indica",
+   "thai": "มะตาด",
+   "english": "elephant apple",
+   "family": "Dilleniaceae",
+   "safety": false
+  },
+  {
+   "idx": 273,
+   "id": 191503,
+   "name": "Dimocarpus longan",
+   "thai": "ลำไย",
+   "english": "Longan",
+   "family": "Sapindaceae",
+   "safety": false
+  },
+  {
+   "idx": 274,
+   "id": 161930,
+   "name": "Dioscorea alata",
+   "thai": "มันเสา",
+   "english": "Purple yam",
+   "family": "Dioscoreaceae",
+   "safety": false
+  },
+  {
+   "idx": 275,
+   "id": 84537,
+   "name": "Dioscorea bulbifera",
+   "thai": "มันกะทาด",
+   "english": "air potato",
+   "family": "Dioscoreaceae",
+   "safety": false
+  },
+  {
+   "idx": 276,
+   "id": 83468,
+   "name": "Diospyros kaki",
+   "thai": "พลับจีน",
+   "english": "Japanese Persimmon",
+   "family": "Ebenaceae",
+   "safety": false
+  },
+  {
+   "idx": 277,
+   "id": 161950,
+   "name": "Diplazium esculentum",
+   "thai": "ผักกูดขาว",
+   "english": "Vegetable Fern",
+   "family": "Athyriaceae",
+   "safety": false
+  },
+  {
+   "idx": 278,
+   "id": 372044,
+   "name": "Dischidia nummularia",
+   "thai": "เดฟกระดุม",
+   "english": "String of Nickels",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 279,
+   "id": 1520624,
+   "name": "Distimake vitifolius",
+   "thai": "จิงจ้อเหลือง",
+   "english": "",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 280,
+   "id": 584095,
+   "name": "Dolichandra unguis-cati",
+   "thai": "เหลืองชัชวาล",
+   "english": "Catclaw vine",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 281,
+   "id": 123571,
+   "name": "Dracaena angustifolia",
+   "thai": "ค้อนหมาขาว",
+   "english": "Suji",
+   "family": "Asparagaceae",
+   "safety": false
+  },
+  {
+   "idx": 282,
+   "id": 126515,
+   "name": "Dracaena fragrans",
+   "thai": "วาสนา",
+   "english": "cornstalk dracaena",
+   "family": "Asparagaceae",
+   "safety": false
+  },
+  {
+   "idx": 283,
+   "id": 126510,
+   "name": "Dracaena reflexa",
+   "thai": "ซองออฟอินเดีย",
+   "english": "Song of India",
+   "family": "Asparagaceae",
+   "safety": false
+  },
+  {
+   "idx": 284,
+   "id": 800897,
+   "name": "Dracaena sanderiana",
+   "thai": "ไผ่กวนอิม",
+   "english": "Lucky Bamboo",
+   "family": "Asparagaceae",
+   "safety": true
+  },
+  {
+   "idx": 285,
+   "id": 191715,
+   "name": "Drosera burmanni",
+   "thai": "จอกบ่วาย",
+   "english": "tropical sundew",
+   "family": "Droseraceae",
+   "safety": false
+  },
+  {
+   "idx": 286,
+   "id": 191717,
+   "name": "Drosera indica",
+   "thai": "หญ้าน้ำค้าง",
+   "english": "Indian Sundew",
+   "family": "Droseraceae",
+   "safety": false
+  },
+  {
+   "idx": 287,
+   "id": 713709,
+   "name": "Drosera lunata",
+   "thai": "หญ้าไฟตะกาด",
+   "english": "",
+   "family": "Droseraceae",
+   "safety": false
+  },
+  {
+   "idx": 288,
+   "id": 48556,
+   "name": "Drymaria cordata",
+   "thai": "",
+   "english": "whitesnow",
+   "family": "Caryophyllaceae",
+   "safety": false
+  },
+  {
+   "idx": 289,
+   "id": 871544,
+   "name": "Drynaria coronans",
+   "thai": "กูดอ้อมกูดเวียน",
+   "english": "Rock-ginger Fern",
+   "family": "Polypodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 290,
+   "id": 154637,
+   "name": "Drynaria quercifolia",
+   "thai": "กระแตไต่ไม้ใหญ่",
+   "english": "Oakleaf fern",
+   "family": "Polypodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 291,
+   "id": 369879,
+   "name": "Drynaria rigidula",
+   "thai": "กระปรอกเล็ก",
+   "english": "basket fern",
+   "family": "Polypodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 292,
+   "id": 162153,
+   "name": "Duranta erecta",
+   "thai": "เทียนหยด",
+   "english": "Skyflower",
+   "family": "Verbenaceae",
+   "safety": false
+  },
+  {
+   "idx": 293,
+   "id": 64443,
+   "name": "Durio zibethinus",
+   "thai": "ทุเรียนบ้าน",
+   "english": "Durian",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 294,
+   "id": 76755,
+   "name": "Echinochloa colona",
+   "thai": "หญ้าข้าวนก",
+   "english": "Jungle Rice",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 295,
+   "id": 60283,
+   "name": "Echinochloa crus-galli",
+   "thai": "",
+   "english": "barnyardgrass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 296,
+   "id": 120212,
+   "name": "Echinodorus cordifolius",
+   "thai": "บัวอเมซอน",
+   "english": "Creeping burhead",
+   "family": "Alismataceae",
+   "safety": false
+  },
+  {
+   "idx": 297,
+   "id": 438589,
+   "name": "Echinopsis oxygona",
+   "thai": "",
+   "english": "Easter Lily Cactus",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 298,
+   "id": 76765,
+   "name": "Eclipta prostrata",
+   "thai": "กะเม็ง",
+   "english": "False Daisy",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 299,
+   "id": 357658,
+   "name": "Ehretia microphylla",
+   "thai": "ชาฮกเกี้ยน",
+   "english": "Fukien tea tree",
+   "family": "Boraginaceae",
+   "safety": false
+  },
+  {
+   "idx": 300,
+   "id": 132576,
+   "name": "Elaeis guineensis",
+   "thai": "ปาล์มน้ำมัน",
+   "english": "African oil palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 301,
+   "id": 289582,
+   "name": "Elephantopus scaber",
+   "thai": "โด่ไม่รู้ล้ม",
+   "english": "Prickly-leaved elephant's foot",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 302,
+   "id": 76790,
+   "name": "Eleusine indica",
+   "thai": "หญ้าตีนกา",
+   "english": "Goose Grass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 303,
+   "id": 121287,
+   "name": "Emilia sonchifolia",
+   "thai": "หูปลาช่อน",
+   "english": "lilac tasselflower",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 304,
+   "id": 584501,
+   "name": "Entada rheedei",
+   "thai": "สะบ้า",
+   "english": "African Dream Herb",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 305,
+   "id": 69223,
+   "name": "Epipremnum aureum",
+   "thai": "พลูด่าง",
+   "english": "Golden Pothos",
+   "family": "Araceae",
+   "safety": true
+  },
+  {
+   "idx": 306,
+   "id": 124423,
+   "name": "Epipremnum pinnatum",
+   "thai": "พลูฉีก",
+   "english": "Dragon-tail",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 307,
+   "id": 286913,
+   "name": "Episcia cupreata",
+   "thai": "พรมกำมะหยี่",
+   "english": "Flame Violet",
+   "family": "Gesneriaceae",
+   "safety": false
+  },
+  {
+   "idx": 308,
+   "id": 162372,
+   "name": "Equisetum ramosissimum",
+   "thai": "หญ้าถอดปล้อง",
+   "english": "Branched Horsetail",
+   "family": "Equisetaceae",
+   "safety": false
+  },
+  {
+   "idx": 309,
+   "id": 162414,
+   "name": "Eragrostis tenella",
+   "thai": "หญ้าไข่เห็บเล็ก",
+   "english": "Feather Lovegrass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 310,
+   "id": 162702,
+   "name": "Eryngium foetidum",
+   "thai": "ผักชีฝรั่ง",
+   "english": "Mexican Culantro",
+   "family": "Apiaceae",
+   "safety": false
+  },
+  {
+   "idx": 311,
+   "id": 139168,
+   "name": "Erythrina variegata",
+   "thai": "ทองหลางลาย",
+   "english": "Indian coral tree",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 312,
+   "id": 126577,
+   "name": "Etlingera elatior",
+   "thai": "ดาหลา",
+   "english": "Torch ginger",
+   "family": "Zingiberaceae",
+   "safety": false
+  },
+  {
+   "idx": 313,
+   "id": 64128,
+   "name": "Eucalyptus camaldulensis",
+   "thai": "",
+   "english": "River Red Gum",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 314,
+   "id": 123757,
+   "name": "Eucalyptus deglupta",
+   "thai": "",
+   "english": "Rainbow Gum",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 315,
+   "id": 427629,
+   "name": "Eulophia graminea",
+   "thai": "หัวข้าวต้ม",
+   "english": "Chinese Crown Orchid",
+   "family": "Orchidaceae",
+   "safety": false
+  },
+  {
+   "idx": 316,
+   "id": 131154,
+   "name": "Eupatorium capillifolium",
+   "thai": "",
+   "english": "dogfennel",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 317,
+   "id": 77109,
+   "name": "Euphorbia cyathophora",
+   "thai": "ใบต่างดอก",
+   "english": "wild poinsettia",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 318,
+   "id": 192234,
+   "name": "Euphorbia geroldii",
+   "thai": "โป๊ยเซียนไร้หนาม",
+   "english": "Thornless Crown of Thorns",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 319,
+   "id": 162829,
+   "name": "Euphorbia heterophylla",
+   "thai": "หญ้ายาง",
+   "english": "painted spurge",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 320,
+   "id": 131560,
+   "name": "Euphorbia hirta",
+   "thai": "น้ำนมราชสีห์",
+   "english": "Asthma Plant",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 321,
+   "id": 275384,
+   "name": "Euphorbia hypericifolia",
+   "thai": "ไวท์คริสต์มาสแคระ",
+   "english": "graceful spurge",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 322,
+   "id": 62934,
+   "name": "Euphorbia lactea",
+   "thai": "หยกนำโชค",
+   "english": "Mottled Spurge",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 323,
+   "id": 202278,
+   "name": "Euphorbia leucocephala",
+   "thai": "",
+   "english": "pascuita",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 324,
+   "id": 162839,
+   "name": "Euphorbia milii",
+   "thai": "โป๊ยเซียน",
+   "english": "Crown-of-Thorns",
+   "family": "Euphorbiaceae",
+   "safety": true
+  },
+  {
+   "idx": 325,
+   "id": 131563,
+   "name": "Euphorbia ophthalmica",
+   "thai": "น้ำนมราชสีห์ฟลอริดา",
+   "english": "Florida Hammock Sandmat",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 326,
+   "id": 200053,
+   "name": "Euphorbia prostrata",
+   "thai": "หญ้ารก",
+   "english": "prostrate sandmat",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 327,
+   "id": 162845,
+   "name": "Euphorbia pulcherrima",
+   "thai": "คริสต์มาส",
+   "english": "Poinsettia",
+   "family": "Euphorbiaceae",
+   "safety": true
+  },
+  {
+   "idx": 328,
+   "id": 200054,
+   "name": "Euphorbia serpens",
+   "thai": "",
+   "english": "Matted Sandmat",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 329,
+   "id": 200055,
+   "name": "Euphorbia thymifolia",
+   "thai": "น้ำนมราชสีห์เล็ก",
+   "english": "Red Caustic-creeper",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 330,
+   "id": 162855,
+   "name": "Euphorbia tirucalli",
+   "thai": "พญาไร้ใบ",
+   "english": "Fire Stick",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 331,
+   "id": 273713,
+   "name": "Euphorbia tithymaloides",
+   "thai": "แสยก",
+   "english": "Devil's Backbone",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 332,
+   "id": 322318,
+   "name": "Euphorbia trigona",
+   "thai": "สลัดได",
+   "english": "African Milk Weed",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 333,
+   "id": 162913,
+   "name": "Evolvulus alsinoides",
+   "thai": "",
+   "english": "tropical speedwell",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 334,
+   "id": 83424,
+   "name": "Evolvulus glomeratus",
+   "thai": "",
+   "english": "Blue daze",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 335,
+   "id": 83417,
+   "name": "Evolvulus nummularius",
+   "thai": "ใบต่างเหรียญ",
+   "english": "Dwarf Morning Glory",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 336,
+   "id": 192360,
+   "name": "Excoecaria agallocha",
+   "thai": "ตาตุ่มทะเล",
+   "english": "milky mangrove",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 337,
+   "id": 361868,
+   "name": "Ficus auriculata",
+   "thai": "มะเดื่อหว้า",
+   "english": "Roxburgh fig",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 338,
+   "id": 54880,
+   "name": "Ficus benghalensis",
+   "thai": "นิโครธ",
+   "english": "Indian banyan",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 339,
+   "id": 50996,
+   "name": "Ficus benjamina",
+   "thai": "ไทรย้อยใบแหลม",
+   "english": "Weeping fig",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 340,
+   "id": 425613,
+   "name": "Ficus caulocarpa",
+   "thai": "ไทรก้านเหลือง",
+   "english": "Stem-fruited Fig",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 341,
+   "id": 126507,
+   "name": "Ficus elastica",
+   "thai": "ยางอินเดีย",
+   "english": "rubber plant",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 342,
+   "id": 369426,
+   "name": "Ficus hispida",
+   "thai": "มะเดื่อปล้อง",
+   "english": "Opposite Leaf Fig",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 343,
+   "id": 201458,
+   "name": "Ficus lyrata",
+   "thai": "ไทรใบสัก",
+   "english": "Fiddle-leaf Fig",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 344,
+   "id": 54982,
+   "name": "Ficus microcarpa",
+   "thai": "ไทรย้อยใบทู่",
+   "english": "Chinese banyan",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 345,
+   "id": 162972,
+   "name": "Ficus pumila",
+   "thai": "ตีนตุ๊กแก",
+   "english": "Climbing fig",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 346,
+   "id": 369433,
+   "name": "Ficus racemosa",
+   "thai": "มะเดื่ออุทุมพร",
+   "english": "Cluster Fig",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 347,
+   "id": 127514,
+   "name": "Ficus religiosa",
+   "thai": "โพ",
+   "english": "Sacred fig",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 348,
+   "id": 343952,
+   "name": "Ficus variegata",
+   "thai": "ผูก",
+   "english": "Common Red-stem Fig",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 349,
+   "id": 129546,
+   "name": "Ficus virens",
+   "thai": "ผักเลือด",
+   "english": "White fig",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 350,
+   "id": 141162,
+   "name": "Fimbristylis dichotoma",
+   "thai": "กกนิ้วหนู",
+   "english": "Common Fringe-rush",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 351,
+   "id": 162985,
+   "name": "Fimbristylis littoralis",
+   "thai": "",
+   "english": "Grass-like Fimbry",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 352,
+   "id": 431037,
+   "name": "Firmiana colorata",
+   "thai": "ปอฝ้าย",
+   "english": "",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 353,
+   "id": 163027,
+   "name": "Flacourtia indica",
+   "thai": "ตะขบป่า",
+   "english": "governors-plum",
+   "family": "Salicaceae",
+   "safety": false
+  },
+  {
+   "idx": 354,
+   "id": 360343,
+   "name": "Flagellaria indica",
+   "thai": "หวายลิง",
+   "english": "Indian Bushcane",
+   "family": "Flagellariaceae",
+   "safety": false
+  },
+  {
+   "idx": 355,
+   "id": 163033,
+   "name": "Flemingia strobilifera",
+   "thai": "นูดพระ",
+   "english": "wild hops",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 356,
+   "id": 427685,
+   "name": "Floscopa scandens",
+   "thai": "ผักปลาบช้าง",
+   "english": "Climbing Flowering Broom",
+   "family": "Commelinaceae",
+   "safety": false
+  },
+  {
+   "idx": 357,
+   "id": 340143,
+   "name": "Flueggea virosa",
+   "thai": "ก้างปลาขาว",
+   "english": "snowberrytree",
+   "family": "Phyllanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 358,
+   "id": 55366,
+   "name": "Fragaria × ananassa",
+   "thai": "",
+   "english": "garden strawberry",
+   "family": "Rosaceae",
+   "safety": false
+  },
+  {
+   "idx": 359,
+   "id": 163131,
+   "name": "Furcraea foetida",
+   "thai": "",
+   "english": "Mauritius hemp",
+   "family": "Asparagaceae",
+   "safety": false
+  },
+  {
+   "idx": 360,
+   "id": 56170,
+   "name": "Galinsoga quadriradiata",
+   "thai": "ทหารกล้าใบขน",
+   "english": "shaggy soldier",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 361,
+   "id": 131594,
+   "name": "Galphimia gracilis",
+   "thai": "",
+   "english": "goldshower",
+   "family": "Malpighiaceae",
+   "safety": false
+  },
+  {
+   "idx": 362,
+   "id": 210990,
+   "name": "Gardenia jasminoides",
+   "thai": "พุดซ้อน",
+   "english": "common gardenia",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 363,
+   "id": 1441401,
+   "name": "Geophila herbacea",
+   "thai": "มะลิดิน",
+   "english": "snake pennywort",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 364,
+   "id": 349270,
+   "name": "Gerbera jamesonii",
+   "thai": "",
+   "english": "Barberton Daisy",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 365,
+   "id": 64350,
+   "name": "Ginkgo biloba",
+   "thai": "แปะก๊วย",
+   "english": "ginkgo",
+   "family": "Ginkgoaceae",
+   "safety": false
+  },
+  {
+   "idx": 366,
+   "id": 163327,
+   "name": "Gliricidia sepium",
+   "thai": "แคฝรั่ง",
+   "english": "Fence Post Tree",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 367,
+   "id": 141177,
+   "name": "Gloriosa superba",
+   "thai": "ดองดึง",
+   "english": "flame lily",
+   "family": "Colchicaceae",
+   "safety": true
+  },
+  {
+   "idx": 368,
+   "id": 120358,
+   "name": "Gmelina arborea",
+   "thai": "ซ้อ",
+   "english": "Kashmir tree",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 369,
+   "id": 866778,
+   "name": "Goeppertia majestica",
+   "thai": "คล้าเสน่ห์นางพิมพ์",
+   "english": "",
+   "family": "Marantaceae",
+   "safety": false
+  },
+  {
+   "idx": 370,
+   "id": 281273,
+   "name": "Gomphocarpus physocarpus",
+   "thai": "",
+   "english": "balloonplant",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 371,
+   "id": 569876,
+   "name": "Gomphrena celosioides",
+   "thai": "บานไม่รู้โรยป่าดอกยาว",
+   "english": "prostrate globe-amaranth",
+   "family": "Amaranthaceae",
+   "safety": false
+  },
+  {
+   "idx": 372,
+   "id": 128268,
+   "name": "Gomphrena globosa",
+   "thai": "บานไม่รู้โรย",
+   "english": "Globe amaranth",
+   "family": "Amaranthaceae",
+   "safety": false
+  },
+  {
+   "idx": 373,
+   "id": 130869,
+   "name": "Gomphrena serrata",
+   "thai": "บานไม่รู้โรยป่าดอกกลม",
+   "english": "Gomphrena Weed",
+   "family": "Amaranthaceae",
+   "safety": false
+  },
+  {
+   "idx": 374,
+   "id": 121282,
+   "name": "Grangea maderaspatana",
+   "thai": "พญามุตติ",
+   "english": "Madras carpet",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 375,
+   "id": 77302,
+   "name": "Grevillea robusta",
+   "thai": "",
+   "english": "silk oak",
+   "family": "Proteaceae",
+   "safety": false
+  },
+  {
+   "idx": 376,
+   "id": 1275045,
+   "name": "Grona heterocarpos",
+   "thai": "ถั่วคนทิดิน",
+   "english": "Asian ticktrefoil",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 377,
+   "id": 1243255,
+   "name": "Grona triflora",
+   "thai": "หญ้าเกล็ดหอย",
+   "english": "creeping tick trefoil",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 378,
+   "id": 193075,
+   "name": "Guaiacum officinale",
+   "thai": "แก้วเจ้าจอม",
+   "english": "roughbark lignum-vitae",
+   "family": "Zygophyllaceae",
+   "safety": false
+  },
+  {
+   "idx": 379,
+   "id": 366267,
+   "name": "Guettarda speciosa",
+   "thai": "โกงกางหูช้าง",
+   "english": "Beach Gardenia",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 380,
+   "id": 851888,
+   "name": "Guilandina bonduc",
+   "thai": "สวาด",
+   "english": "Nickernut",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 381,
+   "id": 276734,
+   "name": "Guzmania lingulata",
+   "thai": "",
+   "english": "Scarlet-star",
+   "family": "Bromeliaceae",
+   "safety": false
+  },
+  {
+   "idx": 382,
+   "id": 427768,
+   "name": "Gymnanthemum amygdalinum",
+   "thai": "ป่าช้าหมอง",
+   "english": "River Bittertea",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 383,
+   "id": 285082,
+   "name": "Gyrocarpus americanus",
+   "thai": "",
+   "english": "Propeller Tree",
+   "family": "Hernandiaceae",
+   "safety": false
+  },
+  {
+   "idx": 384,
+   "id": 50371,
+   "name": "Halophila ovalis",
+   "thai": "",
+   "english": "Sea Wrack",
+   "family": "Hydrocharitaceae",
+   "safety": false
+  },
+  {
+   "idx": 385,
+   "id": 126305,
+   "name": "Hamelia patens",
+   "thai": "ประทัดไต้หวัน",
+   "english": "Firebush",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 386,
+   "id": 291423,
+   "name": "Handroanthus chrysanthus",
+   "thai": "เหลืองอินเดีย",
+   "english": "Golden Trumpet-tree",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 387,
+   "id": 142798,
+   "name": "Haplopteris elongata",
+   "thai": "",
+   "english": "Tape Fern",
+   "family": "Pteridaceae",
+   "safety": false
+  },
+  {
+   "idx": 388,
+   "id": 143955,
+   "name": "Hedychium coronarium",
+   "thai": "มหาหงส์",
+   "english": "Butterfly ginger lily",
+   "family": "Zingiberaceae",
+   "safety": false
+  },
+  {
+   "idx": 389,
+   "id": 57983,
+   "name": "Helianthus annuus",
+   "thai": "ทานตะวัน",
+   "english": "Common Sunflower",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 390,
+   "id": 163639,
+   "name": "Heliconia bihai",
+   "thai": "ก้ามกุ้งช่อตั้ง",
+   "english": "Lobster Claw Heliconia",
+   "family": "Heliconiaceae",
+   "safety": false
+  },
+  {
+   "idx": 391,
+   "id": 163640,
+   "name": "Heliconia latispatha",
+   "thai": "",
+   "english": "Expanded Lobsterclaw",
+   "family": "Heliconiaceae",
+   "safety": false
+  },
+  {
+   "idx": 392,
+   "id": 260753,
+   "name": "Heliconia psittacorum",
+   "thai": "ธรรมรักษา",
+   "english": "Parrot's Beak",
+   "family": "Heliconiaceae",
+   "safety": false
+  },
+  {
+   "idx": 393,
+   "id": 1447741,
+   "name": "Heliconia psittacorum × spathocircinata",
+   "thai": "",
+   "english": "",
+   "family": "Heliconiaceae",
+   "safety": false
+  },
+  {
+   "idx": 394,
+   "id": 123960,
+   "name": "Heliconia rostrata",
+   "thai": "ก้ามกุ้งช่อห้อย",
+   "english": "Hanging Lobster Claw Heliconia",
+   "family": "Heliconiaceae",
+   "safety": false
+  },
+  {
+   "idx": 395,
+   "id": 556220,
+   "name": "Helicteres angustifolia",
+   "thai": "",
+   "english": "Narrow-leaved Screwtree",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 396,
+   "id": 356161,
+   "name": "Helicteres isora",
+   "thai": "ปอบิด",
+   "english": "East Indian screw tree",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 397,
+   "id": 769957,
+   "name": "Heliotropium arboreum",
+   "thai": "",
+   "english": "tree heliotrope",
+   "family": "Boraginaceae",
+   "safety": false
+  },
+  {
+   "idx": 398,
+   "id": 83492,
+   "name": "Heliotropium indicum",
+   "thai": "หญ้างวงช้าง",
+   "english": "Indian Heliotrope",
+   "family": "Boraginaceae",
+   "safety": false
+  },
+  {
+   "idx": 399,
+   "id": 764909,
+   "name": "Hellenia speciosa",
+   "thai": "เอื้องหมายนา",
+   "english": "Crêpe ginger",
+   "family": "Costaceae",
+   "safety": false
+  },
+  {
+   "idx": 400,
+   "id": 1268642,
+   "name": "Heptapleurum actinophyllum",
+   "thai": "",
+   "english": "Australian Umbrella Tree",
+   "family": "Araliaceae",
+   "safety": false
+  },
+  {
+   "idx": 401,
+   "id": 1239449,
+   "name": "Heptapleurum arboricola",
+   "thai": "หนวดปลาหมึกแคระ",
+   "english": "Miniature umbrella tree",
+   "family": "Araliaceae",
+   "safety": false
+  },
+  {
+   "idx": 402,
+   "id": 193310,
+   "name": "Heritiera littoralis",
+   "thai": "หงอนไก่ทะเล",
+   "english": "Looking-glass mangrove",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 403,
+   "id": 539111,
+   "name": "Heterotis rotundifolia",
+   "thai": "โคลงเคลงเลื้อย",
+   "english": "Spanish Shawl",
+   "family": "Melastomataceae",
+   "safety": false
+  },
+  {
+   "idx": 404,
+   "id": 520283,
+   "name": "Hewittia malabarica",
+   "thai": "",
+   "english": "Gold Dwarf Morning Glory",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 405,
+   "id": 163770,
+   "name": "Hibiscus mutabilis",
+   "thai": "พุดตาน",
+   "english": "Cotton Rosemallow",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 406,
+   "id": 62877,
+   "name": "Hibiscus schizopetalus",
+   "thai": "พู่ระหง",
+   "english": "Spider Hibiscus",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 407,
+   "id": 62868,
+   "name": "Hibiscus tiliaceus",
+   "thai": "ปอทะเล",
+   "english": "sea hibiscus",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 408,
+   "id": 962704,
+   "name": "Hibiscus × archeri",
+   "thai": "",
+   "english": "Red Hibiscus",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 409,
+   "id": 1628098,
+   "name": "Hibiscus × rosa-sinensis",
+   "thai": "ชบา",
+   "english": "Tricolor Hibiscus",
+   "family": "Malvaceae",
+   "safety": true
+  },
+  {
+   "idx": 410,
+   "id": 163810,
+   "name": "Hippeastrum puniceum",
+   "thai": "ว่านสีทิศ",
+   "english": "Barbados Lily",
+   "family": "Amaryllidaceae",
+   "safety": false
+  },
+  {
+   "idx": 411,
+   "id": 154827,
+   "name": "Hippobroma longiflora",
+   "thai": "ปีบฝรั่ง",
+   "english": "Star of Bethlehem",
+   "family": "Campanulaceae",
+   "safety": false
+  },
+  {
+   "idx": 412,
+   "id": 163819,
+   "name": "Holmskioldia sanguinea",
+   "thai": "",
+   "english": "Chinese Hat Plant",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 413,
+   "id": 157642,
+   "name": "Houttuynia cordata",
+   "thai": "ผักคาวตอง",
+   "english": "Chameleon Plant",
+   "family": "Saururaceae",
+   "safety": false
+  },
+  {
+   "idx": 414,
+   "id": 129523,
+   "name": "Hoya carnosa",
+   "thai": "นมพิจิตร",
+   "english": "wax plant",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 415,
+   "id": 122034,
+   "name": "Hydrangea macrophylla",
+   "thai": "",
+   "english": "mophead hydrangea",
+   "family": "Hydrangeaceae",
+   "safety": false
+  },
+  {
+   "idx": 416,
+   "id": 77468,
+   "name": "Hydrilla verticillata",
+   "thai": "สาหร่ายหางกระรอก",
+   "english": "Hydrilla",
+   "family": "Hydrocharitaceae",
+   "safety": false
+  },
+  {
+   "idx": 417,
+   "id": 58792,
+   "name": "Hydrocotyle umbellata",
+   "thai": "แว่นแก้ว",
+   "english": "manyflower marshpennywort",
+   "family": "Araliaceae",
+   "safety": false
+  },
+  {
+   "idx": 418,
+   "id": 60121,
+   "name": "Hydrocotyle verticillata",
+   "thai": "แว่นแก้วช่อฉัตร",
+   "english": "Whorled Pennywort",
+   "family": "Araliaceae",
+   "safety": false
+  },
+  {
+   "idx": 419,
+   "id": 210935,
+   "name": "Hymenocallis littoralis",
+   "thai": "พลับพลึงตีนเป็ด",
+   "english": "Beach Spider Lily",
+   "family": "Amaryllidaceae",
+   "safety": false
+  },
+  {
+   "idx": 420,
+   "id": 164011,
+   "name": "Hypoestes phyllostachya",
+   "thai": "ละอองดาว",
+   "english": "Polka Dot Plant",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 421,
+   "id": 164021,
+   "name": "Hyptis capitata",
+   "thai": "ฉัตรพระอินทร์ดอกใหญ่",
+   "english": "false ironwort",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 422,
+   "id": 563312,
+   "name": "Ichnocarpus frutescens",
+   "thai": "เถาวัลย์แดง",
+   "english": "Black creeper",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 423,
+   "id": 133350,
+   "name": "Impatiens balsamina",
+   "thai": "เทียนดอก",
+   "english": "Garden balsam",
+   "family": "Balsaminaceae",
+   "safety": false
+  },
+  {
+   "idx": 424,
+   "id": 349271,
+   "name": "Impatiens hawkeri",
+   "thai": "เทียนนิวกินี",
+   "english": "New Guinea Impatiens",
+   "family": "Balsaminaceae",
+   "safety": false
+  },
+  {
+   "idx": 425,
+   "id": 68185,
+   "name": "Impatiens walleriana",
+   "thai": "เทียนญี่ปุ่น",
+   "english": "Busy Lizzie",
+   "family": "Balsaminaceae",
+   "safety": false
+  },
+  {
+   "idx": 426,
+   "id": 164056,
+   "name": "Imperata cylindrica",
+   "thai": "หญ้าคา",
+   "english": "Cogon Grass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 427,
+   "id": 131578,
+   "name": "Indigofera hirsuta",
+   "thai": "ครามขน",
+   "english": "hairy indigo",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 428,
+   "id": 164077,
+   "name": "Ipomoea aquatica",
+   "thai": "ผักบุ้ง",
+   "english": "Water Morning Glory",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 429,
+   "id": 62941,
+   "name": "Ipomoea batatas",
+   "thai": "มันเทศ",
+   "english": "sweet potato",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 430,
+   "id": 77494,
+   "name": "Ipomoea cairica",
+   "thai": "ผักบุ้งรั้ว",
+   "english": "Mile-a-minute vine",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 431,
+   "id": 164081,
+   "name": "Ipomoea carnea",
+   "thai": "ผักบุ้งต้น",
+   "english": "Bush Morning Glory",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 432,
+   "id": 126300,
+   "name": "Ipomoea hederifolia",
+   "thai": "จิงจ้อแดง",
+   "english": "scarlet creeper",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 433,
+   "id": 77496,
+   "name": "Ipomoea indica",
+   "thai": "",
+   "english": "oceanblue morning glory",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 434,
+   "id": 164091,
+   "name": "Ipomoea nil",
+   "thai": "ว่านผักบุ้ง",
+   "english": "Japanese morning glory",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 435,
+   "id": 164092,
+   "name": "Ipomoea obscura",
+   "thai": "โตงวะ",
+   "english": "Obscure Morning Glory",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 436,
+   "id": 60879,
+   "name": "Ipomoea pes-caprae",
+   "thai": "ผักบุ้งทะเล",
+   "english": "Beach Morning Glory",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 437,
+   "id": 425675,
+   "name": "Ipomoea pes-tigridis",
+   "thai": "ขยุ้มตีนหมา",
+   "english": "Tiger's Footprint",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 438,
+   "id": 126869,
+   "name": "Ipomoea quamoclit",
+   "thai": "คอนสวรรค์",
+   "english": "Cypress Vine",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 439,
+   "id": 62942,
+   "name": "Ipomoea triloba",
+   "thai": "หญ้าดอกขน",
+   "english": "Littlebell",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 440,
+   "id": 131556,
+   "name": "Ipomoea violacea",
+   "thai": "",
+   "english": "beach moonflower",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 441,
+   "id": 130870,
+   "name": "Iresine diffusa",
+   "thai": "ผักแผ่วแดง ฯลฯ",
+   "english": "Juba's Bush",
+   "family": "Amaranthaceae",
+   "safety": false
+  },
+  {
+   "idx": 442,
+   "id": 133309,
+   "name": "Ixora coccinea",
+   "thai": "เข็ม",
+   "english": "Jungle flame",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 443,
+   "id": 77541,
+   "name": "Jacaranda mimosifolia",
+   "thai": "ศรีตรัง",
+   "english": "blue jacaranda",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 444,
+   "id": 135425,
+   "name": "Jasminum sambac",
+   "thai": "มะลิ",
+   "english": "Arabian Jasmine",
+   "family": "Oleaceae",
+   "safety": false
+  },
+  {
+   "idx": 445,
+   "id": 164238,
+   "name": "Jatropha curcas",
+   "thai": "สบู่ดำ",
+   "english": "Barbados Nut",
+   "family": "Euphorbiaceae",
+   "safety": true
+  },
+  {
+   "idx": 446,
+   "id": 119099,
+   "name": "Jatropha gossypiifolia",
+   "thai": "สบู่แดง",
+   "english": "Bellyache Bush",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 447,
+   "id": 164240,
+   "name": "Jatropha integerrima",
+   "thai": "ปัตตาเวีย",
+   "english": "Peregrina",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 448,
+   "id": 164242,
+   "name": "Jatropha multifida",
+   "thai": "ฝิ่นต้น",
+   "english": "Coralbush",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 449,
+   "id": 154558,
+   "name": "Jatropha podagrica",
+   "thai": "หนุมานนั่งแท่น",
+   "english": "Gout Stalk",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 450,
+   "id": 135885,
+   "name": "Juniperus squamata",
+   "thai": "",
+   "english": "flaky juniper",
+   "family": "Cupressaceae",
+   "safety": false
+  },
+  {
+   "idx": 451,
+   "id": 164316,
+   "name": "Justicia betonica",
+   "thai": "ตรีชวา",
+   "english": "Squirrel's Tail",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 452,
+   "id": 84531,
+   "name": "Justicia brandegeeana",
+   "thai": "",
+   "english": "Shrimp plant",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 453,
+   "id": 354064,
+   "name": "Justicia procumbens",
+   "thai": "หญ้าก้านพวง",
+   "english": "Purple Justicia",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 454,
+   "id": 164326,
+   "name": "Kalanchoe blossfeldiana",
+   "thai": "กุหลาบหิน",
+   "english": "Flaming Katy",
+   "family": "Crassulaceae",
+   "safety": false
+  },
+  {
+   "idx": 455,
+   "id": 346957,
+   "name": "Kalanchoe laetivirens",
+   "thai": "เศรษฐีพันล้าน",
+   "english": "Mother of Thousands",
+   "family": "Crassulaceae",
+   "safety": false
+  },
+  {
+   "idx": 456,
+   "id": 164333,
+   "name": "Kalanchoe pinnata",
+   "thai": "คว่ำตายหงายเป็น",
+   "english": "Air Plant",
+   "family": "Crassulaceae",
+   "safety": false
+  },
+  {
+   "idx": 457,
+   "id": 518424,
+   "name": "Kalanchoe × houghtonii",
+   "thai": "",
+   "english": "Alligator plant",
+   "family": "Crassulaceae",
+   "safety": false
+  },
+  {
+   "idx": 458,
+   "id": 869962,
+   "name": "Kroenleinia grusonii",
+   "thai": "ถังทอง",
+   "english": "golden barrel cactus",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 459,
+   "id": 146816,
+   "name": "Lablab purpureus",
+   "thai": "ถั่วแปบ",
+   "english": "Hyacinth bean",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 460,
+   "id": 122976,
+   "name": "Lactuca sativa",
+   "thai": "ผักกาดหอม",
+   "english": "lettuce",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 461,
+   "id": 164415,
+   "name": "Lagenaria siceraria",
+   "thai": "น้ำเต้า",
+   "english": "Calabash",
+   "family": "Cucurbitaceae",
+   "safety": false
+  },
+  {
+   "idx": 462,
+   "id": 135394,
+   "name": "Lagerstroemia indica",
+   "thai": "ตะแบกอินเดีย",
+   "english": "Crape-myrtle",
+   "family": "Lythraceae",
+   "safety": false
+  },
+  {
+   "idx": 463,
+   "id": 133607,
+   "name": "Lagerstroemia speciosa",
+   "thai": "อินทนิลน้ำ",
+   "english": "Giant Crepe-myrtle",
+   "family": "Lythraceae",
+   "safety": false
+  },
+  {
+   "idx": 464,
+   "id": 50333,
+   "name": "Lantana camara",
+   "thai": "ผกากรอง",
+   "english": "common lantana",
+   "family": "Verbenaceae",
+   "safety": true
+  },
+  {
+   "idx": 465,
+   "id": 344730,
+   "name": "Leea indica",
+   "thai": "กะตังใบ",
+   "english": "Bandicoot Berry",
+   "family": "Vitaceae",
+   "safety": false
+  },
+  {
+   "idx": 466,
+   "id": 77654,
+   "name": "Lemna aequinoctialis",
+   "thai": "",
+   "english": "lesser duckweed",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 467,
+   "id": 54518,
+   "name": "Lemna minor",
+   "thai": "แหนเล็ก",
+   "english": "Common Duckweed",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 468,
+   "id": 141634,
+   "name": "Leonotis nepetifolia",
+   "thai": "ฉัตรพระอินทร์",
+   "english": "lion's ear",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 469,
+   "id": 344982,
+   "name": "Lepironia articulata",
+   "thai": "กระจูด",
+   "english": "grey sedge",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 470,
+   "id": 1039459,
+   "name": "Leptochilus ellipticus",
+   "thai": "",
+   "english": "Broad-pinna Colysis",
+   "family": "Polypodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 471,
+   "id": 47447,
+   "name": "Leucaena leucocephala",
+   "thai": "กระถิน",
+   "english": "White leadtree",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 472,
+   "id": 123118,
+   "name": "Leucophyllum frutescens",
+   "thai": "นีออน",
+   "english": "cenizo",
+   "family": "Scrophulariaceae",
+   "safety": false
+  },
+  {
+   "idx": 473,
+   "id": 905248,
+   "name": "Leuenbergeria bleo",
+   "thai": "กุหลาบพุกาม",
+   "english": "Rose Cactus",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 474,
+   "id": 223669,
+   "name": "Lilium longiflorum",
+   "thai": "",
+   "english": "Easter lily",
+   "family": "Liliaceae",
+   "safety": true
+  },
+  {
+   "idx": 475,
+   "id": 283710,
+   "name": "Limnocharis flava",
+   "thai": "ตาลปัตรฤๅษี",
+   "english": "Yellow velvetleaf",
+   "family": "Alismataceae",
+   "safety": false
+  },
+  {
+   "idx": 476,
+   "id": 475201,
+   "name": "Lindernia rotundifolia",
+   "thai": "",
+   "english": "Roundleaf Lindernia",
+   "family": "Linderniaceae",
+   "safety": false
+  },
+  {
+   "idx": 477,
+   "id": 223839,
+   "name": "Lindsaea ensifolia",
+   "thai": "",
+   "english": "Graceful Necklace Fern",
+   "family": "Lindsaeaceae",
+   "safety": false
+  },
+  {
+   "idx": 478,
+   "id": 199373,
+   "name": "Livistona chinensis",
+   "thai": "ปาล์มจีน",
+   "english": "Chinese fan palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 479,
+   "id": 486255,
+   "name": "Lobelia nummularia",
+   "thai": "ผักเบี้ยดิน",
+   "english": "Common Pratia",
+   "family": "Campanulaceae",
+   "safety": false
+  },
+  {
+   "idx": 480,
+   "id": 186063,
+   "name": "Loropetalum chinense",
+   "thai": "",
+   "english": "Chinese fringe flower",
+   "family": "Hamamelidaceae",
+   "safety": false
+  },
+  {
+   "idx": 481,
+   "id": 287151,
+   "name": "Ludwigia adscendens",
+   "thai": "แพงพวยน้ำ",
+   "english": "Water-dragon",
+   "family": "Onagraceae",
+   "safety": false
+  },
+  {
+   "idx": 482,
+   "id": 285832,
+   "name": "Ludwigia hyssopifolia",
+   "thai": "เทียนนา",
+   "english": "Seedbox",
+   "family": "Onagraceae",
+   "safety": false
+  },
+  {
+   "idx": 483,
+   "id": 164861,
+   "name": "Ludwigia octovalvis",
+   "thai": "หญ้ารักนา",
+   "english": "Mexican Primrose-willow",
+   "family": "Onagraceae",
+   "safety": false
+  },
+  {
+   "idx": 484,
+   "id": 1117232,
+   "name": "Ludwigia sedoides",
+   "thai": "กระจับแก้ว",
+   "english": "Mosaic Plant",
+   "family": "Onagraceae",
+   "safety": false
+  },
+  {
+   "idx": 485,
+   "id": 1004655,
+   "name": "Luffa aegyptiaca",
+   "thai": "บวบหอม",
+   "english": "Sponge Gourd",
+   "family": "Cucurbitaceae",
+   "safety": false
+  },
+  {
+   "idx": 486,
+   "id": 164873,
+   "name": "Lumnitzera racemosa",
+   "thai": "ฝาดดอกขาว",
+   "english": "White-flowered black mangrove",
+   "family": "Combretaceae",
+   "safety": false
+  },
+  {
+   "idx": 487,
+   "id": 164986,
+   "name": "Lygodium microphyllum",
+   "thai": "ลิเภายุ่ง",
+   "english": "Climbing Maidenhair",
+   "family": "Lygodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 488,
+   "id": 428736,
+   "name": "Lyonia ovalifolia",
+   "thai": "",
+   "english": "oval-leaf lyonia",
+   "family": "Ericaceae",
+   "safety": false
+  },
+  {
+   "idx": 489,
+   "id": 165027,
+   "name": "Macaranga tanarius",
+   "thai": "เม็ก",
+   "english": "Elephant's Ear",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 490,
+   "id": 165059,
+   "name": "Macroptilium atropurpureum",
+   "thai": "ถั่วเซอราโต",
+   "english": "Purple Bush-Bean",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 491,
+   "id": 165060,
+   "name": "Macroptilium lathyroides",
+   "thai": "ถั่วผี",
+   "english": "Phasey Bean",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 492,
+   "id": 344667,
+   "name": "Magnolia champaca",
+   "thai": "จำปา",
+   "english": "Champak Tree",
+   "family": "Magnoliaceae",
+   "safety": false
+  },
+  {
+   "idx": 493,
+   "id": 165085,
+   "name": "Malachra capitata",
+   "thai": "ปอคัน",
+   "english": "Malva de Caballo",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 494,
+   "id": 165099,
+   "name": "Mallotus philippensis",
+   "thai": "มะกายคัด",
+   "english": "Kamala",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 495,
+   "id": 285445,
+   "name": "Malpighia emarginata",
+   "thai": "",
+   "english": "Acerola",
+   "family": "Malpighiaceae",
+   "safety": false
+  },
+  {
+   "idx": 496,
+   "id": 165102,
+   "name": "Malpighia glabra",
+   "thai": "",
+   "english": "wild crapemyrtle",
+   "family": "Malpighiaceae",
+   "safety": false
+  },
+  {
+   "idx": 497,
+   "id": 469472,
+   "name": "Malus domestica",
+   "thai": "แอปเปิล",
+   "english": "apple",
+   "family": "Rosaceae",
+   "safety": false
+  },
+  {
+   "idx": 498,
+   "id": 165115,
+   "name": "Malvastrum coromandelianum",
+   "thai": "หญ้าขัดใบใหญ่",
+   "english": "three-lobe false mallow",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 499,
+   "id": 165118,
+   "name": "Malvaviscus penduliflorus",
+   "thai": "",
+   "english": "Sleeping Hibiscus",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 500,
+   "id": 273594,
+   "name": "Mammillaria elongata",
+   "thai": "นิ้วทอง",
+   "english": "Gold Lace Cactus",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 501,
+   "id": 165126,
+   "name": "Mammillaria prolifera",
+   "thai": "",
+   "english": "Silver Cluster Cactus",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 502,
+   "id": 48872,
+   "name": "Mangifera indica",
+   "thai": "มะม่วง",
+   "english": "Indian mango",
+   "family": "Anacardiaceae",
+   "safety": false
+  },
+  {
+   "idx": 503,
+   "id": 165138,
+   "name": "Manihot esculenta",
+   "thai": "มันสำปะหลัง",
+   "english": "Cassava",
+   "family": "Euphorbiaceae",
+   "safety": false
+  },
+  {
+   "idx": 504,
+   "id": 165144,
+   "name": "Manilkara zapota",
+   "thai": "ละมุด",
+   "english": "Sapodilla",
+   "family": "Sapotaceae",
+   "safety": false
+  },
+  {
+   "idx": 505,
+   "id": 142283,
+   "name": "Megaskepasma erythrochlamys",
+   "thai": "แดงพันธุ์ทิพย์",
+   "english": "Brazilian red-cloak",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 506,
+   "id": 1064938,
+   "name": "Megathyrsus maximus",
+   "thai": "หญ้ากินนี",
+   "english": "Guinea Grass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 507,
+   "id": 346356,
+   "name": "Melaleuca bracteata",
+   "thai": "",
+   "english": "black tea-tree",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 508,
+   "id": 77976,
+   "name": "Melaleuca citrina",
+   "thai": "",
+   "english": "crimson bottlebrush",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 509,
+   "id": 165216,
+   "name": "Melaleuca linariifolia",
+   "thai": "",
+   "english": "Snow-in-Summer",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 510,
+   "id": 77977,
+   "name": "Melaleuca viminalis",
+   "thai": "",
+   "english": "weeping bottlebrush",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 511,
+   "id": 288660,
+   "name": "Melampodium divaricatum",
+   "thai": "กระดุมทอง",
+   "english": "Gold Medallion",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 512,
+   "id": 165230,
+   "name": "Melastoma malabathricum",
+   "thai": "โคลงเคลง",
+   "english": "Malabar Melastome",
+   "family": "Melastomataceae",
+   "safety": false
+  },
+  {
+   "idx": 513,
+   "id": 53720,
+   "name": "Melia azedarach",
+   "thai": "เลี่ยน",
+   "english": "Chinaberry",
+   "family": "Meliaceae",
+   "safety": false
+  },
+  {
+   "idx": 514,
+   "id": 77987,
+   "name": "Melinis repens",
+   "thai": "หญ้าดอกชมพู",
+   "english": "natal grass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 515,
+   "id": 59901,
+   "name": "Melissa officinalis",
+   "thai": "สะระแหน่",
+   "english": "lemon balm",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 516,
+   "id": 206377,
+   "name": "Melocactus curvispinus",
+   "thai": "",
+   "english": "",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 517,
+   "id": 165293,
+   "name": "Melochia corchorifolia",
+   "thai": "เส้งเล็ก",
+   "english": "chocolateweed",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 518,
+   "id": 62652,
+   "name": "Mentha spicata",
+   "thai": "สเปียร์มินต์",
+   "english": "spearmint",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 519,
+   "id": 427185,
+   "name": "Merremia hederacea",
+   "thai": "เถาสะอึก",
+   "english": "Ivy-like Merremia",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 520,
+   "id": 870900,
+   "name": "Mesosphaerum suaveolens",
+   "thai": "แมงลักคา",
+   "english": "Wide Spikenard",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 521,
+   "id": 946260,
+   "name": "Mickelopteris cordata",
+   "thai": "เฟิร์นใบหัวใจ",
+   "english": "Heart Fern",
+   "family": "Pteridaceae",
+   "safety": false
+  },
+  {
+   "idx": 522,
+   "id": 1293231,
+   "name": "Miconia crenata",
+   "thai": "โคลงเคลงขนต่อม",
+   "english": "Koster's curse",
+   "family": "Melastomataceae",
+   "safety": false
+  },
+  {
+   "idx": 523,
+   "id": 369881,
+   "name": "Microsorum grossum",
+   "thai": "เฟินฮาวาย",
+   "english": "Musk Fern",
+   "family": "Polypodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 524,
+   "id": 153890,
+   "name": "Microsorum punctatum",
+   "thai": "เฟิร์นหางนกหว้า",
+   "english": "Elkhorn fern",
+   "family": "Polypodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 525,
+   "id": 64058,
+   "name": "Microsorum scolopendria",
+   "thai": "เฟิร์นหลังสวน",
+   "english": "monarch fern",
+   "family": "Polypodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 526,
+   "id": 165389,
+   "name": "Mikania micrantha",
+   "thai": "ขี้ไก่ย่าน",
+   "english": "mile-a-minute",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 527,
+   "id": 334909,
+   "name": "Millingtonia hortensis",
+   "thai": "ปีบ",
+   "english": "Indian Cork Tree",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 528,
+   "id": 126584,
+   "name": "Mimosa diplotricha",
+   "thai": "ไมยราบเลื้อย",
+   "english": "Giant False Sensitive Plant",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 529,
+   "id": 47445,
+   "name": "Mimosa pigra",
+   "thai": "ไมยราบยักษ์",
+   "english": "Giant Sensitive Plant",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 530,
+   "id": 51921,
+   "name": "Mimosa pudica",
+   "thai": "ไมยราบ",
+   "english": "Sensitive Plant",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 531,
+   "id": 347424,
+   "name": "Mimusops elengi",
+   "thai": "พิกุล",
+   "english": "Mamajen",
+   "family": "Sapotaceae",
+   "safety": false
+  },
+  {
+   "idx": 532,
+   "id": 50616,
+   "name": "Mirabilis jalapa",
+   "thai": "บานเย็น",
+   "english": "marvel of Peru",
+   "family": "Nyctaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 533,
+   "id": 165482,
+   "name": "Mitracarpus hirtus",
+   "thai": "หญ้าจุกขาว",
+   "english": "Tropical Girdlepod",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 534,
+   "id": 61369,
+   "name": "Momordica charantia",
+   "thai": "มะระ",
+   "english": "Bitter Melon",
+   "family": "Cucurbitaceae",
+   "safety": false
+  },
+  {
+   "idx": 535,
+   "id": 431329,
+   "name": "Momordica cochinchinensis",
+   "thai": "ฟักข้าว",
+   "english": "Gac",
+   "family": "Cucurbitaceae",
+   "safety": false
+  },
+  {
+   "idx": 536,
+   "id": 785819,
+   "name": "Monactinus simplex",
+   "thai": "",
+   "english": "",
+   "family": "Hydrodictyaceae",
+   "safety": false
+  },
+  {
+   "idx": 537,
+   "id": 1027871,
+   "name": "Monoon longifolium",
+   "thai": "อโศกอินเดีย",
+   "english": "false ashoka",
+   "family": "Annonaceae",
+   "safety": false
+  },
+  {
+   "idx": 538,
+   "id": 206267,
+   "name": "Monstera adansonii",
+   "thai": "",
+   "english": "Swiss cheese-plant",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 539,
+   "id": 122521,
+   "name": "Monstera deliciosa",
+   "thai": "",
+   "english": "Swiss Cheese Plant",
+   "family": "Araceae",
+   "safety": true
+  },
+  {
+   "idx": 540,
+   "id": 121022,
+   "name": "Morinda citrifolia",
+   "thai": "ยอบ้าน",
+   "english": "Noni",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 541,
+   "id": 857206,
+   "name": "Morinda coreia",
+   "thai": "ยอป่า",
+   "english": "Indian Mulberry",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 542,
+   "id": 165529,
+   "name": "Moringa oleifera",
+   "thai": "มะรุม",
+   "english": "Moringa tree",
+   "family": "Moringaceae",
+   "safety": false
+  },
+  {
+   "idx": 543,
+   "id": 56090,
+   "name": "Morus alba",
+   "thai": "หม่อนขาว",
+   "english": "white mulberry",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 544,
+   "id": 773801,
+   "name": "Morus indica",
+   "thai": "หม่อน",
+   "english": "Korean mulberry",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 545,
+   "id": 126741,
+   "name": "Morus nigra",
+   "thai": "หม่อนดำ",
+   "english": "black mulberry",
+   "family": "Moraceae",
+   "safety": false
+  },
+  {
+   "idx": 546,
+   "id": 702065,
+   "name": "Mucuna macrocarpa",
+   "thai": "สะบ้าลิง",
+   "english": "long-fruited mucuna",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 547,
+   "id": 165536,
+   "name": "Mucuna pruriens",
+   "thai": "หมามุ่ย",
+   "english": "Velvet bean",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 548,
+   "id": 165586,
+   "name": "Muntingia calabura",
+   "thai": "ตะขบฝรั่ง",
+   "english": "calabur tree",
+   "family": "Muntingiaceae",
+   "safety": false
+  },
+  {
+   "idx": 549,
+   "id": 287316,
+   "name": "Murraya paniculata",
+   "thai": "แก้ว",
+   "english": "Orange Jasmine",
+   "family": "Rutaceae",
+   "safety": false
+  },
+  {
+   "idx": 550,
+   "id": 140907,
+   "name": "Musa acuminata",
+   "thai": "กล้วยป่า",
+   "english": "Cavendish banana",
+   "family": "Musaceae",
+   "safety": false
+  },
+  {
+   "idx": 551,
+   "id": 735002,
+   "name": "Musa itinerans",
+   "thai": "กล้วยหก",
+   "english": "Yunnan banana",
+   "family": "Musaceae",
+   "safety": false
+  },
+  {
+   "idx": 552,
+   "id": 326173,
+   "name": "Musa ornata",
+   "thai": "กล้วยบัวสีชมพู",
+   "english": "Flowering Banana",
+   "family": "Musaceae",
+   "safety": false
+  },
+  {
+   "idx": 553,
+   "id": 170883,
+   "name": "Musa × paradisiaca",
+   "thai": "กล้วยกล้าย",
+   "english": "Plantain",
+   "family": "Musaceae",
+   "safety": false
+  },
+  {
+   "idx": 554,
+   "id": 322482,
+   "name": "Mussaenda erythrophylla",
+   "thai": "",
+   "english": "Red-leaved Mussaenda",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 555,
+   "id": 427222,
+   "name": "Mussaenda frondosa",
+   "thai": "แก้มขาว",
+   "english": "wild mussaenda",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 556,
+   "id": 327747,
+   "name": "Mussaenda philippica",
+   "thai": "ดอนญ่าควีนสิริกิติ์",
+   "english": "queen of Philippines",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 557,
+   "id": 60202,
+   "name": "Myriophyllum aquaticum",
+   "thai": "สาหร่ายขนนกญี่ปุ่น",
+   "english": "Parrot's feather",
+   "family": "Haloragaceae",
+   "safety": false
+  },
+  {
+   "idx": 558,
+   "id": 82814,
+   "name": "Nelumbo nucifera",
+   "thai": "บัวหลวง",
+   "english": "Sacred Lotus",
+   "family": "Nelumbonaceae",
+   "safety": false
+  },
+  {
+   "idx": 559,
+   "id": 607338,
+   "name": "Neoregelia cruenta",
+   "thai": "",
+   "english": "",
+   "family": "Bromeliaceae",
+   "safety": false
+  },
+  {
+   "idx": 560,
+   "id": 348343,
+   "name": "Nepenthes mirabilis",
+   "thai": "เขนงนายพราน",
+   "english": "Common Swamp Pitcher-Plant",
+   "family": "Nepenthaceae",
+   "safety": false
+  },
+  {
+   "idx": 561,
+   "id": 278605,
+   "name": "Nephelium lappaceum",
+   "thai": "เงาะ",
+   "english": "Rambutan",
+   "family": "Sapindaceae",
+   "safety": false
+  },
+  {
+   "idx": 562,
+   "id": 165682,
+   "name": "Nephrolepis biserrata",
+   "thai": "กูดหางปลา",
+   "english": "Broad Sword Fern",
+   "family": "Nephrolepidaceae",
+   "safety": false
+  },
+  {
+   "idx": 563,
+   "id": 322582,
+   "name": "Nephrolepis brownii",
+   "thai": "",
+   "english": "Brown's sword fern",
+   "family": "Nephrolepidaceae",
+   "safety": false
+  },
+  {
+   "idx": 564,
+   "id": 48233,
+   "name": "Nephrolepis cordifolia",
+   "thai": "เฟิร์นใบมะขาม",
+   "english": "Fishbone Fern",
+   "family": "Nephrolepidaceae",
+   "safety": false
+  },
+  {
+   "idx": 565,
+   "id": 130866,
+   "name": "Nephrolepis exaltata",
+   "thai": "เฟิร์นใบมะขามบอสตัน",
+   "english": "southern sword fern",
+   "family": "Nephrolepidaceae",
+   "safety": true
+  },
+  {
+   "idx": 566,
+   "id": 165686,
+   "name": "Neptunia plena",
+   "thai": "กระฉูด",
+   "english": "Water Dead-and-Awake",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 567,
+   "id": 47563,
+   "name": "Nerium oleander",
+   "thai": "ยี่โถ",
+   "english": "oleander",
+   "family": "Apocynaceae",
+   "safety": true
+  },
+  {
+   "idx": 568,
+   "id": 1186181,
+   "name": "Neustanthus phaseoloides",
+   "thai": "ถั่วเสี้ยนป่า",
+   "english": "tropical kudzu",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 569,
+   "id": 873768,
+   "name": "Nicotiana tabacum",
+   "thai": "ยาสูบ",
+   "english": "Cultivated tobacco",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 570,
+   "id": 62009,
+   "name": "Nymphaea alba",
+   "thai": "",
+   "english": "European White Waterlily",
+   "family": "Nymphaeaceae",
+   "safety": false
+  },
+  {
+   "idx": 571,
+   "id": 165750,
+   "name": "Nymphaea ampla",
+   "thai": "",
+   "english": "Dotleaf Waterlily",
+   "family": "Nymphaeaceae",
+   "safety": false
+  },
+  {
+   "idx": 572,
+   "id": 165752,
+   "name": "Nymphaea elegans",
+   "thai": "",
+   "english": "Tropical Royalblue Waterlily",
+   "family": "Nymphaeaceae",
+   "safety": false
+  },
+  {
+   "idx": 573,
+   "id": 165755,
+   "name": "Nymphaea lotus",
+   "thai": "บัวสายสีขาว",
+   "english": "Egyptian white water-lily",
+   "family": "Nymphaeaceae",
+   "safety": false
+  },
+  {
+   "idx": 574,
+   "id": 78236,
+   "name": "Nymphaea mexicana",
+   "thai": "",
+   "english": "Yellow Waterlily",
+   "family": "Nymphaeaceae",
+   "safety": false
+  },
+  {
+   "idx": 575,
+   "id": 321501,
+   "name": "Nymphaea nouchali",
+   "thai": "บัวเผื่อน",
+   "english": "Day Waterlily",
+   "family": "Nymphaeaceae",
+   "safety": false
+  },
+  {
+   "idx": 576,
+   "id": 441311,
+   "name": "Nymphaea pubescens",
+   "thai": "บัวขม",
+   "english": "Hairy water-lily",
+   "family": "Nymphaeaceae",
+   "safety": false
+  },
+  {
+   "idx": 577,
+   "id": 441312,
+   "name": "Nymphaea rubra",
+   "thai": "บัวแดง",
+   "english": "Red water lily",
+   "family": "Nymphaeaceae",
+   "safety": false
+  },
+  {
+   "idx": 578,
+   "id": 165759,
+   "name": "Nymphoides indica",
+   "thai": "บัวบา",
+   "english": "Water Snowflake",
+   "family": "Menyanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 579,
+   "id": 83106,
+   "name": "Nypa fruticans",
+   "thai": "จาก",
+   "english": "Mangrove Palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 580,
+   "id": 165763,
+   "name": "Ochna serrulata",
+   "thai": "",
+   "english": "Small-leaved plane",
+   "family": "Ochnaceae",
+   "safety": false
+  },
+  {
+   "idx": 581,
+   "id": 165764,
+   "name": "Ochna thomasiana",
+   "thai": "",
+   "english": "Mickey Mouse Plant",
+   "family": "Ochnaceae",
+   "safety": false
+  },
+  {
+   "idx": 582,
+   "id": 61398,
+   "name": "Ocimum basilicum",
+   "thai": "โหระพา",
+   "english": "Sweet basil",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 583,
+   "id": 181060,
+   "name": "Ocimum tenuiflorum",
+   "thai": "กะเพรา",
+   "english": "Holy Basil",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 584,
+   "id": 165771,
+   "name": "Octoblepharum albidum",
+   "thai": "",
+   "english": "white octoblepharum moss",
+   "family": "Octoblepharaceae",
+   "safety": false
+  },
+  {
+   "idx": 585,
+   "id": 133304,
+   "name": "Oldenlandia corymbosa",
+   "thai": "หญ้าลิ้นงู",
+   "english": "Old World Diamond Flower",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 586,
+   "id": 348466,
+   "name": "Operculina turpethum",
+   "thai": "จิงจ้อเหลี่ยม",
+   "english": "Turpeth",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 587,
+   "id": 165876,
+   "name": "Opuntia cochenillifera",
+   "thai": "เสมา",
+   "english": "Cochineal Nopal Cactus",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 588,
+   "id": 441415,
+   "name": "Opuntia elatior",
+   "thai": "เสมาป่า",
+   "english": "Tall Pricklypear",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 589,
+   "id": 78267,
+   "name": "Opuntia microdasys",
+   "thai": "",
+   "english": "Bunny Ears Cactus",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 590,
+   "id": 347930,
+   "name": "Oroxylum indicum",
+   "thai": "เพกา",
+   "english": "Indian trumpet tree",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 591,
+   "id": 185264,
+   "name": "Orthosiphon aristatus",
+   "thai": "หญ้าหนวดแมว",
+   "english": "Cat's Whiskers",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 592,
+   "id": 61381,
+   "name": "Oryza sativa",
+   "thai": "ข้าว",
+   "english": "Asian Rice",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 593,
+   "id": 69947,
+   "name": "Ottelia alismoides",
+   "thai": "สันตะวาใบพาย",
+   "english": "duck-lettuce",
+   "family": "Hydrocharitaceae",
+   "safety": false
+  },
+  {
+   "idx": 594,
+   "id": 327751,
+   "name": "Oxalis barrelieri",
+   "thai": "",
+   "english": "Lavender Sorrel",
+   "family": "Oxalidaceae",
+   "safety": false
+  },
+  {
+   "idx": 595,
+   "id": 53168,
+   "name": "Oxalis corniculata",
+   "thai": "ส้มกบ",
+   "english": "Creeping Woodsorrel",
+   "family": "Oxalidaceae",
+   "safety": false
+  },
+  {
+   "idx": 596,
+   "id": 61963,
+   "name": "Oxalis debilis",
+   "thai": "ผักแว่นดอยดอกใหญ่",
+   "english": "Largeflower pink-sorrel",
+   "family": "Oxalidaceae",
+   "safety": false
+  },
+  {
+   "idx": 597,
+   "id": 327754,
+   "name": "Oxalis triangularis",
+   "thai": "ผีเสื้อราตรี",
+   "english": "false shamrock",
+   "family": "Oxalidaceae",
+   "safety": false
+  },
+  {
+   "idx": 598,
+   "id": 185151,
+   "name": "Oxystelma esculentum",
+   "thai": "จมูกปลาหลด",
+   "english": "Rosy Milkweed Vine",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 599,
+   "id": 154888,
+   "name": "Pachystachys lutea",
+   "thai": "เหลืองคีรีบูน",
+   "english": "golden shrimp plant",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 600,
+   "id": 126581,
+   "name": "Paederia foetida",
+   "thai": "ย่านพาโหม",
+   "english": "skunk vine",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 601,
+   "id": 82400,
+   "name": "Palhinhaea cernua",
+   "thai": "สนสามร้อยยอด",
+   "english": "staghorn clubmoss",
+   "family": "Lycopodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 602,
+   "id": 70023,
+   "name": "Pandanus odorifer",
+   "thai": "ลําเจียก",
+   "english": "Screw-pine",
+   "family": "Pandanaceae",
+   "safety": false
+  },
+  {
+   "idx": 603,
+   "id": 70026,
+   "name": "Pandanus tectorius",
+   "thai": "เตยทะเล",
+   "english": "thatch screwpine",
+   "family": "Pandanaceae",
+   "safety": false
+  },
+  {
+   "idx": 604,
+   "id": 51446,
+   "name": "Passiflora edulis",
+   "thai": "เสาวรส",
+   "english": "common passionfruit",
+   "family": "Passifloraceae",
+   "safety": false
+  },
+  {
+   "idx": 605,
+   "id": 51448,
+   "name": "Passiflora foetida",
+   "thai": "กะทกรก",
+   "english": "Stinking Passionflower",
+   "family": "Passifloraceae",
+   "safety": false
+  },
+  {
+   "idx": 606,
+   "id": 516936,
+   "name": "Passiflora miniata",
+   "thai": "ศรีมาลา",
+   "english": "",
+   "family": "Passifloraceae",
+   "safety": false
+  },
+  {
+   "idx": 607,
+   "id": 1438095,
+   "name": "Passiflora vesicaria",
+   "thai": "",
+   "english": "Orangefruit Passionflower",
+   "family": "Passifloraceae",
+   "safety": false
+  },
+  {
+   "idx": 608,
+   "id": 345167,
+   "name": "Pediastrum duplex",
+   "thai": "",
+   "english": "",
+   "family": "Hydrodictyaceae",
+   "safety": false
+  },
+  {
+   "idx": 609,
+   "id": 332889,
+   "name": "Peltophorum pterocarpum",
+   "thai": "นนทรี",
+   "english": "Yellow Flame Tree",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 610,
+   "id": 425753,
+   "name": "Pemphis acidula",
+   "thai": "เทียนทะเล",
+   "english": "bantigue",
+   "family": "Lythraceae",
+   "safety": false
+  },
+  {
+   "idx": 611,
+   "id": 68317,
+   "name": "Pentas lanceolata",
+   "thai": "",
+   "english": "Egyptian Star-cluster",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 612,
+   "id": 166494,
+   "name": "Peperomia pellucida",
+   "thai": "กระสัง",
+   "english": "Pepper elder",
+   "family": "Piperaceae",
+   "safety": false
+  },
+  {
+   "idx": 613,
+   "id": 166499,
+   "name": "Peperomia tetraphylla",
+   "thai": "ผักเบี้ยสี่ใบ",
+   "english": "acorn peperomia",
+   "family": "Piperaceae",
+   "safety": false
+  },
+  {
+   "idx": 614,
+   "id": 62831,
+   "name": "Persea americana",
+   "thai": "อาโวคาโด",
+   "english": "Avocado",
+   "family": "Lauraceae",
+   "safety": false
+  },
+  {
+   "idx": 615,
+   "id": 204375,
+   "name": "Persicaria chinensis",
+   "thai": "พญาดง",
+   "english": "China knotweed",
+   "family": "Polygonaceae",
+   "safety": false
+  },
+  {
+   "idx": 616,
+   "id": 166546,
+   "name": "Petrea volubilis",
+   "thai": "พวงคราม",
+   "english": "Queen's Wreath",
+   "family": "Verbenaceae",
+   "safety": false
+  },
+  {
+   "idx": 617,
+   "id": 78465,
+   "name": "Petroselinum crispum",
+   "thai": "พาร์สลีย์",
+   "english": "garden parsley",
+   "family": "Apiaceae",
+   "safety": false
+  },
+  {
+   "idx": 618,
+   "id": 181815,
+   "name": "Petunia integrifolia",
+   "thai": "",
+   "english": "violetflower petunia",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 619,
+   "id": 170914,
+   "name": "Petunia × atkinsiana",
+   "thai": "",
+   "english": "garden petunia",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 620,
+   "id": 327366,
+   "name": "Philodendron erubescens",
+   "thai": "ฟิโลทอง",
+   "english": "Blushing Philodendron",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 621,
+   "id": 120490,
+   "name": "Philodendron hederaceum",
+   "thai": "",
+   "english": "heart-leaf philodendron",
+   "family": "Araceae",
+   "safety": true
+  },
+  {
+   "idx": 622,
+   "id": 78555,
+   "name": "Phoenix dactylifera",
+   "thai": "",
+   "english": "Date Palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 623,
+   "id": 365730,
+   "name": "Phoenix loureiroi",
+   "thai": "เป้งดอย",
+   "english": "Spiny Date Palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 624,
+   "id": 204744,
+   "name": "Phoenix roebelenii",
+   "thai": "ปาล์มสิบสองปันนา",
+   "english": "Pygmy Date Palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 625,
+   "id": 365733,
+   "name": "Phoenix sylvestris",
+   "thai": "",
+   "english": "sugar date palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 626,
+   "id": 166742,
+   "name": "Phragmites karka",
+   "thai": "แขม",
+   "english": "Tall Reed",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 627,
+   "id": 59040,
+   "name": "Phyla nodiflora",
+   "thai": "หญ้าเกล็ดปลา",
+   "english": "turkey tangle frogfruit",
+   "family": "Verbenaceae",
+   "safety": false
+  },
+  {
+   "idx": 628,
+   "id": 166747,
+   "name": "Phyllanthus amarus",
+   "thai": "ลูกใต้ใบ",
+   "english": "Gale of the Wind",
+   "family": "Phyllanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 629,
+   "id": 68666,
+   "name": "Phyllanthus emblica",
+   "thai": "มะขามป้อม",
+   "english": "Myrobalan",
+   "family": "Phyllanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 630,
+   "id": 340305,
+   "name": "Phyllanthus reticulatus",
+   "thai": "ก้างปลาเครือ",
+   "english": "Potato-smell",
+   "family": "Phyllanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 631,
+   "id": 166758,
+   "name": "Phyllanthus urinaria",
+   "thai": "หญ้าใต้ใบ",
+   "english": "Chamberbitter",
+   "family": "Phyllanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 632,
+   "id": 369946,
+   "name": "Phyllanthus virgatus",
+   "thai": "ขางอำไพ",
+   "english": "Seed-under-leaf",
+   "family": "Phyllanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 633,
+   "id": 61374,
+   "name": "Physalis angulata",
+   "thai": "โทงเทง",
+   "english": "cutleaf groundcherry",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 634,
+   "id": 278679,
+   "name": "Pilea cadierei",
+   "thai": "นกกระทา",
+   "english": "Aluminium Plant",
+   "family": "Urticaceae",
+   "safety": false
+  },
+  {
+   "idx": 635,
+   "id": 69172,
+   "name": "Pilea microphylla",
+   "thai": "ขมหิน",
+   "english": "Artillery Plant",
+   "family": "Urticaceae",
+   "safety": false
+  },
+  {
+   "idx": 636,
+   "id": 166873,
+   "name": "Pilea nummulariifolia",
+   "thai": "สะระแหน่ประดับ",
+   "english": "Creeping Charlie",
+   "family": "Urticaceae",
+   "safety": false
+  },
+  {
+   "idx": 637,
+   "id": 347653,
+   "name": "Piper betle",
+   "thai": "",
+   "english": "Betel leaf",
+   "family": "Piperaceae",
+   "safety": false
+  },
+  {
+   "idx": 638,
+   "id": 344960,
+   "name": "Piper sarmentosum",
+   "thai": "ช้าพลู",
+   "english": "Lolot Pepper",
+   "family": "Piperaceae",
+   "safety": false
+  },
+  {
+   "idx": 639,
+   "id": 166914,
+   "name": "Pisonia grandis",
+   "thai": "แสงจันทร์",
+   "english": "grand devil's-claws",
+   "family": "Nyctaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 640,
+   "id": 78589,
+   "name": "Pistia stratiotes",
+   "thai": "จอก",
+   "english": "Water Lettuce",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 641,
+   "id": 166920,
+   "name": "Pithecellobium dulce",
+   "thai": "มะขามเทศ",
+   "english": "Madras Thorn",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 642,
+   "id": 166944,
+   "name": "Pityrogramma calomelanos",
+   "thai": "เฟิร์นหลังเงิน",
+   "english": "silver fern",
+   "family": "Pteridaceae",
+   "safety": false
+  },
+  {
+   "idx": 643,
+   "id": 58961,
+   "name": "Plantago major",
+   "thai": "หญ้าเอ็นยืด",
+   "english": "greater plantain",
+   "family": "Plantaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 644,
+   "id": 133619,
+   "name": "Platycerium bifurcatum",
+   "thai": "ชายผ้าสีดาไบเฟอร์คาตั้ม",
+   "english": "Elkhorn fern",
+   "family": "Polypodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 645,
+   "id": 425758,
+   "name": "Platycerium coronarium",
+   "thai": "สายม่านใต้",
+   "english": "",
+   "family": "Polypodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 646,
+   "id": 122311,
+   "name": "Platycerium superbum",
+   "thai": "ชายผ้าสีดาซูเปอร์บัม",
+   "english": "Stag Horn Fern",
+   "family": "Polypodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 647,
+   "id": 135659,
+   "name": "Platycladus orientalis",
+   "thai": "",
+   "english": "Chinese arborvitae",
+   "family": "Cupressaceae",
+   "safety": false
+  },
+  {
+   "idx": 648,
+   "id": 167069,
+   "name": "Pluchea indica",
+   "thai": "ขลู่",
+   "english": "Indian marsh fleabane",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 649,
+   "id": 78631,
+   "name": "Plumbago auriculata",
+   "thai": "พยับหมอก",
+   "english": "blue plumbago",
+   "family": "Plumbaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 650,
+   "id": 126980,
+   "name": "Plumbago zeylanica",
+   "thai": "เจตมูลเพลิงขาว",
+   "english": "wild leadwort",
+   "family": "Plumbaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 651,
+   "id": 332822,
+   "name": "Plumeria alba",
+   "thai": "ลั่นทมขาว",
+   "english": "Nosegaytree",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 652,
+   "id": 167075,
+   "name": "Plumeria obtusa",
+   "thai": "ลั่นทมขาว",
+   "english": "Singapore graveyard flower",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 653,
+   "id": 346367,
+   "name": "Plumeria pudica",
+   "thai": "ลั่นทมใบศร",
+   "english": "Hammerleaf Frangipani",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 654,
+   "id": 123438,
+   "name": "Plumeria rubra",
+   "thai": "ลั่นทมแดง",
+   "english": "Mexican Plumeria",
+   "family": "Apocynaceae",
+   "safety": true
+  },
+  {
+   "idx": 655,
+   "id": 135329,
+   "name": "Podocarpus macrophyllus",
+   "thai": "",
+   "english": "kusamaki",
+   "family": "Podocarpaceae",
+   "safety": false
+  },
+  {
+   "idx": 656,
+   "id": 167116,
+   "name": "Podranea ricasoliana",
+   "thai": "ชมพูฮาวาย",
+   "english": "Pink Trumpet Vine",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 657,
+   "id": 1609449,
+   "name": "Pongamia pinnata",
+   "thai": "หยีน้ำ",
+   "english": "Indian beech tree",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 658,
+   "id": 52599,
+   "name": "Pontederia cordata",
+   "thai": "ช่อครามน้ำ",
+   "english": "pickerelweed",
+   "family": "Pontederiaceae",
+   "safety": false
+  },
+  {
+   "idx": 659,
+   "id": 962637,
+   "name": "Pontederia crassipes",
+   "thai": "ผักตบชวา",
+   "english": "common water hyacinth",
+   "family": "Pontederiaceae",
+   "safety": false
+  },
+  {
+   "idx": 660,
+   "id": 962662,
+   "name": "Pontederia vaginalis",
+   "thai": "ผักเขียด",
+   "english": "Heartleaf False Pickerelweed",
+   "family": "Pontederiaceae",
+   "safety": false
+  },
+  {
+   "idx": 661,
+   "id": 167309,
+   "name": "Portulaca grandiflora",
+   "thai": "แพรเซี่ยงไฮ้",
+   "english": "moss rose",
+   "family": "Portulacaceae",
+   "safety": false
+  },
+  {
+   "idx": 662,
+   "id": 58991,
+   "name": "Portulaca oleracea",
+   "thai": "ผักเบี้ยใหญ่",
+   "english": "Common Purslane",
+   "family": "Portulacaceae",
+   "safety": false
+  },
+  {
+   "idx": 663,
+   "id": 133294,
+   "name": "Portulaca pilosa",
+   "thai": "สารพัดพิษ",
+   "english": "shaggy portulaca",
+   "family": "Portulacaceae",
+   "safety": false
+  },
+  {
+   "idx": 664,
+   "id": 167316,
+   "name": "Portulaca umbraticola",
+   "thai": "",
+   "english": "wingpod purslane",
+   "family": "Portulacaceae",
+   "safety": false
+  },
+  {
+   "idx": 665,
+   "id": 326086,
+   "name": "Portulacaria afra",
+   "thai": "สายรุ้งด่าง",
+   "english": "Elephant bush",
+   "family": "Didiereaceae",
+   "safety": false
+  },
+  {
+   "idx": 666,
+   "id": 473750,
+   "name": "Pothos scandens",
+   "thai": "ตะเข็บ",
+   "english": "Climbing Aroid",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 667,
+   "id": 326106,
+   "name": "Praxelis clematidea",
+   "thai": "สาบม่วง",
+   "english": "pussyfoot",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 668,
+   "id": 199339,
+   "name": "Prunus campanulata",
+   "thai": "",
+   "english": "Taiwan Cherry",
+   "family": "Rosaceae",
+   "safety": false
+  },
+  {
+   "idx": 669,
+   "id": 62859,
+   "name": "Psidium guajava",
+   "thai": "ฝรั่ง",
+   "english": "Common guava",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 670,
+   "id": 167517,
+   "name": "Psilotum nudum",
+   "thai": "หวายทะนอย",
+   "english": "skeleton fork fern",
+   "family": "Psilotaceae",
+   "safety": false
+  },
+  {
+   "idx": 671,
+   "id": 425191,
+   "name": "Psychotria serpens",
+   "thai": "งูก้านปล้อง",
+   "english": "Creeping Psychotria",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 672,
+   "id": 52681,
+   "name": "Pteridium aquilinum",
+   "thai": "",
+   "english": "common bracken",
+   "family": "Dennstaedtiaceae",
+   "safety": false
+  },
+  {
+   "idx": 673,
+   "id": 707070,
+   "name": "Pteridium revolutum",
+   "thai": "",
+   "english": "South Asian bracken",
+   "family": "Dennstaedtiaceae",
+   "safety": false
+  },
+  {
+   "idx": 674,
+   "id": 167539,
+   "name": "Pteris ensiformis",
+   "thai": "เฟิร์นราชินี",
+   "english": "Slender Bracken",
+   "family": "Pteridaceae",
+   "safety": false
+  },
+  {
+   "idx": 675,
+   "id": 57636,
+   "name": "Pteris vittata",
+   "thai": "กูดหมาก",
+   "english": "Ladder brake",
+   "family": "Pteridaceae",
+   "safety": false
+  },
+  {
+   "idx": 676,
+   "id": 58300,
+   "name": "Punica granatum",
+   "thai": "ทับทิม",
+   "english": "pomegranate",
+   "family": "Lythraceae",
+   "safety": false
+  },
+  {
+   "idx": 677,
+   "id": 126634,
+   "name": "Pyrostegia venusta",
+   "thai": "พวงแสด",
+   "english": "Flame vine",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 678,
+   "id": 344665,
+   "name": "Pyrrosia lanceolata",
+   "thai": "ผักปีกไก่",
+   "english": "Lanceleaf Tongue Fern",
+   "family": "Polypodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 679,
+   "id": 345927,
+   "name": "Pyrrosia piloselloides",
+   "thai": "เกล็ดนาคราช",
+   "english": "Dragon-Scale fern",
+   "family": "Polypodiaceae",
+   "safety": false
+  },
+  {
+   "idx": 680,
+   "id": 1311723,
+   "name": "Ravenala madagascariensis",
+   "thai": "กล้วยพัด",
+   "english": "Traveller's Palm",
+   "family": "Strelitziaceae",
+   "safety": false
+  },
+  {
+   "idx": 681,
+   "id": 283915,
+   "name": "Rhapis excelsa",
+   "thai": "จั๋งญี่ปุ่น",
+   "english": "Little Lady Palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 682,
+   "id": 345582,
+   "name": "Rhinacanthus nasutus",
+   "thai": "ทองพันชั่ง",
+   "english": "Snake Jasmine",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 683,
+   "id": 196660,
+   "name": "Rhizophora apiculata",
+   "thai": "โกงกางใบเล็ก",
+   "english": "Tall-stilt Mangrove",
+   "family": "Rhizophoraceae",
+   "safety": false
+  },
+  {
+   "idx": 684,
+   "id": 196667,
+   "name": "Rhizophora mucronata",
+   "thai": "โกงกางใบใหญ่",
+   "english": "Indo-West Pacific Stilt Mangrove",
+   "family": "Rhizophoraceae",
+   "safety": false
+  },
+  {
+   "idx": 685,
+   "id": 320523,
+   "name": "Rhododendron arboreum",
+   "thai": "คำแดง",
+   "english": "Tree Rhododendron",
+   "family": "Ericaceae",
+   "safety": false
+  },
+  {
+   "idx": 686,
+   "id": 410380,
+   "name": "Rhododendron simsii",
+   "thai": "กุหลาบแดง",
+   "english": "Red Azalea",
+   "family": "Ericaceae",
+   "safety": true
+  },
+  {
+   "idx": 687,
+   "id": 132698,
+   "name": "Rhodomyrtus tomentosa",
+   "thai": "โทะ",
+   "english": "Rose Myrtle",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 688,
+   "id": 639811,
+   "name": "Rhynchoglossum obliquum",
+   "thai": "เฉวียนฟ้า",
+   "english": "",
+   "family": "Gesneriaceae",
+   "safety": false
+  },
+  {
+   "idx": 689,
+   "id": 290513,
+   "name": "Rhynchospora corymbosa",
+   "thai": "",
+   "english": "matamat",
+   "family": "Cyperaceae",
+   "safety": false
+  },
+  {
+   "idx": 690,
+   "id": 493624,
+   "name": "Rhynchostylis retusa",
+   "thai": "เอื้องไอยเรศ",
+   "english": "Foxtail Orchid",
+   "family": "Orchidaceae",
+   "safety": false
+  },
+  {
+   "idx": 691,
+   "id": 167940,
+   "name": "Richardia brasiliensis",
+   "thai": "หญ้าท่าพระ",
+   "english": "Tropical Mexican Clover",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 692,
+   "id": 133311,
+   "name": "Richardia scabra",
+   "thai": "กระดุมใบ",
+   "english": "Florida Pusley",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 693,
+   "id": 56739,
+   "name": "Ricinus communis",
+   "thai": "ละหุ่ง",
+   "english": "castor bean",
+   "family": "Euphorbiaceae",
+   "safety": true
+  },
+  {
+   "idx": 694,
+   "id": 133291,
+   "name": "Rivina humilis",
+   "thai": "พริกฝรั่ง",
+   "english": "pigeonberry",
+   "family": "Petiveriaceae",
+   "safety": false
+  },
+  {
+   "idx": 695,
+   "id": 1045161,
+   "name": "Rosa luciae",
+   "thai": "",
+   "english": "Memorial Rose",
+   "family": "Rosaceae",
+   "safety": false
+  },
+  {
+   "idx": 696,
+   "id": 426567,
+   "name": "Rotheca serrata",
+   "thai": "ชะรักป่า",
+   "english": "Blue Fountain Bush",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 697,
+   "id": 201453,
+   "name": "Roystonea regia",
+   "thai": "ปาล์มขวด",
+   "english": "Royal Palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 698,
+   "id": 168223,
+   "name": "Ruellia prostrata",
+   "thai": "ต้อยติ่งเลื้อย",
+   "english": "Prostrate Wild Petunia",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 699,
+   "id": 126633,
+   "name": "Ruellia simplex",
+   "thai": "ต้อยติ่งฝรั่ง",
+   "english": "Mexican Ruellia",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 700,
+   "id": 291119,
+   "name": "Ruellia tuberosa",
+   "thai": "ต้อยติ่ง",
+   "english": "Popping Pod",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 701,
+   "id": 122519,
+   "name": "Russelia equisetiformis",
+   "thai": "ประทัดจีน",
+   "english": "Firecracker plant",
+   "family": "Plantaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 702,
+   "id": 1687652,
+   "name": "Sabdariffa gossypiifolia",
+   "thai": "กระเจี๊ยบแดง",
+   "english": "Sorrel",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 703,
+   "id": 1687648,
+   "name": "Sabdariffa surattensis",
+   "thai": "ชะมด",
+   "english": "Bush Sorrel",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 704,
+   "id": 128270,
+   "name": "Saccharum officinarum",
+   "thai": "อ้อย",
+   "english": "Sugarcane",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 705,
+   "id": 69816,
+   "name": "Sagittaria platyphylla",
+   "thai": "",
+   "english": "Delta Arrowhead",
+   "family": "Alismataceae",
+   "safety": false
+  },
+  {
+   "idx": 706,
+   "id": 58316,
+   "name": "Salix babylonica",
+   "thai": "หลิว",
+   "english": "weeping willow",
+   "family": "Salicaceae",
+   "safety": false
+  },
+  {
+   "idx": 707,
+   "id": 148006,
+   "name": "Salvia farinacea",
+   "thai": "",
+   "english": "Mealy Blue Sage",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 708,
+   "id": 636795,
+   "name": "Salvia rosmarinus",
+   "thai": "โรสแมรี",
+   "english": "Rosemary",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 709,
+   "id": 143203,
+   "name": "Salvia splendens",
+   "thai": "",
+   "english": "Scarlet Sage",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 710,
+   "id": 78976,
+   "name": "Salvinia molesta",
+   "thai": "จอกหูหนูยักษ์",
+   "english": "Giant Salvinia",
+   "family": "Salviniaceae",
+   "safety": false
+  },
+  {
+   "idx": 711,
+   "id": 281371,
+   "name": "Samanea saman",
+   "thai": "ก้ามปู",
+   "english": "Monkey pod tree",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 712,
+   "id": 888366,
+   "name": "Sanchezia oblonga",
+   "thai": "กนกลายไทย",
+   "english": "Shrubby Whitevein",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 713,
+   "id": 168422,
+   "name": "Sansevieria cylindrica",
+   "thai": "ว่านงาช้าง",
+   "english": "African Spear",
+   "family": "Asparagaceae",
+   "safety": false
+  },
+  {
+   "idx": 714,
+   "id": 168423,
+   "name": "Sansevieria hyacinthoides",
+   "thai": "",
+   "english": "mother-in-law's tongue",
+   "family": "Asparagaceae",
+   "safety": false
+  },
+  {
+   "idx": 715,
+   "id": 67710,
+   "name": "Sansevieria trifasciata",
+   "thai": "ลิ้นมังกร",
+   "english": "Snake Plant",
+   "family": "Asparagaceae",
+   "safety": true
+  },
+  {
+   "idx": 716,
+   "id": 81489,
+   "name": "Scadoxus multiflorus",
+   "thai": "ว่านแสงอาทิตย์",
+   "english": "Bloodlily",
+   "family": "Amaryllidaceae",
+   "safety": false
+  },
+  {
+   "idx": 717,
+   "id": 363481,
+   "name": "Scaevola taccada",
+   "thai": "รักทะเล",
+   "english": "beach naupaka",
+   "family": "Goodeniaceae",
+   "safety": false
+  },
+  {
+   "idx": 718,
+   "id": 348796,
+   "name": "Schima wallichii",
+   "thai": "มังตาน(ทะโล้)",
+   "english": "needlewood tree",
+   "family": "Theaceae",
+   "safety": false
+  },
+  {
+   "idx": 719,
+   "id": 130872,
+   "name": "Schinus terebinthifolia",
+   "thai": "มะตูมซาอุ",
+   "english": "Brazilian pepper",
+   "family": "Anacardiaceae",
+   "safety": false
+  },
+  {
+   "idx": 720,
+   "id": 317963,
+   "name": "Scoparia dulcis",
+   "thai": "กรดน้ำ",
+   "english": "Licorice Weed",
+   "family": "Plantaginaceae",
+   "safety": false
+  },
+  {
+   "idx": 721,
+   "id": 332658,
+   "name": "Seemannia sylvatica",
+   "thai": "อั่งเปา",
+   "english": "Bolivian Sunset",
+   "family": "Gesneriaceae",
+   "safety": false
+  },
+  {
+   "idx": 722,
+   "id": 168773,
+   "name": "Selaginella willdenowii",
+   "thai": "กนกนกยูง",
+   "english": "Willdenow's spikemoss",
+   "family": "Selaginellaceae",
+   "safety": false
+  },
+  {
+   "idx": 723,
+   "id": 1038928,
+   "name": "Selenicereus undatus",
+   "thai": "แก้วมังกร",
+   "english": "Night-blooming Cereus",
+   "family": "Cactaceae",
+   "safety": false
+  },
+  {
+   "idx": 724,
+   "id": 81515,
+   "name": "Senna alata",
+   "thai": "ชุมเห็ดเทศ",
+   "english": "Candelabra Bush",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 725,
+   "id": 168840,
+   "name": "Senna hirsuta",
+   "thai": "โผงเผง",
+   "english": "hairy senna",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 726,
+   "id": 168847,
+   "name": "Senna occidentalis",
+   "thai": "ชุมเห็ดเล็ก",
+   "english": "Coffee Senna",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 727,
+   "id": 208839,
+   "name": "Senna siamea",
+   "thai": "ขี้เหล็ก",
+   "english": "Kassod Tree",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 728,
+   "id": 138578,
+   "name": "Senna spectabilis",
+   "thai": "ขี้เหล็กอเมริกัน",
+   "english": "whitebark senna",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 729,
+   "id": 285850,
+   "name": "Sesamum indicum",
+   "thai": "งา",
+   "english": "Sesame",
+   "family": "Pedaliaceae",
+   "safety": false
+  },
+  {
+   "idx": 730,
+   "id": 130743,
+   "name": "Sesuvium portulacastrum",
+   "thai": "ผักเบี้ยทะเล",
+   "english": "sea purslane",
+   "family": "Aizoaceae",
+   "safety": false
+  },
+  {
+   "idx": 731,
+   "id": 168922,
+   "name": "Sida acuta",
+   "thai": "หญ้าขัดใบยาว",
+   "english": "Spinyhead Sida",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 732,
+   "id": 132448,
+   "name": "Sida cordifolia",
+   "thai": "หญ้าขัดใบป้อม",
+   "english": "flannel weed",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 733,
+   "id": 59035,
+   "name": "Solanum americanum",
+   "thai": "มะแว้งนกอเมริกัน",
+   "english": "American black nightshade",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 734,
+   "id": 169060,
+   "name": "Solanum diphyllum",
+   "thai": "",
+   "english": "twoleaf nightshade",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 735,
+   "id": 133286,
+   "name": "Solanum erianthum",
+   "thai": "ฝ่าแป้ง",
+   "english": "potato tree",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 736,
+   "id": 51737,
+   "name": "Solanum lycopersicum",
+   "thai": "มะเขือเทศ",
+   "english": "tomato",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 737,
+   "id": 63190,
+   "name": "Solanum melongena",
+   "thai": "มะเขือยาว มะเขือม่วง",
+   "english": "eggplant",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 738,
+   "id": 79143,
+   "name": "Solanum sisymbriifolium",
+   "thai": "",
+   "english": "Red Buffalo-bur",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 739,
+   "id": 63694,
+   "name": "Solanum torvum",
+   "thai": "มะเขือพวง",
+   "english": "Turkey Berry",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 740,
+   "id": 169088,
+   "name": "Solanum viarum",
+   "thai": "มะแว้งต้น",
+   "english": "tropical soda-apple",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 741,
+   "id": 343775,
+   "name": "Solanum violaceum",
+   "thai": "",
+   "english": "Indian Nightshade",
+   "family": "Solanaceae",
+   "safety": false
+  },
+  {
+   "idx": 742,
+   "id": 196661,
+   "name": "Sonneratia alba",
+   "thai": "ลำพูทะเล",
+   "english": "Apple Mangrove",
+   "family": "Lythraceae",
+   "safety": false
+  },
+  {
+   "idx": 743,
+   "id": 196662,
+   "name": "Sonneratia caseolaris",
+   "thai": "ลำพู",
+   "english": "apple mangrove",
+   "family": "Lythraceae",
+   "safety": false
+  },
+  {
+   "idx": 744,
+   "id": 58389,
+   "name": "Sorghum bicolor",
+   "thai": "",
+   "english": "Sorghum",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 745,
+   "id": 284040,
+   "name": "Spathiphyllum wallisii",
+   "thai": "",
+   "english": "Peace Lily",
+   "family": "Araceae",
+   "safety": true
+  },
+  {
+   "idx": 746,
+   "id": 126566,
+   "name": "Spathodea campanulata",
+   "thai": "แคแสด",
+   "english": "African tulip tree",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 747,
+   "id": 132672,
+   "name": "Spathoglottis plicata",
+   "thai": "เอื้องดินใบหมาก",
+   "english": "Philippine Ground Orchid",
+   "family": "Orchidaceae",
+   "safety": false
+  },
+  {
+   "idx": 748,
+   "id": 326037,
+   "name": "Spermacoce remota",
+   "thai": "หญ้าเขมร",
+   "english": "Woodland false buttonweed",
+   "family": "Rubiaceae",
+   "safety": false
+  },
+  {
+   "idx": 749,
+   "id": 246102,
+   "name": "Sphagneticola trilobata",
+   "thai": "กระดุมทองเลื้อย",
+   "english": "Trailing Daisy",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 750,
+   "id": 156037,
+   "name": "Sphenoclea zeylanica",
+   "thai": "ผักปอด",
+   "english": "chickenspike",
+   "family": "Sphenocleaceae",
+   "safety": false
+  },
+  {
+   "idx": 751,
+   "id": 83479,
+   "name": "Spigelia anthelmia",
+   "thai": "หญ้ายอดหนอน",
+   "english": "Pink Weed",
+   "family": "Loganiaceae",
+   "safety": false
+  },
+  {
+   "idx": 752,
+   "id": 57867,
+   "name": "Spirodela polyrhiza",
+   "thai": "แหนเป็ดใหญ่",
+   "english": "greater duckweed",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 753,
+   "id": 169322,
+   "name": "Stachytarpheta jamaicensis",
+   "thai": "พันงูเขียว",
+   "english": "Blue Porterweed",
+   "family": "Verbenaceae",
+   "safety": false
+  },
+  {
+   "idx": 754,
+   "id": 494401,
+   "name": "Stauridium tetras",
+   "thai": "",
+   "english": "",
+   "family": "Hydrodictyaceae",
+   "safety": false
+  },
+  {
+   "idx": 755,
+   "id": 346621,
+   "name": "Stenochlaena palustris",
+   "thai": "ลำเท็ง",
+   "english": "swamp vine fern",
+   "family": "Blechnaceae",
+   "safety": false
+  },
+  {
+   "idx": 756,
+   "id": 356095,
+   "name": "Stephania japonica",
+   "thai": "",
+   "english": "Tapevine",
+   "family": "Menispermaceae",
+   "safety": false
+  },
+  {
+   "idx": 757,
+   "id": 346407,
+   "name": "Sterculia foetida",
+   "thai": "สำโรง",
+   "english": "Java Olive",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 758,
+   "id": 366217,
+   "name": "Sterculia lanceolata",
+   "thai": "ปอผ่าสาม",
+   "english": "Lance-leaved Sterculia",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 759,
+   "id": 569457,
+   "name": "Sterculia monosperma",
+   "thai": "เกาลัด",
+   "english": "Seven Sisters' Fruit",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 760,
+   "id": 49143,
+   "name": "Strelitzia reginae",
+   "thai": "ปักษาสวรรค์",
+   "english": "common bird-of-paradise flower",
+   "family": "Strelitziaceae",
+   "safety": false
+  },
+  {
+   "idx": 761,
+   "id": 908177,
+   "name": "Strobilanthes reptans",
+   "thai": "ตะกั่วทุ่ง",
+   "english": "Red Flame",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 762,
+   "id": 525886,
+   "name": "Stylidium uliginosum",
+   "thai": "",
+   "english": "Swamp Trigger Plant",
+   "family": "Stylidiaceae",
+   "safety": false
+  },
+  {
+   "idx": 763,
+   "id": 169432,
+   "name": "Suaeda maritima",
+   "thai": "ชะคราม",
+   "english": "Herbaceous Seepweed",
+   "family": "Amaranthaceae",
+   "safety": false
+  },
+  {
+   "idx": 764,
+   "id": 169442,
+   "name": "Swietenia macrophylla",
+   "thai": "มะฮอกกานีใบใหญ่",
+   "english": "Big-leaf Mahogany",
+   "family": "Meliaceae",
+   "safety": false
+  },
+  {
+   "idx": 765,
+   "id": 169500,
+   "name": "Synedrella nodiflora",
+   "thai": "ผักแครด",
+   "english": "Nodeweed",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 766,
+   "id": 169502,
+   "name": "Syngonium angustatum",
+   "thai": "เงินไหลมาใบแฉก",
+   "english": "fivefingers",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 767,
+   "id": 143208,
+   "name": "Syngonium podophyllum",
+   "thai": "เงินไหลมา",
+   "english": "Goosefoot-plant",
+   "family": "Araceae",
+   "safety": true
+  },
+  {
+   "idx": 768,
+   "id": 79311,
+   "name": "Syzygium australe",
+   "thai": "คริสตินา",
+   "english": "scrub cherry",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 769,
+   "id": 169518,
+   "name": "Syzygium cumini",
+   "thai": "หว้า",
+   "english": "Java plum",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 770,
+   "id": 84838,
+   "name": "Syzygium jambos",
+   "thai": "ชมพู่น้ำดอกไม้",
+   "english": "Rose-apple",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 771,
+   "id": 84370,
+   "name": "Syzygium malaccense",
+   "thai": "ชมพู่มะเหมี่ยว",
+   "english": "Malay Apple",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 772,
+   "id": 322878,
+   "name": "Syzygium samarangense",
+   "thai": "ชมพู่แก้มแหม่ม",
+   "english": "Wax Apple",
+   "family": "Myrtaceae",
+   "safety": false
+  },
+  {
+   "idx": 773,
+   "id": 169520,
+   "name": "Tabebuia aurea",
+   "thai": "เหลืองปรีดียาธร",
+   "english": "Yellow Trumpet-tree",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 774,
+   "id": 209270,
+   "name": "Tabebuia rosea",
+   "thai": "ชมพูพันธุ์ทิพย์",
+   "english": "Pink poui",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 775,
+   "id": 169521,
+   "name": "Tabernaemontana divaricata",
+   "thai": "พุดจีบ",
+   "english": "Crepe Jasmine",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 776,
+   "id": 369351,
+   "name": "Tabernaemontana pandacaqui",
+   "thai": "พุดร้อยมาลัย",
+   "english": "Banana Bush",
+   "family": "Apocynaceae",
+   "safety": false
+  },
+  {
+   "idx": 777,
+   "id": 140999,
+   "name": "Tacca leontopetaloides",
+   "thai": "เท้ายายม่อม",
+   "english": "Polynesian Arrowroot",
+   "family": "Dioscoreaceae",
+   "safety": false
+  },
+  {
+   "idx": 778,
+   "id": 79312,
+   "name": "Tagetes erecta",
+   "thai": "ดาวเรือง",
+   "english": "Mexican Marigold",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 779,
+   "id": 361866,
+   "name": "Talinum fruticosum",
+   "thai": "โสมไทย",
+   "english": "Philippine spinach",
+   "family": "Talinaceae",
+   "safety": false
+  },
+  {
+   "idx": 780,
+   "id": 169540,
+   "name": "Talinum paniculatum",
+   "thai": "โสมไทยดอกช่อ",
+   "english": "Jewels of Opar",
+   "family": "Talinaceae",
+   "safety": false
+  },
+  {
+   "idx": 781,
+   "id": 62844,
+   "name": "Tamarindus indica",
+   "thai": "มะขาม",
+   "english": "Tamarind",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 782,
+   "id": 48363,
+   "name": "Tecoma stans",
+   "thai": "ทองอุไร",
+   "english": "yellow trumpet flower",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 783,
+   "id": 286772,
+   "name": "Tecomaria capensis",
+   "thai": "",
+   "english": "Cape Honeysuckle",
+   "family": "Bignoniaceae",
+   "safety": false
+  },
+  {
+   "idx": 784,
+   "id": 62887,
+   "name": "Tectona grandis",
+   "thai": "สัก",
+   "english": "Teak",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 785,
+   "id": 169597,
+   "name": "Tephrosia purpurea",
+   "thai": "ครามป่า",
+   "english": "Purple Hoarypea",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 786,
+   "id": 62821,
+   "name": "Terminalia catappa",
+   "thai": "หูกวาง",
+   "english": "Sea Almond",
+   "family": "Combretaceae",
+   "safety": false
+  },
+  {
+   "idx": 787,
+   "id": 371396,
+   "name": "Terminalia mantaly",
+   "thai": "",
+   "english": "Madagascar almond",
+   "family": "Combretaceae",
+   "safety": false
+  },
+  {
+   "idx": 788,
+   "id": 130531,
+   "name": "Tetrameles nudiflora",
+   "thai": "สมพง",
+   "english": "Shidam tree",
+   "family": "Tetramelaceae",
+   "safety": false
+  },
+  {
+   "idx": 789,
+   "id": 169652,
+   "name": "Thalia dealbata",
+   "thai": "คล้าน้ำช่อตั้ง",
+   "english": "Powdery thalia",
+   "family": "Marantaceae",
+   "safety": false
+  },
+  {
+   "idx": 790,
+   "id": 127912,
+   "name": "Thalia geniculata",
+   "thai": "คล้าน้ำช่อห้อย",
+   "english": "alligator flag",
+   "family": "Marantaceae",
+   "safety": false
+  },
+  {
+   "idx": 791,
+   "id": 985710,
+   "name": "Thaumatophyllum bipinnatifidum",
+   "thai": "",
+   "english": "Tree Philodendron",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 792,
+   "id": 64340,
+   "name": "Theobroma cacao",
+   "thai": "",
+   "english": "cacao tree",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 793,
+   "id": 82768,
+   "name": "Thespesia populnea",
+   "thai": "โพทะเล",
+   "english": "Indian tulip tree",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 794,
+   "id": 132458,
+   "name": "Thunbergia alata",
+   "thai": "แววตา",
+   "english": "Black-eyed Susan vine",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 795,
+   "id": 169741,
+   "name": "Thunbergia erecta",
+   "thai": "ช้องนาง",
+   "english": "Bush Thunbergia",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 796,
+   "id": 169742,
+   "name": "Thunbergia fragrans",
+   "thai": "หูปากกา",
+   "english": "Sweet clockvine",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 797,
+   "id": 129036,
+   "name": "Thunbergia grandiflora",
+   "thai": "สร้อยอินทนิล",
+   "english": "Bengal trumpet",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 798,
+   "id": 169743,
+   "name": "Thunbergia laurifolia",
+   "thai": "รางจืด",
+   "english": "Blue Trumpet Vine",
+   "family": "Acanthaceae",
+   "safety": false
+  },
+  {
+   "idx": 799,
+   "id": 79360,
+   "name": "Thymophylla tenuiloba",
+   "thai": "ดาห์ลเบิร์กเดซี่",
+   "english": "bristleleaf pricklyleaf",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 800,
+   "id": 344244,
+   "name": "Thysanolaena latifolia",
+   "thai": "ตองกง",
+   "english": "Nepalese Broom Grass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 801,
+   "id": 141279,
+   "name": "Tillandsia ionantha",
+   "thai": "",
+   "english": "Blushing Bride Airplant",
+   "family": "Bromeliaceae",
+   "safety": false
+  },
+  {
+   "idx": 802,
+   "id": 49569,
+   "name": "Tillandsia usneoides",
+   "thai": "เคราฤๅษี",
+   "english": "Spanish moss",
+   "family": "Bromeliaceae",
+   "safety": false
+  },
+  {
+   "idx": 803,
+   "id": 344276,
+   "name": "Tinospora crispa",
+   "thai": "บอระเพ็ด",
+   "english": "Petawali",
+   "family": "Menispermaceae",
+   "safety": false
+  },
+  {
+   "idx": 804,
+   "id": 132451,
+   "name": "Tithonia diversifolia",
+   "thai": "บัวตอง",
+   "english": "Mexican sunflower",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 805,
+   "id": 169780,
+   "name": "Tithonia rotundifolia",
+   "thai": "ทานตะวันเม็กซิโก",
+   "english": "Red Sunflower",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 806,
+   "id": 852222,
+   "name": "Torenia crustacea",
+   "thai": "หญ้ากาบหอยตัวเมีย",
+   "english": "Brittle False Pimpernel",
+   "family": "Linderniaceae",
+   "safety": false
+  },
+  {
+   "idx": 807,
+   "id": 169793,
+   "name": "Torenia fournieri",
+   "thai": "แววมยุรา",
+   "english": "wishbone flower",
+   "family": "Linderniaceae",
+   "safety": false
+  },
+  {
+   "idx": 808,
+   "id": 169872,
+   "name": "Tradescantia pallida",
+   "thai": "หัวใจสีม่วง",
+   "english": "Purple Heart",
+   "family": "Commelinaceae",
+   "safety": false
+  },
+  {
+   "idx": 809,
+   "id": 169878,
+   "name": "Tradescantia spathacea",
+   "thai": "ว่านกาบหอย",
+   "english": "Moses-in-the-cradle",
+   "family": "Commelinaceae",
+   "safety": false
+  },
+  {
+   "idx": 810,
+   "id": 169883,
+   "name": "Tradescantia zebrina",
+   "thai": "ก้ามปูหลุด",
+   "english": "zebra plant",
+   "family": "Commelinaceae",
+   "safety": false
+  },
+  {
+   "idx": 811,
+   "id": 147425,
+   "name": "Trema orientale",
+   "thai": "พังแหรใหญ่",
+   "english": "Oriental trema",
+   "family": "Cannabaceae",
+   "safety": false
+  },
+  {
+   "idx": 812,
+   "id": 79390,
+   "name": "Trianthema portulacastrum",
+   "thai": "ผักเบี้ยหิน",
+   "english": "desert horse purslane",
+   "family": "Aizoaceae",
+   "safety": false
+  },
+  {
+   "idx": 813,
+   "id": 64238,
+   "name": "Tribulus terrestris",
+   "thai": "โคกกระสุน",
+   "english": "puncture vine",
+   "family": "Zygophyllaceae",
+   "safety": false
+  },
+  {
+   "idx": 814,
+   "id": 1119307,
+   "name": "Trichosanthes scabra",
+   "thai": "ขี้กาขาว",
+   "english": "Dummela",
+   "family": "Cucurbitaceae",
+   "safety": false
+  },
+  {
+   "idx": 815,
+   "id": 169944,
+   "name": "Tridax procumbens",
+   "thai": "ตีนตุ๊กแก",
+   "english": "Tridax Daisy",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 816,
+   "id": 284175,
+   "name": "Trimezia steyermarkii",
+   "thai": "อ้องจั้วะ",
+   "english": "yellow walking iris",
+   "family": "Iridaceae",
+   "safety": false
+  },
+  {
+   "idx": 817,
+   "id": 129054,
+   "name": "Tulipa gesneriana",
+   "thai": "",
+   "english": "Garden Tulip",
+   "family": "Liliaceae",
+   "safety": false
+  },
+  {
+   "idx": 818,
+   "id": 327909,
+   "name": "Turnera subulata",
+   "thai": "บานเช้า",
+   "english": "Cuban Buttercup",
+   "family": "Passifloraceae",
+   "safety": false
+  },
+  {
+   "idx": 819,
+   "id": 170055,
+   "name": "Turnera ulmifolia",
+   "thai": "บานเช้าสีเหลือง",
+   "english": "Yellow alder",
+   "family": "Passifloraceae",
+   "safety": false
+  },
+  {
+   "idx": 820,
+   "id": 60316,
+   "name": "Typha angustifolia",
+   "thai": "ธูปฤๅษีใบแคบ",
+   "english": "narrow-leaved cattail",
+   "family": "Typhaceae",
+   "safety": false
+  },
+  {
+   "idx": 821,
+   "id": 426306,
+   "name": "Uraria crinita",
+   "thai": "หางหมาจอก",
+   "english": "Asian foxtail",
+   "family": "Fabaceae",
+   "safety": false
+  },
+  {
+   "idx": 822,
+   "id": 127638,
+   "name": "Urena lobata",
+   "thai": "ขี้ครอก",
+   "english": "Caesar weed",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 823,
+   "id": 170076,
+   "name": "Urochloa mutica",
+   "thai": "หญ้าขน",
+   "english": "Para Grass",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 824,
+   "id": 369298,
+   "name": "Utricularia aurea",
+   "thai": "สาหร่ายข้าวเหนียว",
+   "english": "Golden Bladderwort",
+   "family": "Lentibulariaceae",
+   "safety": false
+  },
+  {
+   "idx": 825,
+   "id": 343349,
+   "name": "Utricularia bifida",
+   "thai": "สร้อยสุวรรณา",
+   "english": "Bifid Bladderwort",
+   "family": "Lentibulariaceae",
+   "safety": false
+  },
+  {
+   "idx": 826,
+   "id": 118977,
+   "name": "Utricularia caerulea",
+   "thai": "",
+   "english": "Blue Bladderwort",
+   "family": "Lentibulariaceae",
+   "safety": false
+  },
+  {
+   "idx": 827,
+   "id": 705015,
+   "name": "Utricularia geoffrayi",
+   "thai": "",
+   "english": "",
+   "family": "Lentibulariaceae",
+   "safety": false
+  },
+  {
+   "idx": 828,
+   "id": 79464,
+   "name": "Utricularia gibba",
+   "thai": "",
+   "english": "humped bladderwort",
+   "family": "Lentibulariaceae",
+   "safety": false
+  },
+  {
+   "idx": 829,
+   "id": 119025,
+   "name": "Utricularia striatula",
+   "thai": "สาหร่ายน้ำตก",
+   "english": "striped bladderwort",
+   "family": "Lentibulariaceae",
+   "safety": false
+  },
+  {
+   "idx": 830,
+   "id": 61393,
+   "name": "Vanilla planifolia",
+   "thai": "วานิลา",
+   "english": "Flat-leaved Vanilla",
+   "family": "Orchidaceae",
+   "safety": false
+  },
+  {
+   "idx": 831,
+   "id": 179027,
+   "name": "Victoria amazonica",
+   "thai": "บัวกระด้งแอมะซอน",
+   "english": "Amazon Giant Waterlily",
+   "family": "Nymphaeaceae",
+   "safety": false
+  },
+  {
+   "idx": 832,
+   "id": 170273,
+   "name": "Vitex negundo",
+   "thai": "",
+   "english": "Five-leaved chaste tree",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 833,
+   "id": 126845,
+   "name": "Vitex rotundifolia",
+   "thai": "คนทีสอทะเล",
+   "english": "Beach Vitex",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 834,
+   "id": 79519,
+   "name": "Vitis vinifera",
+   "thai": "",
+   "english": "wine grape",
+   "family": "Vitaceae",
+   "safety": false
+  },
+  {
+   "idx": 835,
+   "id": 775466,
+   "name": "Volkameria inermis",
+   "thai": "สำมะง่า",
+   "english": "scrambling clerodendrum",
+   "family": "Lamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 836,
+   "id": 130789,
+   "name": "Waltheria indica",
+   "thai": "ตานทราย",
+   "english": "Sleepy Morning",
+   "family": "Malvaceae",
+   "safety": false
+  },
+  {
+   "idx": 837,
+   "id": 53821,
+   "name": "Welwitschia mirabilis",
+   "thai": "ปีศาจทะเลทราย",
+   "english": "Welwitschia",
+   "family": "Welwitschiaceae",
+   "safety": false
+  },
+  {
+   "idx": 838,
+   "id": 135348,
+   "name": "Wodyetia bifurcata",
+   "thai": "ปาล์มหางหมาจิ้งจอก",
+   "english": "Foxtail Palm",
+   "family": "Arecaceae",
+   "safety": false
+  },
+  {
+   "idx": 839,
+   "id": 708121,
+   "name": "Wollastonia biflora",
+   "thai": "เบญจมาศน้ำเค็ม",
+   "english": "sea daisy",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 840,
+   "id": 284200,
+   "name": "Xanthosoma robustum",
+   "thai": "",
+   "english": "elephant ear",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 841,
+   "id": 154794,
+   "name": "Xanthosoma sagittifolium",
+   "thai": "บอนกระดาดดำ",
+   "english": "Arrowleaf Elephant's Ear",
+   "family": "Araceae",
+   "safety": false
+  },
+  {
+   "idx": 842,
+   "id": 348627,
+   "name": "Xenostegia tridentata",
+   "thai": "เถาตดหมา",
+   "english": "Narrowleaf Morning Glory",
+   "family": "Convolvulaceae",
+   "safety": false
+  },
+  {
+   "idx": 843,
+   "id": 277340,
+   "name": "Xiphidium caeruleum",
+   "thai": "พัดนางชี",
+   "english": "palmita",
+   "family": "Haemodoraceae",
+   "safety": false
+  },
+  {
+   "idx": 844,
+   "id": 196657,
+   "name": "Xylocarpus granatum",
+   "thai": "ตะบูนขาว",
+   "english": "cannonball mangrove",
+   "family": "Meliaceae",
+   "safety": false
+  },
+  {
+   "idx": 845,
+   "id": 1245386,
+   "name": "Yamazakia pusilla",
+   "thai": "",
+   "english": "",
+   "family": "Linderniaceae",
+   "safety": false
+  },
+  {
+   "idx": 846,
+   "id": 127066,
+   "name": "Youngia japonica",
+   "thai": "คำยอด",
+   "english": "Oriental false hawksbeard",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 847,
+   "id": 135559,
+   "name": "Zamia furfuracea",
+   "thai": "ปรงเม็กซิโก",
+   "english": "cardboard cycad",
+   "family": "Zamiaceae",
+   "safety": false
+  },
+  {
+   "idx": 848,
+   "id": 367277,
+   "name": "Zamioculcas zamiifolia",
+   "thai": "กวักมรกต",
+   "english": "Zanzibar gem",
+   "family": "Araceae",
+   "safety": true
+  },
+  {
+   "idx": 849,
+   "id": 48448,
+   "name": "Zea mays",
+   "thai": "ข้าวโพด",
+   "english": "Maize",
+   "family": "Poaceae",
+   "safety": false
+  },
+  {
+   "idx": 850,
+   "id": 170415,
+   "name": "Zephyranthes candida",
+   "thai": "",
+   "english": "White rain-lily",
+   "family": "Amaryllidaceae",
+   "safety": false
+  },
+  {
+   "idx": 851,
+   "id": 277345,
+   "name": "Zephyranthes carinata",
+   "thai": "บัวดิน",
+   "english": "Rose Pink Zephyr Lily",
+   "family": "Amaryllidaceae",
+   "safety": false
+  },
+  {
+   "idx": 852,
+   "id": 372652,
+   "name": "Zingiber spectabile",
+   "thai": "กะทือพิลาส",
+   "english": "beehive ginger",
+   "family": "Zingiberaceae",
+   "safety": false
+  },
+  {
+   "idx": 853,
+   "id": 170436,
+   "name": "Zingiber zerumbet",
+   "thai": "กะทือ",
+   "english": "shampoo ginger",
+   "family": "Zingiberaceae",
+   "safety": false
+  },
+  {
+   "idx": 854,
+   "id": 181901,
+   "name": "Zinnia elegans",
+   "thai": "บานชื่น",
+   "english": "Elegant Zinnia",
+   "family": "Asteraceae",
+   "safety": false
+  },
+  {
+   "idx": 855,
+   "id": 123697,
+   "name": "Ziziphus mauritiana",
+   "thai": "พุทราอินเดีย",
+   "english": "Chinese Apple",
+   "family": "Rhamnaceae",
+   "safety": false
+  },
+  {
+   "idx": 856,
+   "id": 1169162,
+   "name": "Ziziphus oenopolia",
+   "thai": "เล็บเหยี่ยว",
+   "english": "jackal jujube",
+   "family": "Rhamnaceae",
+   "safety": false
+  }
+ ]
+}

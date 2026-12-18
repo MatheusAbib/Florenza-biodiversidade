@@ -1,0 +1,231 @@
+{
+  "source": {
+    "rows": 1448984,
+    "speciesRows": 1048616,
+    "malformed": 0
+  },
+  "modelCoverage": {
+    "originalUniqueNames": 8531,
+    "matchedNames": 8388,
+    "unresolvedNames": 143,
+    "coveragePercentage": 98.32,
+    "acceptedUniqueSpecies": 8377,
+    "namesResolvedThroughSynonym": 145,
+    "plantIdMatched": 843,
+    "plantNetMatched": 7675
+  },
+  "generatedIndex": {
+    "acceptedProfiles": 8377,
+    "acceptedNamesAndSynonyms": 54150,
+    "ambiguousNamesExcluded": 872
+  },
+  "examples": [
+    {
+      "input": "Sansevieria trifasciata",
+      "acceptedName": "Dracaena trifasciata",
+      "id": "525228",
+      "family": "Asparagaceae",
+      "synonyms": 1
+    },
+    {
+      "input": "Dracaena trifasciata",
+      "acceptedName": "Dracaena trifasciata",
+      "id": "525228",
+      "family": "Asparagaceae",
+      "synonyms": 1
+    },
+    {
+      "input": "Dypsis lutescens",
+      "acceptedName": "Chrysalidocarpus lutescens",
+      "id": "39866",
+      "family": "Arecaceae",
+      "synonyms": 3
+    },
+    {
+      "input": "Chrysalidocarpus lutescens",
+      "acceptedName": "Chrysalidocarpus lutescens",
+      "id": "39866",
+      "family": "Arecaceae",
+      "synonyms": 3
+    },
+    {
+      "input": "Epipremnum aureum",
+      "acceptedName": "Epipremnum aureum",
+      "id": "70476",
+      "family": "Araceae",
+      "synonyms": 4
+    },
+    {
+      "input": "Helianthus annuus",
+      "acceptedName": "Helianthus annuus",
+      "id": "2910966",
+      "family": "Asteraceae",
+      "synonyms": 10
+    },
+    {
+      "input": "Lavandula angustifolia",
+      "acceptedName": "Lavandula angustifolia",
+      "id": "108971",
+      "family": "Lamiaceae",
+      "synonyms": 0
+    },
+    {
+      "input": "Monstera deliciosa",
+      "acceptedName": "Monstera deliciosa",
+      "id": "129588",
+      "family": "Araceae",
+      "synonyms": 5
+    },
+    {
+      "input": "Zamioculcas zamiifolia",
+      "acceptedName": "Zamioculcas zamiifolia",
+      "id": "215525",
+      "family": "Araceae",
+      "synonyms": 2
+    }
+  ],
+  "unmatchedExamples": [
+    {
+      "name": "Acalypha indica",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Bauhinia × blakeana",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Begonia × semperflorens-cultorum",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Canna × hybrida",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Citrus × microcarpa",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Clerodendrum × speciosum",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Heliconia psittacorum × spathocircinata",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Hibiscus × archeri",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Ludwigia sedoides",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Monactinus simplex",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Octoblepharum albidum",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Pediastrum duplex",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Petunia × atkinsiana",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Stauridium tetras",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Polygonum maritimum",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Solanum rostratum",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Hymenophyllum wilsonii",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Acer granatense",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Amaranthus albus",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Illecebrum verticillatum",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Loeflingia hispanica",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Silene nicaeensis",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Helianthemum aegyptiacum",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Helianthemum croceum",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Anthemis maritima",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Bellis pappulosa",
+      "reason": "unresolved"
+    },
+    {
+      "name": "Carlina lanata",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Carlina racemosa",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Cynara humilis",
+      "reason": "ambiguous"
+    },
+    {
+      "name": "Senecio petraeus",
+      "reason": "ambiguous"
+    }
+  ],
+  "ambiguousExamples": [
+    "amaranthus littoralis",
+    "caladium sagittifolium",
+    "achras lucuma",
+    "caryophyllus racemosus",
+    "corylus arborescens",
+    "croton laccifer",
+    "amaranthus lancifolius",
+    "crucianella purpurea",
+    "amaranthus tenuifolius",
+    "amaranthus mucronatus",
+    "euphrasia alpina",
+    "epilobium dubium",
+    "epilobium ramosum",
+    "nasturtium heterophyllum",
+    "caprifolium germanicum",
+    "lonicera diversifolia",
+    "echinospermum cynoglossoides",
+    "lappula saxatilis",
+    "annona distincta",
+    "lotus humilis"
+  ]
+}

@@ -1,0 +1,395 @@
+<script setup lang="ts">
+import { computed, ref, watch } from 'vue'
+import {
+  Thermometer,
+  CloudRain,
+  FlaskConical,
+  Mountain,
+  Sun,
+  Sprout,
+  Layers,
+  Leaf,
+  Globe,
+  LoaderCircle,
+  Info,
+  RefreshCw,
+  ArrowUpRight,
+} from '@lucide/vue'
+import { getEnvironmentalProfile } from '../../core/api/environmentalApi'
+import type {
+  EnvironmentalProfile,
+  EnvironmentalRange,
+} from '../../core/types/environmental'
+
+const props = defineProps<{
+  scientificName: string
+}>()
+
+const profile = ref<EnvironmentalProfile | null>(null)
+const loading = ref(false)
+const error = ref(false)
+
+let requestId = 0
+
+const formatter = new Intl.NumberFormat('pt-BR', {
+  maximumFractionDigits: 2,
+})
+
+function formatRange(
+  range: EnvironmentalRange | null,
+  unit = '',
+): string | null {
+  if (!range) return null
+
+  const min = formatter.format(range.min)
+  const max = formatter.format(range.max)
+  const value = range.min === range.max ? min : `${min}–${max}`
+
+  return unit ? `${value} ${unit}` : value
+}
+
+const attributes = computed(() => {
+  const data = profile.value
+
+  if (!data) return []
+
+  return [
+    {
+      label: 'Temperatura ideal',
+      icon: Thermometer,
+      value: formatRange(data.optimalTemperature, '°C'),
+      detail: formatRange(data.toleratedTemperature, '°C'),
+    },
+    {
+      label: 'Precipitação anual',
+      icon: CloudRain,
+      value: formatRange(data.optimalRainfall, 'mm'),
+      detail: formatRange(data.toleratedRainfall, 'mm'),
+    },
+    {
+      label: 'pH ideal do solo',
+      icon: FlaskConical,
+      value: formatRange(data.optimalPh),
+      detail: formatRange(data.toleratedPh),
+    },
+    {
+      label: 'Altitude máxima',
+      icon: Mountain,
+      value: data.maximumAltitude !== null
+        ? `${formatter.format(data.maximumAltitude)} m`
+        : null,
+      detail: null,
+    },
+    {
+      label: 'Luminosidade',
+      icon: Sun,
+      value: data.light,
+      detail: null,
+    },
+    {
+      label: 'Drenagem',
+      icon: Sprout,
+      value: data.drainage,
+      detail: null,
+    },
+    {
+      label: 'Fertilidade do solo',
+      icon: Leaf,
+      value: data.fertility,
+      detail: null,
+    },
+    {
+      label: 'Textura do solo',
+      icon: Layers,
+      value: data.soilTexture,
+      detail: null,
+    },
+    {
+      label: 'Ciclo de vida',
+      icon: Sprout,
+      value: data.lifeCycle,
+      detail: null,
+    },
+  ].filter(item => item.value !== null)
+})
+
+async function load() {
+  const currentRequest = ++requestId
+
+  profile.value = null
+  error.value = false
+  loading.value = true
+
+  try {
+    const result = await getEnvironmentalProfile(
+      props.scientificName,
+    )
+
+    if (currentRequest === requestId) {
+      profile.value = result
+    }
+  } catch {
+    if (currentRequest === requestId) {
+      error.value = true
+    }
+  } finally {
+    if (currentRequest === requestId) {
+      loading.value = false
+    }
+  }
+}
+
+watch(() => props.scientificName, load, {
+  immediate: true,
+})
+</script>
+
+<template>
+  <section class="environment-section">
+    <div class="section-heading">
+      <span>03</span>
+      <h4>Condições ambientais</h4>
+      <Globe :size="21" :stroke-width="1.5" />
+    </div>
+
+    <div v-if="loading" class="section-status">
+      <LoaderCircle :size="19" class="spinner" />
+      <span>Consultando condições ambientais...</span>
+    </div>
+
+    <div v-else-if="error" class="section-status">
+      <Info :size="19" />
+      <span>Não foi possível consultar os dados ambientais.</span>
+      <button type="button" @click="load">
+        <RefreshCw :size="16" />
+      </button>
+    </div>
+
+    <template v-else-if="profile && attributes.length">
+      <p class="section-description">
+        Condições de clima e solo associadas ao desenvolvimento
+        da espécie, conforme os registros ambientais.
+      </p>
+
+      <div class="environment-list">
+        <article
+          v-for="attribute in attributes"
+          :key="attribute.label"
+          class="environment-item"
+        >
+          <div class="attribute-icon">
+            <component
+              :is="attribute.icon"
+              :size="23"
+              :stroke-width="1.5"
+            />
+          </div>
+
+          <div class="attribute-content">
+            <span>{{ attribute.label }}</span>
+            <strong>{{ attribute.value }}</strong>
+
+            <small v-if="attribute.detail">
+              Faixa de tolerância: {{ attribute.detail }}
+            </small>
+          </div>
+        </article>
+      </div>
+
+      <p class="environment-note">
+        Os valores descrevem condições gerais de desenvolvimento.
+        A precipitação anual não corresponde à frequência de rega.
+      </p>
+
+      <details><summary>Fonte e metodologia</summary><a
+        :href="profile.sourceUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="source-link"
+      >
+        Fonte: {{ profile.source }}
+        <ArrowUpRight :size="14" />
+      </a></details>
+    </template>
+
+    <div v-else class="section-status">
+      <Info :size="19" :stroke-width="1.5" />
+      <span>
+        Não há dados ambientais específicos disponíveis
+        para esta espécie na base consultada.
+      </span>
+    </div>
+  </section>
+</template>
+
+<style scoped lang="scss">
+.environment-section {
+  display: grid;
+  gap: 16px;
+  padding: 22px 16px;
+  border-top: 1px solid var(--color-ink);
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  > span {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--color-muted);
+  }
+
+  h4 {
+    flex: 1;
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 19px;
+    font-weight: 600;
+  }
+
+  > svg {
+    flex-shrink: 0;
+    color: var(--color-muted);
+  }
+}
+
+.section-description {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
+.environment-list {
+  display: grid;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+}
+
+.environment-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px;
+
+  &:not(:last-child) {
+    border-bottom: 1px solid var(--color-line);
+  }
+}
+
+.attribute-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  background: color-mix(
+    in srgb,
+    var(--color-accent) 25%,
+    var(--color-surface)
+  );
+}
+
+.attribute-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+
+  > span {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--color-muted);
+    text-transform: uppercase;
+  }
+
+  strong {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  small {
+    font-size: 11px;
+    line-height: 1.5;
+    color: var(--color-muted);
+  }
+}
+
+.environment-note {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.source-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--color-muted);
+  text-decoration: none;
+
+  &:hover {
+    color: var(--color-ink);
+    text-decoration: underline;
+  }
+}
+
+.section-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid var(--color-line);
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.6;
+
+  > svg {
+    flex-shrink: 0;
+  }
+
+  span {
+    flex: 1;
+  }
+
+  button {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--color-line);
+    background: transparent;
+    cursor: pointer;
+  }
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (min-width: 900px) {
+  .environment-section {
+    padding: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}
+</style>
