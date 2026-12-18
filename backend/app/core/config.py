@@ -12,6 +12,7 @@ class Settings(BaseSettings):
     app_version: str = "0.1.0"
     app_env: str = "development"
 
+    bioclip_enabled: bool = False
     plantnet_api_key: SecretStr | None = None
 
     db_host: str = "127.0.0.1"

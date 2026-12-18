@@ -5,6 +5,7 @@ import subprocess
 import tempfile
 
 from pathlib import Path
+from app.core.config import get_settings
 
 from fastapi import APIRouter, HTTPException, Request
 
@@ -25,6 +26,13 @@ LOCK = asyncio.Lock()
 
 @router.get("/bioclip/status")
 def status():
+    if not get_settings().bioclip_enabled:
+        return {
+            "model": "BioCLIP",
+            "available": False,
+            "indexedSpecies": 0,
+            "device": "cpu"
+        }
     metadata = INDEX / "taxonomy_progress.json"
 
     available = (

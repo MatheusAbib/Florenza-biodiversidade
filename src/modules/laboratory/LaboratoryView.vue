@@ -753,13 +753,13 @@ async function analyzeImage() {
     bioclipResult.value = null
     bioclipError.value = ''
 
-    if (!officialStrong.value) analysisProgress.value = 'Modelo complementar 2 · Comparando características botânicas'
+    if (!officialStrong.value && import.meta.env.VITE_BIOCLIP_ENABLED === "true") analysisProgress.value = 'Modelo complementar 2 · Comparando características botânicas'
 
     const controller = new AbortController()
     bioclipController = controller
 
     try {
-      if (!officialStrong.value) {
+      if (!officialStrong.value && import.meta.env.VITE_BIOCLIP_ENABLED === "true") {
       const additionalResult = await recognizeBioCLIP(
         photograph.blob,
         controller.signal,
