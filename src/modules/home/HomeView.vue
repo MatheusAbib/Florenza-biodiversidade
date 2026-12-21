@@ -312,8 +312,10 @@ onBeforeUnmount(() => {
               stroke-linejoin="round"
             >
               <path
+                class="botanical-stem"
                 d="M210 444Q240 280 220 66"
                 stroke-width="2.8"
+                pathLength="1"
               />
 
               <g
@@ -321,36 +323,50 @@ onBeforeUnmount(() => {
                 :key="i"
                 :transform="`translate(0 ${-(i - 1) * 43})`"
               >
+                <g
+                  class="botanical-leaf botanical-leaf-left"
+                  :style="{ '--leaf-delay': `${220 + (i - 1) * 150}ms` }"
+                >
+                  <path
+                    :d="`M230 390 Q${80 + i * 8} 365 ${46 + i * 12} 290 Q${165 + i * 4} 300 230 390Z`"
+                    :fill="i % 2 ? '#C6D875' : '#A6A2C7'"
+                  />
+
+                  <path
+                    :d="`M230 390L${46 + i * 12} 290`"
+                  />
+                </g>
+
+                <g
+                  class="botanical-leaf botanical-leaf-right"
+                  :style="{ '--leaf-delay': `${295 + (i - 1) * 150}ms` }"
+                >
+                  <path
+                    :d="`M230 370 Q${380 - i * 7} 340 ${395 - i * 12} 267 Q${280 - i * 3} 282 230 370Z`"
+                    :fill="i % 2 ? '#C6D875' : '#DAD8CB'"
+                  />
+
+                  <path
+                    :d="`M230 370L${395 - i * 12} 267`"
+                  />
+                </g>
+              </g>
+
+              <g class="botanical-leaf botanical-leaf-top">
                 <path
-                  :d="`M230 390 Q${80 + i * 8} 365 ${46 + i * 12} 290 Q${165 + i * 4} 300 230 390Z`"
-                  :fill="i % 2 ? '#C6D875' : '#A6A2C7'"
+                  d="M220 112Q180 65 220 24Q260 65 220 112Z"
+                  fill="#C6D875"
                 />
 
-                <path
-                  :d="`M230 390L${46 + i * 12} 290`"
-                />
-
-                <path
-                  :d="`M230 370 Q${380 - i * 7} 340 ${395 - i * 12} 267 Q${280 - i * 3} 282 230 370Z`"
-                  :fill="i % 2 ? '#C6D875' : '#DAD8CB'"
-                />
-
-                <path
-                  :d="`M230 370L${395 - i * 12} 267`"
-                />
+                <path d="M220 24V112" />
               </g>
 
               <path
-                d="M220 112Q180 65 220 24Q260 65 220 112Z"
-                fill="#C6D875"
-              />
-
-              <path d="M220 24V112" />
-
-              <path
+                class="botanical-roots"
                 d="M210 444Q195 455 176 463M210 444Q223 457 242 465M210 444V470"
+                pathLength="1"
               />
-            </g>
+</g>
 
             <g
               font-family="monospace"
@@ -894,10 +910,6 @@ onBeforeUnmount(() => {
   max-width: 480px;
   margin: 12px auto;
   transition: transform 800ms cubic-bezier(.2, .65, .3, 1);
-}
-
-.hero-art:hover .botanical-plate {
-  transform: scale(1.025);
 }
 
 .hero-bottom {
@@ -1813,6 +1825,109 @@ onBeforeUnmount(() => {
 
   .daily-record-index strong {
     font-size: 24px;
+  }
+}
+
+
+.botanical-stem {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: botanical-draw 900ms cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+.botanical-roots {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: botanical-draw 400ms ease-out forwards;
+}
+
+.botanical-leaf {
+  opacity: 0;
+  transform-box: fill-box;
+  animation: botanical-grow 550ms cubic-bezier(.22, 1, .36, 1) var(--leaf-delay) both;
+}
+
+.botanical-leaf-left {
+  transform-origin: 100% 100%;
+  --leaf-angle: -18deg;
+}
+
+.botanical-leaf-right {
+  transform-origin: 0% 100%;
+  --leaf-angle: 18deg;
+}
+
+.botanical-leaf-top {
+  transform-origin: 50% 100%;
+  --leaf-delay: 1270ms;
+  --leaf-angle: 0deg;
+}
+
+@keyframes botanical-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes botanical-grow {
+  from {
+    opacity: 0;
+    transform: rotate(var(--leaf-angle)) scale(.05);
+  }
+
+  45% {
+    opacity: 1;
+  }
+
+  80% {
+    transform: rotate(0deg) scale(1.025);
+  }
+
+  to {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .botanical-stem,
+  .botanical-roots,
+  .botanical-leaf {
+    animation: none;
+    opacity: 1;
+    stroke-dashoffset: 0;
+    transform: none;
+  }
+
+  .botanical-plate {
+    transition: none;
+  }
+
+  .hero-art:hover .botanical-plate {
+    transform: none;
+  }
+}
+
+
+.section-heading {
+  align-items: center;
+
+  > p {
+    justify-self: end;
+    text-align: right;
+    max-width: 480px;
+  }
+}
+
+@media (max-width: 760px) {
+  .section-heading {
+    align-items: start;
+
+    > p {
+      justify-self: start;
+      text-align: left;
+      max-width: none;
+    }
   }
 }
 
