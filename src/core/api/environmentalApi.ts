@@ -1,4 +1,5 @@
-import { getBackendBotanicalProfile } from './backendBotanicalApi'
+import { florenzaRequest } from './florenzaApi'
+import { getBackendBotanicalProfile, resolveBackendTaxon } from './backendBotanicalApi'
 import { findTaxonomicProfile } from './wcvpApi'
 import type {
   EnvironmentalProfile,
@@ -125,6 +126,8 @@ async function getExistingEnvironmentalProfile(
 
   let entry = backend?.environment?.original as EcoCropEntry | null | undefined
 
+  if (backend && !entry) return null
+
   if (!entry || typeof entry.ScientificName !== 'string') {
     const catalog = await loadCatalog()
   const name = scientificName.trim().toLowerCase()
@@ -150,6 +153,10 @@ async function getExistingEnvironmentalProfile(
   entry = matches[0]!
   }
 
+  return entryProfile(entry, scientificName)
+}
+
+function entryProfile(entry: EcoCropEntry, scientificName: string): EnvironmentalProfile {
   const light = [
     translate(entry.LIOPMN),
     translate(entry.LIOPMX),
@@ -198,4 +205,14 @@ export async function getEnvironmentalProfile(
       profile.lifeCycle
     ].some(value => value !== null && value !== undefined)
   )
+}
+
+export async function getRelatedEnvironmentalProfiles(scientificName: string): Promise<EnvironmentalProfile[]> {
+  const id = await resolveBackendTaxon(scientificName)
+  if (!id) return []
+  const context = await florenzaRequest<{ related: { scientificName: string; environment: { original: unknown } | null }[] }>(`/botany/species/${encodeURIComponent(id)}/cultivation-context`)
+  return context.related.flatMap(row => {
+    const entry = row.environment?.original as EcoCropEntry | undefined
+    return entry && typeof entry.ScientificName === 'string' ? [entryProfile(entry, row.scientificName)] : []
+  })
 }

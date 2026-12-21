@@ -37,6 +37,7 @@ export interface BackendSourceProfile {
 }
 
 export interface BackendToxicity {
+  composition_summary?: string | null
   source_id: string
   external_id: string
   taxon_id: string
@@ -87,6 +88,18 @@ export interface BackendDistribution {
   location_doubtful: string | null
 }
 
+export interface BackendUsdaExpanded {
+  taxonId: string
+  scientificName: string
+  datasetVersion: string
+  normalizationVersion: string
+  sourceId: string
+  source: string
+  sourceUrl: string
+  datasetUrl: string
+  traits: Record<string, (string | number)[]>
+}
+
 export interface BackendBotanicalProfile {
   requestedTaxonId: string
   taxon: BackendTaxon
@@ -103,6 +116,7 @@ export interface BackendBotanicalProfile {
   care: BackendSourceProfile | null
   environment: BackendSourceProfile | null
   traits: BackendSourceProfile | null
+  usdaExpanded?: BackendUsdaExpanded | null
   availability: Record<string, boolean>
 }
 

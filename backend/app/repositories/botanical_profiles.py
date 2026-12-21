@@ -16,18 +16,116 @@ class BotanicalProfilesRepository:
 
         return [dict(row) for row in rows]
 
+    def usda_expanded(self, taxon_id):
+        rows = self.query("""
+            SELECT taxon_id, scientific_name,
+                   dataset_version, normalization_version,
+                   normalized_traits
+            FROM botanical_usda_expanded
+            WHERE taxon_id = :id
+        """, {"id": taxon_id})
+
+        if not rows:
+            return None
+
+        row = rows[0]
+
+        return {
+            "taxonId": row["taxon_id"],
+            "scientificName": row["scientific_name"],
+            "datasetVersion": row["dataset_version"],
+            "normalizationVersion": row["normalization_version"],
+            "sourceId": "usda",
+            "source": "USDA NRCS PLANTS Database",
+            "sourceUrl": "https://plants.usda.gov/",
+            "datasetUrl": "https://doi.org/10.5281/zenodo.20646743",
+            "traits": json.loads(row["normalized_traits"])
+        }
+
     def toxicity(self, taxon_id):
-        return self.query("""
+        rows = self.query("""
             SELECT source_id, external_id, taxon_id,
                    scientific_name, common_name,
                    human_toxicity, animal_toxicity,
                    cat_toxicity, dog_toxicity,
                    severity, evidence, toxic_parts,
-                   source_url
+                   source_url,
+                   CASE WHEN source_id = 'efsa' THEN raw_data ELSE NULL END AS composition_summary
             FROM botanical_toxicity
             WHERE taxon_id = :id
             ORDER BY source_id, external_id
         """, {"id": taxon_id})
+
+        import json
+
+        result = []
+
+        for row in rows:
+            item = dict(row)
+            raw = item.get("composition_summary")
+            item["composition_summary"] = None
+
+            if raw:
+                try:
+                    data = json.loads(raw)
+                    if isinstance(data, dict):
+                        item["composition_summary"] = data.get("summary")
+                except (ValueError, TypeError):
+                    pass
+
+            result.append(item)
+
+        usda_toxicity_rows = self.query("""
+            SELECT scientific_name, toxicity_codes
+            FROM botanical_usda_expanded
+            WHERE taxon_id = :id
+        """, {"id": taxon_id})
+
+        levels = {
+            "260413007": "Nenhuma",
+            "PATO_0000394": "Leve",
+            "PATO_0000395": "Moderada",
+            "PATO_0000396": "Grave",
+        }
+
+        for row in usda_toxicity_rows:
+            codes = json.loads(row["toxicity_codes"] or "[]")
+
+            classifications = sorted({
+                label
+                for code in codes
+                for suffix, label in levels.items()
+                if str(code).endswith(suffix)
+            })
+
+            if not classifications:
+                continue
+
+            classification = " / ".join(classifications)
+
+            result.append({
+                "source_id": "usda",
+                "external_id": "usda-toxicity-" + str(taxon_id),
+                "taxon_id": taxon_id,
+                "scientific_name": row["scientific_name"],
+                "common_name": None,
+                "human_toxicity": None,
+                "animal_toxicity": None,
+                "cat_toxicity": None,
+                "dog_toxicity": None,
+                "severity": None,
+                "evidence": "Classificacao relativa USDA",
+                "toxic_parts": None,
+                "source_url": "https://plants.sc.egov.usda.gov/",
+                "composition_summary": (
+                    "Toxicidade relativa para humanos ou animais de "
+                    "criacao, segundo a USDA: " + classification +
+                    ". A fonte nao distingue os grupos individualmente. "
+                    "Nao constitui garantia de seguranca."
+                ),
+            })
+
+        return result
 
     def brazil(self, taxon_id):
         profiles = self.query("""

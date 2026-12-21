@@ -1,5 +1,5 @@
 import { florenzaRequest } from './florenzaApi'
-import { getEnvironmentalProfile } from './environmentalApi'
+import { getEnvironmentalProfile, getRelatedEnvironmentalProfiles } from './environmentalApi'
 import { getBackendBotanicalProfile, resolveBackendTaxon, type BackendSourceProfile } from './backendBotanicalApi'
 import { findTaxonomicProfile } from './wcvpApi'
 import type {
@@ -178,6 +178,8 @@ async function getExistingPlantCare(
 
   let entry = backend?.care?.original as PlantfolioEntry | null | undefined
 
+  if (backend && !entry) return null
+
   if (!entry || typeof entry.id !== 'string') {
     const catalog = await loadCatalog()
     entry = findEntry(catalog, scientificName)
@@ -299,6 +301,17 @@ export async function getPlantCare(scientificName: string): Promise<PlantCarePro
         if (first && rows.length >= 2 && rows.every(r => r.value === first.value)) {
           add(key, first.label, first.value, `Orientação por gênero ${context.genus} · Plantfolio · ${rows.map(r => r.name).join(', ')}. Pode variar entre espécies.`)
         }
+      }
+    }
+  }
+  if (keys.some(key => !attributes.some(a => a.key === key))) {
+    const related = await getRelatedEnvironmentalProfiles(scientificName).catch(() => [])
+    const distinct = [...new Map(related.map(p => [p.scientificName, p])).values()]
+    for (const [key, label, field] of [['light', 'Luminosidade', 'light'], ['drainage', 'Drenagem', 'drainage'], ['soil', 'Textura do solo', 'soilTexture'], ['fertility', 'Fertilidade do solo', 'fertility']] as const) {
+      const rows = distinct.filter(p => p[field])
+      const first = rows[0]?.[field]
+      if (first && rows.length >= 2 && rows.every(p => p[field] === first)) {
+        add(key, label, first, `Referência comparativa · FAO EcoCrop · ${rows.map(p => p.scientificName).join(', ')}. Não é recomendação específica.`)
       }
     }
   }

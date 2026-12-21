@@ -130,6 +130,7 @@ class BotanicalProfilesService:
             "care": care,
             "environment": environment,
             "traits": traits,
+            "usdaExpanded": self.repository.usda_expanded(identifier),
             "availability": {
                 "taxonomy": True,
                 "distribution": bool(distribution["items"]),

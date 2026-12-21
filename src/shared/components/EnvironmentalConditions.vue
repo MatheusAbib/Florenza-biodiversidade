@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import ExpandedBotanicalTraits from './ExpandedBotanicalTraits.vue'
 import { computed, ref, watch } from 'vue'
+import { getPlantCare } from '../../core/api/plantCareApi'
+import type { CareAttribute } from '../../core/types/plantCare'
 import {
   Thermometer,
   CloudRain,
@@ -15,7 +18,7 @@ import {
   RefreshCw,
   ArrowUpRight,
 } from '@lucide/vue'
-import { getEnvironmentalProfile } from '../../core/api/environmentalApi'
+import { getEnvironmentalProfile, getRelatedEnvironmentalProfiles } from '../../core/api/environmentalApi'
 import type {
   EnvironmentalProfile,
   EnvironmentalRange,
@@ -26,6 +29,9 @@ const props = defineProps<{
 }>()
 
 const profile = ref<EnvironmentalProfile | null>(null)
+const related = ref<EnvironmentalProfile[]>([])
+const relatedError = ref(false)
+const climate = ref<CareAttribute | undefined>()
 const loading = ref(false)
 const error = ref(false)
 
@@ -117,16 +123,26 @@ async function load() {
   const currentRequest = ++requestId
 
   profile.value = null
+  climate.value = undefined
+  related.value = []
+  relatedError.value = false
   error.value = false
   loading.value = true
 
   try {
-    const result = await getEnvironmentalProfile(
-      props.scientificName,
-    )
+    const [result, care] = await Promise.all([getEnvironmentalProfile(props.scientificName), getPlantCare(props.scientificName).catch(() => null)])
+    if (currentRequest === requestId) climate.value = care?.attributes.find(item => item.key === 'climate')
 
     if (currentRequest === requestId) {
       profile.value = result
+      if (!result) {
+        try {
+          const rows = await getRelatedEnvironmentalProfiles(props.scientificName)
+          if (currentRequest === requestId) related.value = rows
+        } catch {
+          if (currentRequest === requestId) relatedError.value = true
+        }
+      }
     }
   } catch {
     if (currentRequest === requestId) {
@@ -147,7 +163,7 @@ watch(() => props.scientificName, load, {
 <template>
   <section class="environment-section">
     <div class="section-heading">
-      <span>03</span>
+      <span>06</span>
       <h4>Condições ambientais</h4>
       <Globe :size="21" :stroke-width="1.5" />
     </div>
@@ -212,13 +228,40 @@ watch(() => props.scientificName, load, {
       </a></details>
     </template>
 
+    <template v-else-if="related.length">
+      <p class="section-description">Não há registros ambientais específicos. As informações abaixo pertencem a outras espécies do mesmo gênero e não constituem recomendações para a espécie identificada.</p>
+      <div class="environment-list">
+        <article v-for="item in related" :key="item.scientificName" class="environment-item">
+          <div class="attribute-content">
+            <strong><i>{{ item.scientificName }}</i></strong>
+            <small v-if="item.optimalTemperature">Temperatura ideal: {{ formatRange(item.optimalTemperature, '°C') }}</small>
+            <small v-if="item.optimalRainfall">Precipitação anual: {{ formatRange(item.optimalRainfall, 'mm') }}</small>
+            <small v-if="item.optimalPh">pH ideal: {{ formatRange(item.optimalPh) }}</small>
+            <small v-if="item.light">Luminosidade: {{ item.light }}</small>
+            <small v-if="item.drainage">Drenagem: {{ item.drainage }}</small>
+            <small v-if="item.soilTexture">Solo: {{ item.soilTexture }}</small>
+            <small v-if="item.fertility">Fertilidade: {{ item.fertility }}</small>
+          </div>
+        </article>
+      </div>
+      <details><summary>Fonte e metodologia</summary><a href="https://github.com/OpenCLIM/ecocrop" target="_blank" rel="noopener noreferrer" class="source-link">FAO EcoCrop <ArrowUpRight :size="14" /></a></details>
+    </template>
     <div v-else class="section-status">
       <Info :size="19" :stroke-width="1.5" />
       <span>
         Não há dados ambientais específicos disponíveis
         para esta espécie na base consultada.
+        <template v-if="relatedError"> A consulta complementar está indisponível. <button type="button" @click="load" aria-label="Tentar novamente"><RefreshCw :size="16" /></button></template>
       </span>
     </div>
+    <div v-if="climate" class="environment-item">
+      <div class="attribute-content">
+        <span>Clima de ocorrência</span>
+        <strong>{{ ({ temperate: 'Temperado', subtropical: 'Subtropical', tropical: 'Tropical' } as Record<string, string>)[climate.value.toLowerCase()] ?? climate.value }}</strong>
+        <small>Distribuição natural, não recomendação de cultivo</small>
+      </div>
+    </div>
+    <ExpandedBotanicalTraits :scientific-name="scientificName" group="environment" />
   </section>
 </template>
 

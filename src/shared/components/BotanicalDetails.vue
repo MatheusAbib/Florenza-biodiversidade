@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ExpandedBotanicalTraits from './ExpandedBotanicalTraits.vue'
 import { ChevronDown } from '@lucide/vue'
 import PlantCare from './PlantCare.vue'
 import EnvironmentalConditions from './EnvironmentalConditions.vue'
@@ -192,6 +193,8 @@ function formatNumber(value: number) {
         </p>
       </details>
     </template>
+
+    <ExpandedBotanicalTraits :scientific-name="scientificName" group="botanical" />
 
     <PlantCare :scientific-name="scientificName" />
 

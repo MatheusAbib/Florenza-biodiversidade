@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ExpandedBotanicalTraits from './ExpandedBotanicalTraits.vue'
 import { ref, watch } from 'vue'
 import {
   Sun,
@@ -76,7 +77,7 @@ watch(() => props.scientificName, load, {
 <template>
   <section class="care-section">
     <div class="section-heading">
-      <span>02</span>
+      <span>05</span>
       <h4>Cuidados e cultivo</h4>
       <Sprout :size="21" :stroke-width="1.5" />
     </div>
@@ -96,13 +97,13 @@ watch(() => props.scientificName, load, {
 
     <template v-else-if="profile">
       <p class="section-description">
-        Informações específicas e orientações complementares, com a origem indicada em cada campo.
+        Informações específicas e orientações complementares, com base nos registros disponíveis.
       </p>
 
       <div class="care-grid">
         <article
           v-for="attribute in profile.attributes.filter(
-            item => item.key !== 'toxicity'
+            item => !['toxicity', 'soil', 'fertility', 'climate'].includes(item.key) && !(item.detail?.includes('FAO EcoCrop') && ['light', 'drainage', 'temperature', 'ph'].includes(item.key))
           )"
           :key="attribute.key"
           class="care-item"
@@ -163,6 +164,7 @@ watch(() => props.scientificName, load, {
         cultivo para esta espécie.
       </span>
     </div>
+    <ExpandedBotanicalTraits :scientific-name="scientificName" group="cultivation" />
   </section>
 </template>
 

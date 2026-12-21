@@ -58,6 +58,7 @@ const translations: Record<string, string> = {
   bulbs: 'Bulbos',
   rhizomes: 'Rizomas',
   latex: 'Látex',
+  'classificacao relativa usda': 'Classificação relativa de toxicidade',
   verified: 'Verificado pela fonte',
   consensus: 'Consenso da fonte',
   unlisted: 'Não listado',
@@ -74,6 +75,8 @@ const translations: Record<string, string> = {
 }
 
 const sources: Record<string, string> = {
+  usda: 'USDA NRCS',
+  efsa: 'EFSA / Compendium of Botanicals',
   sabz: 'Sabz / ASPCA',
   tppt: 'TPPT / Agroscope'
 }
@@ -148,7 +151,7 @@ function fields(record: BackendToxicity) {
       value: record.animal_toxicity,
       icon: PawPrint
     }
-  ]
+  ].filter(field => !['Não informado', 'Desconhecido', 'Não listado'].includes(translate(field.value)))
 }
 
 function sourceUrl(record: BackendToxicity): string | null {
@@ -235,16 +238,15 @@ watch(
     </div>
 
     <div v-else class="toxicity-records">
+      <p v-if="!records.some(record => fields(record).length)" class="state-message">
+        Não há informações específicas de toxicidade para humanos, gatos, cães ou outros animais.
+      </p>
       <article
         v-for="record in records"
         :key="`${record.source_id}-${record.external_id}`"
         class="toxicity-record"
       >
         <div class="record-heading">
-          <span>
-            {{ sources[record.source_id] ?? record.source_id }}
-          </span>
-
           <i>{{ record.scientific_name }}</i>
 
           <small>
@@ -263,7 +265,7 @@ watch(
           Este registro não confirma a toxicidade da espécie analisada.
         </div>
 
-        <dl class="toxicity-fields">
+        <dl v-if="fields(record).length" class="toxicity-fields">
           <div
             v-for="field in fields(record)"
             :key="field.label"
@@ -284,6 +286,10 @@ watch(
           </div>
         </dl>
 
+        <p v-if="record.composition_summary" class="related-notice">
+          {{ record.composition_summary.replace('criacao', 'criação').replaceAll('Nao', 'Não').replaceAll('nao', 'não').replace('seguranca', 'segurança').replace(', segundo a USDA', '') }}
+        </p>
+
         <dl class="additional-information">
           <div v-if="record.toxic_parts">
             <dt>Partes associadas ao risco</dt>
@@ -301,6 +307,9 @@ watch(
           </div>
         </dl>
 
+        <details>
+          <summary>Fonte e metodologia</summary>
+          <p>{{ sources[record.source_id] ?? record.source_id }}</p>
         <a
           v-if="sourceUrl(record)"
           :href="sourceUrl(record) ?? undefined"
@@ -311,6 +320,7 @@ watch(
           Consultar fonte original
           <ArrowUpRight :size="14" />
         </a>
+        </details>
       </article>
     </div>
 

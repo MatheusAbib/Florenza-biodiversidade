@@ -2,7 +2,6 @@
 import HealthAssessment from '../laboratory/HealthAssessment.vue'
 import BotanicalToxicity from '../../shared/components/BotanicalToxicity.vue'
 import WcvpTaxonomy from '../../shared/components/WcvpTaxonomy.vue'
-import UsdaCharacteristics from '../../shared/components/UsdaCharacteristics.vue'
 import BotanicalReferences from '../../shared/components/BotanicalReferences.vue'
 import BrazilianFlora from '../../shared/components/BrazilianFlora.vue'
 import HighlightedText from '../../shared/components/HighlightedText.vue'
@@ -798,7 +797,7 @@ onBeforeUnmount(() => {
 
 <BrazilianFlora :scientific-name="selected.scientificName" />
 
-<UsdaCharacteristics :scientific-name="selected.scientificName" />
+
 
           <section class="delete-section">
             <p class="identification-note">

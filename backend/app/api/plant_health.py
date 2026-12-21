@@ -33,7 +33,7 @@ def analyze(data):
     masks = [
         ("yellow", cv2.inRange(hsv, (19, 65, 75), (34, 255, 255)), (0, 220, 255)),
         ("brown", cv2.inRange(hsv, (3, 55, 25), (18, 255, 190)), (40, 40, 230)),
-        ("pale", cv2.inRange(hsv, (0, 0, 150), (179, 75, 255)), (210, 110, 170))
+        ("pale", cv2.inRange(hsv, (0, 0, 150), (179, 65, 255)), (210, 110, 170))
     ]
     # Only enclosed non-green islands; never expand into adjacent petals or background.
     n, islands, stats, _ = cv2.connectedComponentsWithStats(cv2.bitwise_not(green), connectivity=8)
@@ -42,11 +42,13 @@ def analyze(data):
         x, y, width, height, area = stats[i]
         if x == 0 or y == 0 or x + width == green.shape[1] or y + height == green.shape[0]:
             continue
-        if not 5 <= area <= green.size * .015:
+        if not 12 <= area <= green.size * .015 or min(width, height) < 3:
             continue
         region = (islands == i).astype(np.uint8) * 255
-        ring = cv2.subtract(cv2.dilate(region, kernel), region)
-        if cv2.countNonZero(cv2.bitwise_and(ring, green)) / max(1, cv2.countNonZero(ring)) >= .95:
+        ring_kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9))
+        ring = cv2.subtract(cv2.dilate(region, ring_kernel), region)
+        support = cv2.morphologyEx(green, cv2.MORPH_OPEN, kernel)
+        if cv2.countNonZero(cv2.bitwise_and(ring, support)) / max(1, cv2.countNonZero(ring)) >= .95:
             enclosed = cv2.bitwise_or(enclosed, region)
     valid = coverage >= .08
     denominator = max(1, cv2.countNonZero(cv2.bitwise_or(green, enclosed)))
@@ -58,7 +60,7 @@ def analyze(data):
             marked[mask > 0] = color
     overlay = cv2.addWeighted(image, .55, marked, .45, 0)
     ok, encoded = cv2.imencode(".jpg", overlay, [cv2.IMWRITE_JPEG_QUALITY, 82])
-    return {"version": 3, "status": "evaluated" if valid else "insufficient", "coverage": round(coverage * 100, 2), "findings": findings, "overlay": base64.b64encode(encoded.tobytes()).decode() if ok and findings else None}
+    return {"version": 5, "status": "evaluated" if valid else "insufficient", "coverage": round(coverage * 100, 2), "findings": findings, "overlay": base64.b64encode(encoded.tobytes()).decode() if ok and findings else None}
 
 @router.post("/plant-health")
 async def assess(request: Request):

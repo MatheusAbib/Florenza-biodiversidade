@@ -45,6 +45,8 @@ async function getExistingUsdaProfile(
     return profile
   }
 
+  if (backend) return null
+
   const database = await getDatabase()
 
   let id = database.index[normalize(scientificName)]

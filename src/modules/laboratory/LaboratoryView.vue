@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import BotanicalToxicity from '../../shared/components/BotanicalToxicity.vue'
 import WcvpTaxonomy from '../../shared/components/WcvpTaxonomy.vue'
-import UsdaCharacteristics from '../../shared/components/UsdaCharacteristics.vue'
 import BotanicalReferences from '../../shared/components/BotanicalReferences.vue'
 import BrazilianFlora from '../../shared/components/BrazilianFlora.vue'
 import { Bookmark, BookmarkCheck } from '@lucide/vue'
@@ -1261,7 +1260,7 @@ onBeforeUnmount(() => {
 
 <BrazilianFlora :scientific-name="selectedPrediction.species.name" />
 
-<UsdaCharacteristics :scientific-name="selectedPrediction.species.name" />
+
 
             <div class="discovery-actions">
               <button
