@@ -270,3 +270,20 @@ Desenvolvedor de Software
 
 Arquivo digital de espécies vegetais.
 </div>
+
+## Documentação do Projeto
+
+O Florenza possui uma documentação complementar que formaliza seus requisitos, regras de negócio, arquitetura tecnológica, metodologia científica e diretrizes de privacidade e proteção de dados pessoais.
+
+Os documentos estabelecem uma referência para a compreensão, manutenção e evolução da plataforma, abrangendo tanto os aspectos de engenharia de software quanto os fundamentos científicos e computacionais utilizados no reconhecimento e estudo da biodiversidade vegetal.
+
+| Documento | Descrição | Acesso |
+|---|---|---|
+| Documentação Geral | Contextualização, objetivos, escopo, público-alvo, módulos e funcionalidades da plataforma. | [Visualizar PDF](./doc/01-Documentacao-Geral.pdf) |
+| Histórias de Usuário e Requisitos | Histórias de usuário, requisitos funcionais e não funcionais, critérios de aceitação e matriz de rastreabilidade. | [Visualizar PDF](./doc/02-Historias-de-Usuario-e-Requisitos.pdf) |
+| Regras de Negócio | Regras de reconhecimento vegetal, classificação taxonômica, avaliação foliar e gerenciamento de descobertas. | [Visualizar PDF](./doc/03-Regras-de-Negocio.pdf) |
+| Privacidade e LGPD | Tratamento de dados pessoais, compartilhamento de informações, segurança, direitos dos titulares e diretrizes de adequação à LGPD. | [Visualizar PDF](./doc/04-Privacidade-e-LGPD.pdf) |
+| Arquitetura Técnica | Arquitetura de software, organização dos componentes, banco de dados, contratos da API, infraestrutura e implantação. | [Visualizar PDF](./doc/05-Arquitetura-Tecnica.pdf) |
+| Metodologia Científica e IA | Modelos de inteligência artificial, estratégias de reconhecimento, fontes científicas, cobertura taxonômica e limitações metodológicas. | [Visualizar PDF](./doc/06-Metodologia-Cientifica-e-IA.pdf) |
+
+A documentação encontra-se em sua versão 2.0 e deverá acompanhar a evolução técnica, funcional e científica do projeto.
