@@ -35,7 +35,7 @@ Seu nome é inspirado nas raízes latinas associadas ao florescimento, ao cresci
 | :---: | :---: | :---: | :---: |
 | **365.813** | **457** | **4.082.985** | **49.534 registros** |
 
-*Dimensão do acervo na última importação conhecida, em dezembro de 2026. A cobertura taxonômica não equivale à cobertura dos modelos de reconhecimento ou dos perfis de cultivo.*
+> 🔗 **Acesse online:** (https://florenzabiodiversidade.vercel.app/#/)
 
 ## Funcionalidades
 
@@ -199,7 +199,6 @@ Referências complementares: [Plants of the World Online](https://powo.science.k
 
 O Florenza não possui vínculo institucional com as organizações mencionadas.
 
-> 🔗 **Acesse online:** (https://florenzabiodiversidade.vercel.app)
 
 ## Identidade visual
 
