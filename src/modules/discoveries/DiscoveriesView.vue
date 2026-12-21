@@ -957,10 +957,6 @@ onBeforeUnmount(() => {
       border-right: 1px solid var(--color-line);
     }
 
-    &:first-child {
-      background: var(--color-primary);
-    }
-
     strong {
       font-family: var(--font-display);
       font-size: clamp(30px, 5vw, 52px);

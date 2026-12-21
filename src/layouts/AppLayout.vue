@@ -43,17 +43,7 @@ const mobileNavigation = [
             <span class="navigation-number">{{ item.number }}</span>
             <span>{{ item.label }}</span>
           </RouterLink>
-
-          
         </nav>
-
-        
-      </div>
-
-      <div class="header-index">
-        <span>Botânica / Ciência / Tecnologia</span>
-        <span class="index-center">Arquivo digital de espécies vegetais</span>
-        <span>Vol. 01 — 2026</span>
       </div>
     </header>
 
@@ -85,14 +75,13 @@ const mobileNavigation = [
 }
 
 .app-header {
-  position: sticky;
   top: 0;
   z-index: 100;
   padding-top: env(safe-area-inset-top, 0px);
   padding-inline: var(--page-padding);
   background: rgba(234, 232, 220, .92);
   backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--color-ink);
+  border-bottom: 1px solid var(--color-line);
 }
 
 .header-main {
@@ -177,7 +166,7 @@ const mobileNavigation = [
   padding: 7px 8px calc(8px + env(safe-area-inset-bottom, 0px));
   background: rgba(234, 232, 220, .96);
   backdrop-filter: blur(16px);
-  border-top: 1px solid var(--color-ink);
+  border-top: 1px solid var(--color-line);
 }
 
 .mobile-link {
@@ -225,11 +214,11 @@ const mobileNavigation = [
   color: var(--color-ink);
 
   .mobile-icon {
-    width: 49px;
-    height: 49px;
+    width: 46px;
+    height: 46px;
     margin-top: -17px;
     background: var(--color-primary);
-    border: 1px solid var(--color-ink);
+    border: 1px solid var(--color-line);
 
     svg {
       width: 27px;
@@ -292,7 +281,7 @@ const mobileNavigation = [
 
     &.router-link-exact-active {
       background: var(--color-primary);
-      border-color: var(--color-ink);
+      border-color:var(--color-line);
     }
   }
 
