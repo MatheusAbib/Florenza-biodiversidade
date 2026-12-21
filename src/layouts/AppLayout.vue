@@ -75,6 +75,7 @@ const mobileNavigation = [
 }
 
 .app-header {
+  position: relative;
   top: 0;
   z-index: 100;
   padding-top: env(safe-area-inset-top, 0px);
@@ -317,6 +318,9 @@ const mobileNavigation = [
 }
 
 .app-content {
+  position: relative;
+  isolation: isolate;
+  z-index: 0;
   flex: 1;
   min-height: 0;
   padding-bottom: 0;
