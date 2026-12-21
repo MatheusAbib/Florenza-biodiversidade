@@ -78,3 +78,9 @@ Thumbs.db
 /public/data/wcvp/
 /public/data/usda/
 
+
+!/public/models/plant-recognizer/plant-recognizer.onnx
+!/public/models/plantnet-recognizer/model.onnx
+
+!/public/data/wcvp/
+!/public/data/wcvp/**

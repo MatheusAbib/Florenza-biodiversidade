@@ -1,0 +1,5 @@
+﻿PlantID Recognizer
+
+Autor: oo2223
+Origem: https://huggingface.co/oo2223/PlantID-Recognizer
+Licenca: Apache 2.0

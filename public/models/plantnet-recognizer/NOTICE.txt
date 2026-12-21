@@ -1,0 +1,7 @@
+﻿PlantNet MobileNetV4 Hybrid M
+
+Origem: https://huggingface.co/PlantNet/mobilenetv4-hybrid-m-plantclef2024
+Licenca: Apache 2.0
+
+Modificacao realizada pelo Florenza:
+Conversao dos pesos originais para ONNX, opset 17, float32.

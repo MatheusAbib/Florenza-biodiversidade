@@ -1,0 +1,12 @@
+﻿World Checklist of Vascular Plants (WCVP)
+
+Versao: 16 - 4 de junho de 2026
+Autor: Rafael Govaerts e colaboradores
+Publicador: Royal Botanic Gardens, Kew
+Fonte: https://doi.org/10.34885/egs6-cp24
+Licenca: CC BY 3.0
+https://creativecommons.org/licenses/by/3.0/
+
+Adaptacao realizada pelo Florenza:
+Selecao de registros, normalizacao taxonomica e
+organizacao de indices JSON para reconhecimento botanico.
