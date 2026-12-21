@@ -199,6 +199,8 @@ Referências complementares: [Plants of the World Online](https://powo.science.k
 
 O Florenza não possui vínculo institucional com as organizações mencionadas.
 
+> 🔗 **Acesse online:** (https://florenzabiodiversidade.vercel.app)
+
 ## Identidade visual
 
 Linguagem editorial inspirada em arquivos botânicos, publicações científicas e herbários, com ilustrações esquemáticas, numeração editorial e tipografia expressiva.
