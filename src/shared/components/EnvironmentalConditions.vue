@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { CloudSun } from '@lucide/vue'
 import ExpandedBotanicalTraits from './ExpandedBotanicalTraits.vue'
 import { computed, ref, watch } from 'vue'
 import { getPlantCare } from '../../core/api/plantCareApi'
@@ -16,8 +17,7 @@ import {
   LoaderCircle,
   Info,
   RefreshCw,
-  ArrowUpRight,
-} from '@lucide/vue'
+  } from '@lucide/vue'
 import { getEnvironmentalProfile, getRelatedEnvironmentalProfiles } from '../../core/api/environmentalApi'
 import type {
   EnvironmentalProfile,
@@ -217,15 +217,7 @@ watch(() => props.scientificName, load, {
         A precipitação anual não corresponde à frequência de rega.
       </p>
 
-      <details><summary>Fonte e metodologia</summary><a
-        :href="profile.sourceUrl"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="source-link"
-      >
-        Fonte: {{ profile.source }}
-        <ArrowUpRight :size="14" />
-      </a></details>
+      
     </template>
 
     <template v-else-if="related.length">
@@ -244,7 +236,7 @@ watch(() => props.scientificName, load, {
           </div>
         </article>
       </div>
-      <details><summary>Fonte e metodologia</summary><a href="https://github.com/OpenCLIM/ecocrop" target="_blank" rel="noopener noreferrer" class="source-link">FAO EcoCrop <ArrowUpRight :size="14" /></a></details>
+      
     </template>
     <div v-else class="section-status">
       <Info :size="19" :stroke-width="1.5" />
@@ -254,11 +246,14 @@ watch(() => props.scientificName, load, {
         <template v-if="relatedError"> A consulta complementar está indisponível. <button type="button" @click="load" aria-label="Tentar novamente"><RefreshCw :size="16" /></button></template>
       </span>
     </div>
-    <div v-if="climate" class="environment-item">
+    <div v-if="climate" class="environment-item climate-card">
+      <div class="attribute-icon climate-icon">
+        <CloudSun :size="26" :stroke-width="1.5" />
+      </div>
       <div class="attribute-content">
         <span>Clima de ocorrência</span>
         <strong>{{ ({ temperate: 'Temperado', subtropical: 'Subtropical', tropical: 'Tropical' } as Record<string, string>)[climate.value.toLowerCase()] ?? climate.value }}</strong>
-        <small>Distribuição natural, não recomendação de cultivo</small>
+        <small>Distribuição natural da espécie</small>
       </div>
     </div>
     <ExpandedBotanicalTraits :scientific-name="scientificName" group="environment" />
@@ -435,4 +430,42 @@ watch(() => props.scientificName, load, {
     animation: none;
   }
 }
+
+.climate-card.environment-item {
+  padding: 16px;
+  gap: 16px;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+}
+
+.climate-icon {
+  width: 52px;
+  height: 52px;
+}
+
+.climate-card .attribute-content {
+  gap: 5px;
+}
+
+.climate-card .attribute-content strong {
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.climate-card .attribute-content small {
+  font-size: 11px;
+}
+
+@media (max-width: 420px) {
+  .climate-card.environment-item {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .climate-icon {
+    width: 44px;
+    height: 44px;
+  }
+}
+
 </style>

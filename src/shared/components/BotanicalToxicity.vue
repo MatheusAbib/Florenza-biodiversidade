@@ -7,7 +7,6 @@ import {
   Dog,
   PawPrint,
   Info,
-  ArrowUpRight,
   LoaderCircle
 } from '@lucide/vue'
 import {
@@ -74,12 +73,6 @@ const translations: Record<string, string> = {
   'all parts': 'Todas as partes'
 }
 
-const sources: Record<string, string> = {
-  usda: 'USDA NRCS',
-  efsa: 'EFSA / Compendium of Botanicals',
-  sabz: 'Sabz / ASPCA',
-  tppt: 'TPPT / Agroscope'
-}
 
 function translate(value: string | null | undefined): string {
   if (!value?.trim()) return 'Não informado'
@@ -154,19 +147,6 @@ function fields(record: BackendToxicity) {
   ].filter(field => !['Não informado', 'Desconhecido', 'Não listado'].includes(translate(field.value)))
 }
 
-function sourceUrl(record: BackendToxicity): string | null {
-  try {
-    const url = new URL(record.source_url ?? '')
-
-    if (url.protocol === 'https:' || url.protocol === 'http:') {
-      return url.href
-    }
-  } catch {
-    return null
-  }
-
-  return null
-}
 
 watch(
   () => props.scientificName,
@@ -307,20 +287,7 @@ watch(
           </div>
         </dl>
 
-        <details>
-          <summary>Fonte e metodologia</summary>
-          <p>{{ sources[record.source_id] ?? record.source_id }}</p>
-        <a
-          v-if="sourceUrl(record)"
-          :href="sourceUrl(record) ?? undefined"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="source-link"
-        >
-          Consultar fonte original
-          <ArrowUpRight :size="14" />
-        </a>
-        </details>
+        
       </article>
     </div>
 
@@ -458,16 +425,6 @@ watch(
   }
 }
 
-.source-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 16px;
-  font-size: 11px;
-  color: var(--color-ink);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
 
 .state-message {
   display: flex;

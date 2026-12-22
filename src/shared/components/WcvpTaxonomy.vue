@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, watch } from 'vue'
-import { ArrowUpRight, Network } from '@lucide/vue'
+import { ArrowUpRight, ChevronDown, Network } from '@lucide/vue'
 
 import {
   getWcvpProfile,
@@ -45,6 +45,7 @@ watch(
       <small>
         {{ profile.synonyms.length }} sinônimo{{ profile.synonyms.length !== 1 ? 's' : '' }}
       </small>
+      <ChevronDown class="expand-icon" :size="17" :stroke-width="1.5" />
     </summary>
 
     <div class="taxonomy-content">
@@ -223,4 +224,21 @@ dl {
   color: var(--color-muted);
   font-size: 10px;
 }
+
+.expand-icon {
+  flex-shrink: 0;
+  color: var(--color-muted);
+  transition: transform 180ms ease;
+}
+
+.wcvp-taxonomy[open] .expand-icon {
+  transform: rotate(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .expand-icon {
+    transition: none;
+  }
+}
+
 </style>

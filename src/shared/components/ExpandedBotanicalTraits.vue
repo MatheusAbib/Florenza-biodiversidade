@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { Layers } from '@lucide/vue'
 import { computed, ref, watch } from 'vue'
 import { getUsdaProfile } from '../../core/api/usdaApi'
 import { getExpandedUsdaProfile } from '../../core/api/usdaExpandedApi'
@@ -224,7 +225,7 @@ watch(
 <template>
   <section v-if="rows.length || failed" class="registered-traits" :class="{ standalone: group === 'botanical' }">
     <h4 v-if="group === 'botanical'" class="trait-heading"><span>04</span> Características botânicas</h4>
-    <h5 v-else>Registros complementares</h5>
+    <h5 v-else class="complementary-heading"><Layers :size="19" :stroke-width="1.5" /> Registros complementares</h5>
     <dl v-if="rows.length">
       <div v-for="item in rows" :key="item.label">
         <dt>{{ item.label }}</dt>
@@ -252,4 +253,64 @@ p, details { font-size: 11px; line-height: 1.6; margin: 0; }
 a { display: flex; gap: 5px; align-items: center; margin-top: 8px; }
 @media (max-width: 420px) { dl > div { grid-template-columns: 1fr; gap: 4px; } }
 @media (min-width: 900px) { .standalone { padding: 24px; } }
+
+.registered-traits:not(.standalone) {
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.complementary-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.complementary-heading svg {
+  flex-shrink: 0;
+  box-sizing: content-box;
+  padding: 8px;
+  border: 1px solid var(--color-line);
+  background: var(--color-mineral);
+}
+
+.registered-traits:not(.standalone) dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  border: 0;
+}
+
+.registered-traits:not(.standalone) dl > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+}
+
+.registered-traits:not(.standalone) dt {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.registered-traits:not(.standalone) dd {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.registered-traits:not(.standalone) dl > div:only-child {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 600px) {
+  .registered-traits:not(.standalone) dl {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>

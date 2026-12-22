@@ -12,7 +12,6 @@ import {
   Scissors,
   TriangleAlert,
   LoaderCircle,
-  ArrowUpRight,
   Info,
   RefreshCw,
 } from '@lucide/vue'
@@ -142,17 +141,7 @@ watch(() => props.scientificName, load, {
         o ambiente e as condições da planta.
       </p>
 
-      <details><summary>Fontes e metodologia</summary><a
-        :href="profile.sourceUrl"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="source-link"
-      >
-        Plantfolio · CC BY-NC-SA 4.0
-        <ArrowUpRight :size="14" />
-      </a>
-      <a href="https://github.com/OpenCLIM/ecocrop" target="_blank" rel="noopener noreferrer" class="source-link">FAO EcoCrop <ArrowUpRight :size="14" /></a>
-      <a href="https://powo.science.kew.org/" target="_blank" rel="noopener noreferrer" class="source-link">WCVP / Kew <ArrowUpRight :size="14" /></a></details>
+      
     </template>
 
     <div v-else class="section-status">

@@ -1370,10 +1370,7 @@ onBeforeUnmount(() => {
         </div>
 
         
-        <div class="privacy-note">
-          <Info :size="16" />
-          <div><p>A fotografia é enviada ao serviço externo de identificação Pl@ntNet. Modelos complementares podem ser utilizados quando necessário.</p></div>
-        </div>
+        
       </div>
     </div>
 
@@ -1678,18 +1675,6 @@ onBeforeUnmount(() => {
   }
 }
 
-.privacy-note {
-  display: flex;
-  align-items: flex-start;
-  gap: 9px;
-  color: var(--color-muted);
-  font-size: 11px;
-  line-height: 1.5;
-
-  svg {
-    flex-shrink: 0;
-  }
-}
 
 .error-message,
 .model-notice {
