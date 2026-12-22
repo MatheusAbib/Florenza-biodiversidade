@@ -2,8 +2,39 @@ import { resolvePlantNames } from '../botanical/plantNames'
 import Dexie, { type Table } from 'dexie'
 import type { Discovery } from '../types/discovery'
 
+type StoredPhotograph = {
+  bytes: ArrayBuffer
+  mimeType: string
+}
+
+type StoredDiscovery = Omit<Discovery, 'photograph' | 'additionalPhotographs'> & {
+  photograph: Blob | StoredPhotograph
+  additionalPhotographs?: (Blob | StoredPhotograph)[]
+}
+
+async function encodePhotograph(blob: Blob): Promise<StoredPhotograph> {
+  return {
+    bytes: await blob.arrayBuffer(),
+    mimeType: blob.type || 'image/jpeg'
+  }
+}
+
+function decodePhotograph(photo: Blob | StoredPhotograph): Blob {
+  return photo instanceof Blob
+    ? photo
+    : new Blob([photo.bytes], { type: photo.mimeType })
+}
+
+function decodeDiscovery(discovery: StoredDiscovery): Discovery {
+  return {
+    ...discovery,
+    photograph: decodePhotograph(discovery.photograph),
+    additionalPhotographs: discovery.additionalPhotographs?.map(decodePhotograph)
+  }
+}
+
 class DiscoveriesDatabase extends Dexie {
-  discoveries!: Table<Discovery, string>
+  discoveries!: Table<StoredDiscovery, string>
 
   constructor() {
     super('dama-da-noite-discoveries')
@@ -24,9 +55,16 @@ export async function saveDiscovery(
     discovery.commonName ? [discovery.commonName] : []
   )
 
+  const photograph = await encodePhotograph(discovery.photograph)
+  const additionalPhotographs = discovery.additionalPhotographs
+    ? await Promise.all(discovery.additionalPhotographs.map(encodePhotograph))
+    : undefined
+
   return discoveriesDatabase.discoveries.put({
     ...discovery,
-    commonName: names.commonName
+    commonName: names.commonName,
+    photograph,
+    additionalPhotographs
   })
 }
 
@@ -36,7 +74,7 @@ export async function getDiscoveries(): Promise<Discovery[]> {
     .reverse()
     .toArray()
 
-  const corrected = discoveries.map(discovery => ({
+  const corrected = discoveries.map(decodeDiscovery).map(discovery => ({
     ...discovery,
     commonName: resolvePlantNames(
       discovery.scientificName,
@@ -75,7 +113,7 @@ export async function getDiscovery(
   if (!discovery) return undefined
 
   return {
-    ...discovery,
+    ...decodeDiscovery(discovery),
     commonName: resolvePlantNames(
       discovery.scientificName,
       discovery.commonName ? [discovery.commonName] : []
