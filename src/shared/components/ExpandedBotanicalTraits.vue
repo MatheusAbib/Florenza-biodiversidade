@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
-import { ArrowUpRight } from '@lucide/vue'
 import { getUsdaProfile } from '../../core/api/usdaApi'
 import { getExpandedUsdaProfile } from '../../core/api/usdaExpandedApi'
 import type { UsdaProfile } from '../../core/types/usda'
@@ -199,9 +198,6 @@ const rows = computed(() => {
   return items
 })
 
-const sourceUrl = computed(() =>
-  `https://plants.sc.egov.usda.gov/plant-profile/${encodeURIComponent(profile.value?.symbol ?? '')}/characteristics`
-)
 
 watch(
   () => props.scientificName,
@@ -236,12 +232,7 @@ watch(
       </div>
     </dl>
     <p v-if="failed">Parte dos registros complementares está indisponível.</p>
-    <p>Valores de referência, não necessariamente condições ideais de cultivo. Os períodos sazonais podem variar no Brasil.</p>
-    <details>
-      <summary>Fontes dos registros</summary>
-      <a v-if="profile" :href="sourceUrl" target="_blank" rel="noopener noreferrer">USDA NRCS <ArrowUpRight :size="13" /></a>
-      <a v-if="expanded" :href="expanded.datasetUrl" target="_blank" rel="noopener noreferrer">USDA NRCS / Encyclopedia of Life <ArrowUpRight :size="13" /></a>
-    </details>
+    
   </section>
 </template>
 

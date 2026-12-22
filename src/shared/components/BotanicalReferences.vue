@@ -222,18 +222,18 @@ onBeforeUnmount(() => {
           </button>
         </div>
 
-        <div class="photo-attribution">
+        <div v-if="current.license.toUpperCase() !== 'CC0'" class="photo-attribution">
           <div>
-            <span class="technical-label">Créditos da fotografia</span>
+            
 
-            <p>{{ current.attribution }}</p>
+            
 
             <a
               :href="current.photoUrl"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Licença {{ current.license }}
+              {{ current.attribution }} · {{ current.license }}
               <ArrowUpRight :size="13" />
             </a>
           </div>
@@ -249,10 +249,7 @@ onBeforeUnmount(() => {
           </a>
         </div>
 
-        <p class="scientific-note">
-          Referências provenientes de observações de nível de pesquisa
-          do iNaturalist. A semelhança visual não confirma a identificação.
-        </p>
+        
       </template>
     </div>
   </section>

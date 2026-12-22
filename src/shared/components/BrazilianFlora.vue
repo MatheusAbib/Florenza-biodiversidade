@@ -1,8 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
-import { ArrowUpRight, Leaf, MapPin } from '@lucide/vue'
+import { Leaf, MapPin } from '@lucide/vue'
 import {
-  floraBrasilSource,
   floraValues,
   getFloraBrasilProfile
 } from '../../core/api/floraBrasilApi'
@@ -87,22 +86,6 @@ const information = computed(() => {
   ].filter(field => field.values.length)
 })
 
-const source = computed(() => {
-  try {
-    const url = new URL(record.value?.sourceUrl ?? '')
-
-    if (
-      url.hostname === 'reflora.jbrj.gov.br' ||
-      url.hostname === 'floradobrasil.jbrj.gov.br'
-    ) {
-      return url.href
-    }
-  } catch {
-    return floraBrasilSource
-  }
-
-  return floraBrasilSource
-})
 
 watch(
   () => props.scientificName,
@@ -189,19 +172,7 @@ watch(
       </ul>
     </details>
 
-    <footer>
-      <p>
-        Dados do Jardim Botânico do Rio de Janeiro.
-        A distribuição registrada não representa necessariamente
-        a totalidade das ocorrências.
-      </p>
-
-      <a :href="source" target="_blank" rel="noopener noreferrer">
-        Consultar registro original
-
-        <ArrowUpRight :size="15" />
-      </a>
-    </footer>
+    
   </section>
 </template>
 
