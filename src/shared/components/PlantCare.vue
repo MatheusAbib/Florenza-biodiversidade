@@ -96,9 +96,7 @@ watch(() => props.scientificName, load, {
     </div>
 
     <template v-else-if="profile">
-      <p class="section-description">
-        Informações específicas e orientações complementares, com base nos registros disponíveis.
-      </p>
+      
 
       <div class="care-grid">
         <article

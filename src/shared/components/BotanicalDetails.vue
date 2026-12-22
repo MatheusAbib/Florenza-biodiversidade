@@ -56,7 +56,6 @@ function formatNumber(value: number) {
 
       <div>
         <strong>Consultando registros botânicos</strong>
-        <p>Buscando informações complementares da espécie.</p>
       </div>
     </div>
 

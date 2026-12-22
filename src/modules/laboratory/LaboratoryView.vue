@@ -935,7 +935,7 @@ onBeforeUnmount(() => {
       <h1>O que você<br /><em>encontrou?</em></h1>
 
       <p>
-        Fotografe uma planta ou importe uma imagem para iniciar sua identificação.
+        Fotografe ou importe uma planta.
       </p>
     </div>
 
@@ -969,7 +969,6 @@ onBeforeUnmount(() => {
 
           <div v-if="!active && !previewUrl && !busy" class="capture-placeholder">
             <Camera :size="48" :stroke-width="1" />
-            <span>Área de captura</span>
             <small>Nenhum espécime selecionado</small>
           </div>
 
@@ -1014,8 +1013,6 @@ onBeforeUnmount(() => {
 
       <div class="control-panel">
         <div class="control-heading">
-          <span class="technical-label">Protocolo de identificação</span>
-
           <h2>
             {{ analyzing ? 'Analisando espécime' : prepared ? 'Resultado da identificação' : image ? 'Confira a fotografia' : 'Capture um espécime' }}
           </h2>
@@ -1190,9 +1187,7 @@ onBeforeUnmount(() => {
             <details v-if="predictions.length > 0" class="alternative-results result-fold" :key="previewUrl">
               <summary class="result-section-heading"><span class="result-symbol"><Focus :size="20" /></span><strong>Possibilidades de identificação</strong><small>{{ Math.min(predictions.length, 8) }}</small><ChevronDown class="fold-chevron" :size="18" /></summary>
 
-              <p class="alternative-instruction">
-                Selecione uma espécie para consultar suas informações.
-              </p>
+              
 
               <button
                 v-for="(prediction, index) in predictions.slice(0, 8)"
@@ -1318,7 +1313,7 @@ onBeforeUnmount(() => {
               </p>
 
               <p class="discovery-note">
-                A fotografia e a hipótese selecionada serão armazenadas neste dispositivo.
+                Armazenamento neste dispositivo.
               </p>
             </div>
 
@@ -1338,8 +1333,7 @@ onBeforeUnmount(() => {
           </button>
         </div>
 
-        <section v-if="image" class="image-details">
-          <h3 class="technical-label">Dados técnicos da fotografia</h3>
+        <details v-if="image" class="image-details"><summary class="technical-label">Dados técnicos da fotografia</summary>
 
           <dl>
             <div>
@@ -1363,7 +1357,7 @@ onBeforeUnmount(() => {
               <dd>JPEG</dd>
             </div>
           </dl>
-        </section>
+        </details>
 
         <div v-else class="capture-tips">
           <span class="technical-label">Orientações de captura</span>
@@ -2305,6 +2299,7 @@ onBeforeUnmount(() => {
   .laboratory-heading { text-align: left; }
   .capture-panel, .control-panel { width: 100%; min-width: 0; }
 }
+.image-details > summary { cursor: pointer; }
 </style>
 <style scoped>
 .bioclip-results {
@@ -2429,6 +2424,7 @@ onBeforeUnmount(() => {
   .laboratory-heading { text-align: left; }
   .capture-panel, .control-panel { width: 100%; min-width: 0; }
 }
+.image-details > summary { cursor: pointer; }
 </style>
 
 <style scoped>
@@ -2451,6 +2447,7 @@ onBeforeUnmount(() => {
   .laboratory-heading { text-align: left; }
   .capture-panel, .control-panel { width: 100%; min-width: 0; }
 }
+.image-details > summary { cursor: pointer; }
 </style>
 
 <style scoped>
@@ -2472,4 +2469,5 @@ summary::-webkit-details-marker { display: none; }
 .manual-fields button { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; }
 .manual-option { text-align: left; overflow-wrap: anywhere; }
 @media(max-width: 600px) { .manual-fields { grid-template-columns: 1fr; } .result-section-heading { font-size: 14px; } }
+.image-details > summary { cursor: pointer; }
 </style>
