@@ -884,11 +884,17 @@ async function saveCurrentDiscovery() {
       ...savedDiscoveries.value,
       [rank]: id
     }
-  } catch {
+  } catch (error) {
     if (currentRequest !== imageRequest) return
 
+    console.error('Erro ao salvar descoberta:', error)
+
+    const details = error instanceof Error
+      ? `${error.name}: ${error.message}`
+      : String(error)
+
     discoveryError.value =
-      'Não foi possível salvar a descoberta no dispositivo.'
+      `Não foi possível salvar a descoberta no dispositivo. (${details})`
   } finally {
     if (currentRequest === imageRequest) {
       savingDiscovery.value = false
